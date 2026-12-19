@@ -1,0 +1,40 @@
+# Sites the dev container may reach. A leading dot = the domain and all its subdomains.
+# Add a line, then run "Dev Containers: Rebuild Container" (or restart the proxy).
+ 
+# Claude
+.anthropic.com
+.claude.ai
+.claude.com
+.statsig.com
+.sentry.io
+ 
+# GitHub
+.github.com
+.githubusercontent.com
+.ghcr.io
+ 
+# World Bank (country list)
+.worldbank.org
+ 
+# JavaScript packages
+.npmjs.org
+.npmjs.com
+.yarnpkg.com
+.jsdelivr.net
+.unpkg.com
+ 
+# Python packages (handy for scripts)
+.pypi.org
+.pythonhosted.org
+ 
+# Ubuntu software (apt install)
+.ubuntu.com
+.launchpadcontent.net
+ 
+# VS Code server and extensions
+.visualstudio.com
+.vscode-cdn.net
+.vsassets.io
+.vo.msecnd.net
+vscode.download.prss.microsoft.com
+ 

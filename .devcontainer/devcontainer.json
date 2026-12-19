@@ -1,0 +1,31 @@
+{
+  "name": "Country Guesser (Claude sandbox)",
+
+  // The container and its firewall proxy are defined in docker-compose.yml.
+  "dockerComposeFile": "docker-compose.yml",
+  "service": "dev",
+  "runServices": ["dev", "proxy"],
+  "workspaceFolder": "/workspace",
+  "shutdownAction": "stopCompose",
+
+  // Same building blocks as your earlier setup.
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": { "version": "lts" },
+    "ghcr.io/anthropics/devcontainer-features/claude-code:1": {}
+  },
+
+  // Full admin rights inside the container (passwordless sudo is built into this image).
+  "remoteUser": "vscode",
+
+  // Make sure the saved Claude login/settings folder belongs to you.
+  "postCreateCommand": "sudo chown -R vscode:vscode /home/vscode/.claude",
+
+  // Vite's dev server: play the game in your own browser at localhost:5173.
+  "forwardPorts": [5173],
+
+  "customizations": {
+    "vscode": {
+      "extensions": ["anthropic.claude-code"]
+    }
+  }
+}

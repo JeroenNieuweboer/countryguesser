@@ -103,3 +103,10 @@ Indian Ocean Territories into Australia, and Clipperton into France. Shapes that
 - "St"/"St." is read as "Saint" (English) or "Sint" (Dutch).
 - Dutch mode accepts only Dutch names and Dutch aliases, as the brief says (English names that
   happen to be within typo range of the Dutch one still pass, e.g. "Trinidad and Tobago").
+
+## Deployment
+
+- GitHub Pages via `.github/workflows/deploy.yml`: every push to `main` runs the tests, builds, and
+  publishes `dist`. Node version from `.nvmrc`. Repository Settings → Pages → Source must be
+  "GitHub Actions". Live at https://jeroennieuweboer.github.io/countryguesser/
+- `base: './'` in `vite.config.ts` and relative map URLs make it work in the `/countryguesser/` subfolder.

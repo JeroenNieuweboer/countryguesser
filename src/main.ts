@@ -24,7 +24,6 @@ const t = () => strings[lang];
 
 type Area = 'world' | Continent;
 const AREAS: Area[] = ['world', ...CONTINENTS];
-const AREA_ICON: Record<Area, string> = { world: '🌍', europe: '🏰', africa: '🦁', 'asia-oceania': '🐼', americas: '🗽' };
 let area: Area = AREAS.includes(loadArea() as Area) ? (loadArea() as Area) : 'world';
 const inArea = (c: { continent: Continent }) => area === 'world' || c.continent === area;
 let length: RoundLength = ROUND_LENGTHS.find((l) => String(l) === loadLength()) ?? 10;
@@ -56,7 +55,7 @@ function areaSwitch(onChange: () => void): HTMLElement {
           saveArea(a);
           onChange();
         },
-      }, `${AREA_ICON[a]} ${t().areas[a]}`),
+      }, t().areas[a]),
     ),
   );
 }
@@ -124,13 +123,25 @@ function crosshair(): SVGSVGElement {
   return svg;
 }
 
+/** A simple globe outline for the "whole world" button. */
+function globeIcon(): SVGSVGElement {
+  const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+  svg.setAttribute('viewBox', '0 0 24 24');
+  svg.setAttribute('width', '22');
+  svg.setAttribute('height', '22');
+  svg.innerHTML =
+    '<g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/>' +
+    '<ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18M5 7h14M5 17h14"/></g>';
+  return svg;
+}
+
 function startScreen(): void {
   const best = loadBest(bestKey());
   const stats = loadStats(mode.id);
   const toLearn = areaCountries().filter((c) => recentMistakes(stats[c.code]) > 0).length;
   screen('menu',
     card('start',
-      h('h1', { class: 'logo' }, h('span', { class: 'spin' }, '🌍'), ' Country', h('span', { class: 'accent' }, 'Guesser')),
+      h('h1', { class: 'logo' }, 'Country', h('span', { class: 'accent' }, 'Guesser')),
       h('p', { class: 'tagline' }, t().tagline),
       langSwitch(startScreen),
       h('p', { class: 'field-label' }, t().practise),
@@ -139,14 +150,14 @@ function startScreen(): void {
       chips(t().questions, ROUND_LENGTHS.map((l) => [l, l === 'all' ? `${t().all} (${areaCountries().length})` : String(l)]), length,
         (l) => { length = l; saveLength(String(l)); startScreen(); }),
       h('p', { class: 'field-label' }, t().game),
-      chips(t().game, [[false, `🎯 ${t().normal}`], [true, `🧠 ${t().mistakes}`]], learn,
+      chips(t().game, [[false, t().normal], [true, t().mistakes]], learn,
         (on) => { learn = on; saveLearn(on); startScreen(); }),
       learn ? h('p', { class: 'muted hint' }, t().mistakesHint(toLearn)) : null,
-      h('button', { class: 'primary big play', onclick: () => void gameScreen() }, `▶ ${t().play}`),
-      !learn && best !== null ? h('p', { class: 'best' }, `🏆 ${t().best(best)}`) : null,
+      h('button', { class: 'primary big play', onclick: () => void gameScreen() }, t().play),
+      !learn && best !== null ? h('p', { class: 'best' }, t().best(best)) : null,
       h('div', { class: 'links' },
-        h('button', { class: 'link', onclick: statsScreen }, `📊 ${t().stats}`),
-        h('button', { class: 'link', onclick: aboutScreen }, `ℹ️ ${t().about}`)),
+        h('button', { class: 'link', onclick: statsScreen }, t().stats),
+        h('button', { class: 'link', onclick: aboutScreen }, t().about)),
     ),
   );
 }
@@ -167,11 +178,11 @@ async function gameScreen(): Promise<void> {
   const streakBadge = h('span', { class: 'streak', hidden: true });
   const mapBox = h('div', { class: 'map' });
   const tool = (label: string, text: string, action: () => void) =>
-    keepFocus(h('button', { type: 'button', 'aria-label': label, title: label, onclick: action }, text || crosshair()));
+    keepFocus(h('button', { type: 'button', 'aria-label': label, title: label, onclick: action }, text === 'world' ? globeIcon() : text || crosshair()));
   const tools = h('div', { class: 'map-tools' },
     tool(t().zoomIn, '+', () => map.zoomBy(2)),
     tool(t().zoomOut, '−', () => map.zoomBy(0.5)),
-    tool(t().world, '🌍', () => map.show(round.current?.country.code ?? null, 'world')),
+    tool(t().world, 'world', () => map.show(round.current?.country.code ?? null, 'world')),
     tool(t().recentre, '', () => map.show(round.current?.country.code ?? null, 'region')),
   );
   const feedback = h('div', { class: 'feedback', role: 'status', 'aria-live': 'polite' });
@@ -244,7 +255,7 @@ async function gameScreen(): Promise<void> {
     okButton.textContent = t().next;
     streak = r.correct ? streak + 1 : 0;
     streakBadge.hidden = streak < 2;
-    streakBadge.textContent = `🔥 ${streak}`;
+    streakBadge.textContent = t().streak(streak);
     if (streak >= 2) flash(streakBadge, 'pop');
     if (r.correct) {
       feedback.textContent = `✓ ${t().correct} ${r.question.answer}`;
@@ -274,10 +285,8 @@ async function gameScreen(): Promise<void> {
 function endScreen(round: Round): void {
   const n = round.questions.length;
   const share = n ? round.score / n : 0;
-  const icon = share === 1 ? '🏆' : share >= 0.7 ? '🎉' : share >= 0.4 ? '👍' : '💪';
   screen('menu',
     card('end',
-      h('div', { class: 'big-icon' }, icon),
       h('h1', {}, t().verdict(round.score, n)),
       h('p', { class: 'result' }, t().result(round.score, n)),
       h('ol', { class: 'review' },
@@ -289,7 +298,7 @@ function endScreen(round: Round): void {
           ),
         ),
       ),
-      h('button', { class: 'primary big', onclick: () => void gameScreen() }, `↻ ${t().playAgain}`),
+      h('button', { class: 'primary big', onclick: () => void gameScreen() }, t().playAgain),
       h('button', { class: 'link', onclick: startScreen }, t().home),
     ),
   );
@@ -310,7 +319,7 @@ function statsScreen(): void {
   const pct = (x: number) => `${Math.round(100 * x)}%`;
   screen('menu',
     card('stats',
-      h('h1', {}, `📊 ${t().stats}`),
+      h('h1', {}, t().stats),
       h('p', { class: 'muted' }, t().statsIntro),
       areaSwitch(statsScreen),
       rows.length

@@ -46,6 +46,7 @@ const en = {
   clearStats: 'Clear statistics',
   confirmClear: 'Clear all statistics and mistakes?',
   recentMistake: 'wrong recently',
+  streak: (n: number) => `${n} in a row`,
 };
 
 const nl: typeof en = {
@@ -94,6 +95,7 @@ const nl: typeof en = {
   clearStats: 'Statistieken wissen',
   confirmClear: 'Alle statistieken en fouten wissen?',
   recentMistake: 'onlangs fout',
+  streak: (n) => `${n} op rij`,
 };
 
 export type Strings = typeof en;

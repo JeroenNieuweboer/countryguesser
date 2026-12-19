@@ -112,7 +112,7 @@ Don't build these yet, but don't block them either:
 - You're in a sandboxed dev container. `/workspace` is this project. You have `sudo`.
 - Internet access goes through an allow-list proxy: npm, GitHub (including raw.githubusercontent.com),
   the World Bank, PyPI, Ubuntu packages, jsDelivr/unpkg and Anthropic work; other sites are refused (403). If you need another site,
-  stop and ask me to add it. Don't try to work around the proxy.
+  stop and ask me to add it. Don't try to work around the proxy./
 - `/workspace/.devcontainer` is read-only. Don't try to change it.
 - Run the dev server with `npm run dev` on port 5173. It's forwarded to my browser at
   http://localhost:5173.

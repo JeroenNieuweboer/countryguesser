@@ -14,6 +14,25 @@ Short record of choices and progress. See CLAUDE.md for the brief.
 - [x] Data checks in tests (`tests/data.test.ts`), round/mode tests, `check.html` viewer.
 - [x] Game UI: start screen (EN/NL), map with zoom + circle, input, feedback, round of 10, score, credits.
 - To change the list: edit `countries.txt`, run `npm run data`, then `npm test`.
+- Hong Kong and Macao (China's two SARs) are left out (`leaveOut` in `data/extra-countries.json`) and
+  drawn as part of China (`data/map-mapping.json`). Taiwan stays.
+
+## Practice by continent
+
+- Start screen choice: whole world, Europe, Africa, Asia & Oceania, Americas (North + South).
+  Continents come from world-countries' `region`; the Channel Islands' is set by hand. Turkey, Cyprus's
+  neighbours in the Caucasus and Kazakhstan follow world-countries (Asia); Russia is Europe.
+- It's a filter on the questions, not a separate mode, so it will work for capitals/flags too.
+  Answers are still checked against all countries. Best scores are kept per area.
+
+## Map navigation
+
+- Drag to pan, pinch / scroll wheel to zoom, double-tap to zoom in, buttons for +, −, world and
+  back to the country. No library: during a gesture the drawing is only transformed; when it ends the
+  map is projected again (sharp lines, sideways panning wraps round the globe).
+- Taps on the map don't take focus from the text field, so the phone keyboard stays open.
+- `vite.config.ts` polls for file changes: change events don't reach the container from this
+  mounted folder (WSL2), so the dev server served stale files.
 
 ## Map build choices
 

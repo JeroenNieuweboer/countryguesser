@@ -27,11 +27,19 @@ export class Round {
   readonly results: Result[] = [];
   private matcher: AnswerMatcher;
 
-  constructor(mode: Mode, countries: Country[], lang: Lang, size = ROUND_SIZE, rng: () => number = Math.random) {
-    const pool = mode.pool(countries);
-    const all = pool.map((c) => mode.question(c, lang));
+  /**
+   * `only` limits which countries are asked (e.g. one continent). Answers are still checked
+   * against every country, so a closer match to a country elsewhere is never accepted.
+   */
+  constructor(
+    mode: Mode,
+    countries: Country[],
+    lang: Lang,
+    { size = ROUND_SIZE, rng = Math.random, only = (_: Country) => true as boolean } = {},
+  ) {
+    const all = mode.pool(countries).map((c) => mode.question(c, lang));
     this.matcher = new AnswerMatcher(all.map((q) => ({ id: q.id, accepted: q.accepted })), lang);
-    this.questions = sample(all, size, rng);
+    this.questions = sample(all.filter((q) => only(q.country)), size, rng);
   }
 
   get current(): Question | undefined {

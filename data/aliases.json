@@ -4,15 +4,12 @@
     "en": {
       "COD": "DR Congo",
       "COG": "Republic of the Congo",
-      "PSE": "Palestine",
-      "MAC": "Macao"
+      "PSE": "Palestine"
     },
     "nl": {
       "COD": "DR Congo",
       "COG": "Republiek Congo",
-      "PSE": "Palestina",
-      "HKG": "Hongkong",
-      "MAC": "Macau"
+      "PSE": "Palestina"
     }
   },
   "accept": {

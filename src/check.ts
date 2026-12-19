@@ -31,7 +31,7 @@ function go(k: number) {
   const c = list[i];
   select.value = String(i);
   history.replaceState(null, '', `#${c.code}`);
-  title.textContent = `${i + 1}/${list.length} · ${c.names.en} / ${c.names.nl} · ${c.region}` +
+  title.textContent = `${i + 1}/${list.length} · ${c.names.en} / ${c.names.nl} · ${c.continent}` +
     (missing.length ? ` · MISSING SHAPES: ${missing.join(', ')}` : '');
   map.show(c.code, zoom);
 }

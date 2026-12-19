@@ -44,7 +44,7 @@ describe('country question maker', () => {
 
 describe('Round', () => {
   it('has 10 different countries and keeps score', () => {
-    const round = new Round(countryOnMap, countries, 'en', 10, seeded(3));
+    const round = new Round(countryOnMap, countries, 'en', { rng: seeded(3) });
     expect(round.questions).toHaveLength(10);
     expect(new Set(round.questions.map((q) => q.id)).size).toBe(10);
     let expected = 0;
@@ -60,9 +60,22 @@ describe('Round', () => {
 
   it('accepts every country by its own displayed name, in both languages', () => {
     for (const lang of ['en', 'nl'] as const) {
-      const round = new Round(countryOnMap, countries, lang, countries.length);
+      const round = new Round(countryOnMap, countries, lang, { size: countries.length });
       for (const q of round.questions) expect(round.answer(q.answer).correct, `${lang} ${q.answer}`).toBe(true);
     }
+  });
+
+  it('can practise one continent, still checking answers against the whole world', () => {
+    for (let s = 1; s < 10; s++) {
+      const round = new Round(countryOnMap, countries, 'en', { rng: seeded(s), only: (c) => c.continent === 'africa' });
+      expect(round.questions).toHaveLength(10);
+      expect(round.questions.every((q) => q.country.continent === 'africa')).toBe(true);
+    }
+    const round = new Round(countryOnMap, countries, 'en', {
+      size: 1,
+      only: (c) => c.code === 'NGA',
+    });
+    expect(round.answer('Niger').correct).toBe(false); // Niger is in Africa too, but the rule holds for any area
   });
 
   it('uses real data for close names', () => {

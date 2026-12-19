@@ -1,6 +1,6 @@
 import type { Lang } from './game/match';
 
-const KEY = { lang: 'countryguesser.lang', best: 'countryguesser.best' };
+const KEY = { lang: 'countryguesser.lang', best: 'countryguesser.best', area: 'countryguesser.area' };
 
 function get(key: string): string | null {
   try {
@@ -33,3 +33,7 @@ export function saveBest(mode: string, score: number): void {
   const best = loadBest(mode);
   if (best === null || score > best) set(`${KEY.best}.${mode}`, String(score));
 }
+
+/** The practice area: 'world' or a continent id. */
+export const loadArea = (): string => get(KEY.area) ?? 'world';
+export const saveArea = (area: string) => set(KEY.area, area);

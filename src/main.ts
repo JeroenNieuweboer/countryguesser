@@ -1,11 +1,11 @@
 import './style.css';
-import { countries } from './data/countries';
+import { CONTINENTS, countries, type Continent } from './data/countries';
 import type { Lang } from './game/match';
 import { Round } from './game/round';
 import { strings } from './i18n';
-import { loadTopology, WorldMap, type Zoom } from './map/worldMap';
+import { loadTopology, WorldMap } from './map/worldMap';
 import { modes, type Mode } from './modes';
-import { loadBest, loadLang, saveBest, saveLang } from './storage';
+import { loadArea, loadBest, loadLang, saveArea, saveBest, saveLang } from './storage';
 import { fitToVisualViewport, h, keepFocus } from './ui/dom';
 
 const app = document.getElementById('app')!;
@@ -15,6 +15,29 @@ let lang: Lang = loadLang();
 const mode: Mode = modes[0];
 const topology = loadTopology();
 const t = () => strings[lang];
+
+type Area = 'world' | Continent;
+const AREAS: Area[] = ['world', ...CONTINENTS];
+let area: Area = AREAS.includes(loadArea() as Area) ? (loadArea() as Area) : 'world';
+const inArea = (c: { continent: Continent }) => area === 'world' || c.continent === area;
+/** Best scores are kept per mode and area. */
+const bestKey = () => (area === 'world' ? mode.id : `${mode.id}.${area}`);
+
+function areaSwitch(onChange: () => void): HTMLElement {
+  return h('div', { class: 'areas', role: 'group', 'aria-label': t().practise },
+    ...AREAS.map((a) =>
+      h('button', {
+        class: a === area ? 'chip active' : 'chip',
+        'aria-pressed': String(a === area),
+        onclick: () => {
+          area = a;
+          saveArea(a);
+          onChange();
+        },
+      }, t().areas[a]),
+    ),
+  );
+}
 
 function screen(...children: HTMLElement[]): void {
   document.documentElement.lang = lang;
@@ -35,13 +58,27 @@ function langSwitch(onChange: () => void): HTMLElement {
   return h('div', { class: 'lang', role: 'group', 'aria-label': t().language }, button('en', 'English'), button('nl', 'Nederlands'));
 }
 
+/** A target icon (the ⌖ character is missing from many phone fonts). */
+function crosshair(): SVGSVGElement {
+  const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+  svg.setAttribute('viewBox', '0 0 24 24');
+  svg.setAttribute('width', '22');
+  svg.setAttribute('height', '22');
+  svg.innerHTML =
+    '<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="6.5"/>' +
+    '<path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></g><circle cx="12" cy="12" r="2" fill="#e8552d"/>';
+  return svg;
+}
+
 function startScreen(): void {
-  const best = loadBest(mode.id);
+  const best = loadBest(bestKey());
   screen(
     h('main', { class: 'start' },
       h('h1', {}, '🌍 CountryGuesser'),
       h('p', { class: 'tagline' }, t().tagline),
       langSwitch(startScreen),
+      h('p', { class: 'field-label' }, t().practise),
+      areaSwitch(startScreen),
       h('button', { class: 'primary big', onclick: () => void gameScreen() }, t().play),
       best !== null ? h('p', { class: 'muted' }, t().best(best)) : null,
       h('button', { class: 'link', onclick: aboutScreen }, t().about),
@@ -50,15 +87,21 @@ function startScreen(): void {
 }
 
 async function gameScreen(): Promise<void> {
-  const round = new Round(mode, countries, lang);
-  let zoom: Zoom = 'region';
+  const round = new Round(mode, countries, lang, { only: inArea });
   let answered = false;
   let timer = 0;
 
   const progress = h('span', { class: 'progress' });
   const score = h('span', { class: 'score' });
-  const zoomButton = keepFocus(h('button', { class: 'chip', type: 'button' })) as HTMLButtonElement;
   const mapBox = h('div', { class: 'map' });
+  const tool = (label: string, text: string, action: () => void) =>
+    keepFocus(h('button', { type: 'button', 'aria-label': label, title: label, onclick: action }, text || crosshair()));
+  const tools = h('div', { class: 'map-tools' },
+    tool(t().zoomIn, '+', () => map.zoomBy(2)),
+    tool(t().zoomOut, '−', () => map.zoomBy(0.5)),
+    tool(t().world, '🌍', () => map.show(round.current?.country.code ?? null, 'world')),
+    tool(t().recentre, '', () => map.show(round.current?.country.code ?? null, 'region')),
+  );
   const feedback = h('div', { class: 'feedback', role: 'status', 'aria-live': 'polite' });
   const input = h('input', {
     type: 'text',
@@ -78,7 +121,7 @@ async function gameScreen(): Promise<void> {
     h('main', { class: 'game' },
       h('header', { class: 'bar' },
         keepFocus(h('button', { class: 'chip', type: 'button', 'aria-label': t().home, onclick: () => { clearTimeout(timer); startScreen(); } }, '✕')),
-        progress, score, zoomButton),
+        progress, score, area !== 'world' ? h('span', { class: 'area' }, t().areas[area]) : null),
       mapBox,
       h('section', { class: 'controls' }, h('p', { class: 'prompt' }, mode.prompt[lang]), feedback, form),
     ),
@@ -88,6 +131,7 @@ async function gameScreen(): Promise<void> {
   let map: WorldMap;
   try {
     map = new WorldMap(mapBox, await topology);
+    mapBox.append(tools);
   } catch {
     mapBox.replaceChildren(h('p', { class: 'error' }, t().loadError));
     return;
@@ -104,14 +148,14 @@ async function gameScreen(): Promise<void> {
     input.readOnly = false;
     okButton.textContent = t().ok;
     skipButton.hidden = false;
-    map.show(q.country.code, zoom);
+    map.show(q.country.code);
     input.focus();
   };
 
   const next = () => {
     clearTimeout(timer);
     if (round.done) {
-      saveBest(mode.id, round.score);
+      saveBest(bestKey(), round.score);
       endScreen(round);
     } else ask();
   };
@@ -141,13 +185,6 @@ async function gameScreen(): Promise<void> {
   });
   skipButton.addEventListener('click', () => !answered && submit(''));
 
-  const setZoom = (z: Zoom) => {
-    zoom = z;
-    zoomButton.textContent = z === 'region' ? `🌍 ${t().world}` : `🔍 ${t().zoomIn}`;
-    map.show(round.current?.country.code ?? null, z);
-  };
-  zoomButton.addEventListener('click', () => setZoom(zoom === 'region' ? 'world' : 'region'));
-  setZoom('region');
   ask();
 }
 

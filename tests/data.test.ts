@@ -2,19 +2,27 @@ import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import type { Topology } from 'topojson-specification';
 import { checkMap } from '../src/data/checks';
-import { countries } from '../src/data/countries';
+import { CONTINENTS, countries } from '../src/data/countries';
 import { normalize } from '../src/game/match';
 
 const topo = JSON.parse(readFileSync(new URL('../public/world.topo.json', import.meta.url), 'utf8')) as Topology;
 const codes = countries.map((c) => c.code);
 
 describe('country list', () => {
-  it('has every name in countries.txt plus Taiwan, each once', () => {
+  it('has every name in countries.txt plus Taiwan, minus the ones left out, each once', () => {
     const txt = readFileSync(new URL('../countries.txt', import.meta.url), 'utf8')
       .split(/\r?\n/).map((l) => l.trim()).filter((l) => l && !/^\p{L}$/u.test(l));
-    expect(countries.length).toBe(txt.length + 1);
+    expect(countries.length).toBe(txt.length + 1 - 2);
     expect(new Set(codes).size).toBe(codes.length);
-    for (const c of ['TWN', 'XKX', 'CHI', 'PSE', 'HKG', 'GRL', 'PRI', 'NLD']) expect(codes).toContain(c);
+    for (const c of ['TWN', 'XKX', 'CHI', 'PSE', 'GRL', 'PRI', 'NLD']) expect(codes).toContain(c);
+    for (const c of ['HKG', 'MAC']) expect(codes).not.toContain(c); // Chinese SARs are left out
+  });
+  it('puts every country on a practice continent', () => {
+    const per = (k: string) => countries.filter((c) => c.continent === k).length;
+    for (const k of CONTINENTS) expect(per(k), k).toBeGreaterThanOrEqual(10);
+    expect(countries.find((c) => c.code === 'AUS')!.continent).toBe('asia-oceania');
+    expect(countries.find((c) => c.code === 'BRA')!.continent).toBe('americas');
+    expect(countries.find((c) => c.code === 'CAN')!.continent).toBe('americas');
   });
   it('has names in English and Dutch', () => {
     for (const c of countries) {

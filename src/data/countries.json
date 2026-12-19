@@ -1,10 +1,10 @@
 {
- "count": 218,
+ "count": 216,
  "countries": [
   {
    "code": "ABW",
    "iso2": "AW",
-   "region": "Caribbean",
+   "continent": "americas",
    "names": {
     "en": "Aruba",
     "nl": "Aruba"
@@ -24,7 +24,7 @@
   {
    "code": "AFG",
    "iso2": "AF",
-   "region": "Southern Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Afghanistan",
     "nl": "Afghanistan"
@@ -47,7 +47,7 @@
   {
    "code": "AGO",
    "iso2": "AO",
-   "region": "Middle Africa",
+   "continent": "africa",
    "names": {
     "en": "Angola",
     "nl": "Angola"
@@ -71,7 +71,7 @@
   {
    "code": "ALB",
    "iso2": "AL",
-   "region": "Southeast Europe",
+   "continent": "europe",
    "names": {
     "en": "Albania",
     "nl": "Albanië"
@@ -96,7 +96,7 @@
   {
    "code": "AND",
    "iso2": "AD",
-   "region": "Southern Europe",
+   "continent": "europe",
    "names": {
     "en": "Andorra",
     "nl": "Andorra"
@@ -119,7 +119,7 @@
   {
    "code": "ARE",
    "iso2": "AE",
-   "region": "Western Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "United Arab Emirates",
     "nl": "Verenigde Arabische Emiraten"
@@ -143,7 +143,7 @@
   {
    "code": "ARG",
    "iso2": "AR",
-   "region": "South America",
+   "continent": "americas",
    "names": {
     "en": "Argentina",
     "nl": "Argentinië"
@@ -166,7 +166,7 @@
   {
    "code": "ARM",
    "iso2": "AM",
-   "region": "Western Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Armenia",
     "nl": "Armenië"
@@ -189,7 +189,7 @@
   {
    "code": "ASM",
    "iso2": "AS",
-   "region": "Polynesia",
+   "continent": "asia-oceania",
    "names": {
     "en": "American Samoa",
     "nl": "Amerikaans Samoa"
@@ -212,7 +212,7 @@
   {
    "code": "ATG",
    "iso2": "AG",
-   "region": "Caribbean",
+   "continent": "americas",
    "names": {
     "en": "Antigua and Barbuda",
     "nl": "Antigua en Barbuda"
@@ -232,7 +232,7 @@
   {
    "code": "AUS",
    "iso2": "AU",
-   "region": "Australia and New Zealand",
+   "continent": "asia-oceania",
    "names": {
     "en": "Australia",
     "nl": "Australië"
@@ -254,7 +254,7 @@
   {
    "code": "AUT",
    "iso2": "AT",
-   "region": "Central Europe",
+   "continent": "europe",
    "names": {
     "en": "Austria",
     "nl": "Oostenrijk"
@@ -278,7 +278,7 @@
   {
    "code": "AZE",
    "iso2": "AZ",
-   "region": "Western Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Azerbaijan",
     "nl": "Azerbeidzjan"
@@ -301,7 +301,7 @@
   {
    "code": "BDI",
    "iso2": "BI",
-   "region": "Eastern Africa",
+   "continent": "africa",
    "names": {
     "en": "Burundi",
     "nl": "Burundi"
@@ -325,7 +325,7 @@
   {
    "code": "BEL",
    "iso2": "BE",
-   "region": "Western Europe",
+   "continent": "europe",
    "names": {
     "en": "Belgium",
     "nl": "België"
@@ -354,7 +354,7 @@
   {
    "code": "BEN",
    "iso2": "BJ",
-   "region": "Western Africa",
+   "continent": "africa",
    "names": {
     "en": "Benin",
     "nl": "Benin"
@@ -377,7 +377,7 @@
   {
    "code": "BFA",
    "iso2": "BF",
-   "region": "Western Africa",
+   "continent": "africa",
    "names": {
     "en": "Burkina Faso",
     "nl": "Burkina Faso"
@@ -397,7 +397,7 @@
   {
    "code": "BGD",
    "iso2": "BD",
-   "region": "Southern Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Bangladesh",
     "nl": "Bangladesh"
@@ -420,7 +420,7 @@
   {
    "code": "BGR",
    "iso2": "BG",
-   "region": "Southeast Europe",
+   "continent": "europe",
    "names": {
     "en": "Bulgaria",
     "nl": "Bulgarije"
@@ -442,7 +442,7 @@
   {
    "code": "BHR",
    "iso2": "BH",
-   "region": "Western Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Bahrain",
     "nl": "Bahrein"
@@ -465,7 +465,7 @@
   {
    "code": "BHS",
    "iso2": "BS",
-   "region": "Caribbean",
+   "continent": "americas",
    "names": {
     "en": "Bahamas",
     "nl": "Bahama’s"
@@ -488,7 +488,7 @@
   {
    "code": "BIH",
    "iso2": "BA",
-   "region": "Southeast Europe",
+   "continent": "europe",
    "names": {
     "en": "Bosnia and Herzegovina",
     "nl": "Bosnië en Herzegovina"
@@ -512,7 +512,7 @@
   {
    "code": "BLR",
    "iso2": "BY",
-   "region": "Eastern Europe",
+   "continent": "europe",
    "names": {
     "en": "Belarus",
     "nl": "Wit-Rusland"
@@ -536,7 +536,7 @@
   {
    "code": "BLZ",
    "iso2": "BZ",
-   "region": "Central America",
+   "continent": "americas",
    "names": {
     "en": "Belize",
     "nl": "Belize"
@@ -556,7 +556,7 @@
   {
    "code": "BMU",
    "iso2": "BM",
-   "region": "North America",
+   "continent": "americas",
    "names": {
     "en": "Bermuda",
     "nl": "Bermuda"
@@ -579,7 +579,7 @@
   {
    "code": "BOL",
    "iso2": "BO",
-   "region": "South America",
+   "continent": "americas",
    "names": {
     "en": "Bolivia",
     "nl": "Bolivia"
@@ -608,7 +608,7 @@
   {
    "code": "BRA",
    "iso2": "BR",
-   "region": "South America",
+   "continent": "americas",
    "names": {
     "en": "Brazil",
     "nl": "Brazilië"
@@ -632,7 +632,7 @@
   {
    "code": "BRB",
    "iso2": "BB",
-   "region": "Caribbean",
+   "continent": "americas",
    "names": {
     "en": "Barbados",
     "nl": "Barbados"
@@ -652,7 +652,7 @@
   {
    "code": "BRN",
    "iso2": "BN",
-   "region": "South-Eastern Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Brunei",
     "nl": "Brunei"
@@ -677,7 +677,7 @@
   {
    "code": "BTN",
    "iso2": "BT",
-   "region": "Southern Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Bhutan",
     "nl": "Bhutan"
@@ -699,7 +699,7 @@
   {
    "code": "BWA",
    "iso2": "BW",
-   "region": "Southern Africa",
+   "continent": "africa",
    "names": {
     "en": "Botswana",
     "nl": "Botswana"
@@ -722,7 +722,7 @@
   {
    "code": "CAF",
    "iso2": "CF",
-   "region": "Middle Africa",
+   "continent": "africa",
    "names": {
     "en": "Central African Republic",
     "nl": "Centraal-Afrikaanse Republiek"
@@ -743,7 +743,7 @@
   {
    "code": "CAN",
    "iso2": "CA",
-   "region": "North America",
+   "continent": "americas",
    "names": {
     "en": "Canada",
     "nl": "Canada"
@@ -763,7 +763,7 @@
   {
    "code": "CHE",
    "iso2": "CH",
-   "region": "Western Europe",
+   "continent": "europe",
    "names": {
     "en": "Switzerland",
     "nl": "Zwitserland"
@@ -789,7 +789,7 @@
   {
    "code": "CHI",
    "iso2": "",
-   "region": "Europe",
+   "continent": "europe",
    "names": {
     "en": "Channel Islands",
     "nl": "Kanaaleilanden"
@@ -820,7 +820,7 @@
   {
    "code": "CHL",
    "iso2": "CL",
-   "region": "South America",
+   "continent": "americas",
    "names": {
     "en": "Chile",
     "nl": "Chili"
@@ -843,7 +843,7 @@
   {
    "code": "CHN",
    "iso2": "CN",
-   "region": "Eastern Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "China",
     "nl": "China"
@@ -869,7 +869,7 @@
   {
    "code": "CIV",
    "iso2": "CI",
-   "region": "Western Africa",
+   "continent": "africa",
    "names": {
     "en": "Ivory Coast",
     "nl": "Ivoorkust"
@@ -895,7 +895,7 @@
   {
    "code": "CMR",
    "iso2": "CM",
-   "region": "Middle Africa",
+   "continent": "africa",
    "names": {
     "en": "Cameroon",
     "nl": "Kameroen"
@@ -918,7 +918,7 @@
   {
    "code": "COD",
    "iso2": "CD",
-   "region": "Middle Africa",
+   "continent": "africa",
    "names": {
     "en": "DR Congo",
     "nl": "DR Congo"
@@ -947,7 +947,7 @@
   {
    "code": "COG",
    "iso2": "CG",
-   "region": "Middle Africa",
+   "continent": "africa",
    "names": {
     "en": "Republic of the Congo",
     "nl": "Republiek Congo"
@@ -972,7 +972,7 @@
   {
    "code": "COL",
    "iso2": "CO",
-   "region": "South America",
+   "continent": "americas",
    "names": {
     "en": "Colombia",
     "nl": "Colombia"
@@ -995,7 +995,7 @@
   {
    "code": "COM",
    "iso2": "KM",
-   "region": "Eastern Africa",
+   "continent": "africa",
    "names": {
     "en": "Comoros",
     "nl": "Comoren"
@@ -1020,7 +1020,7 @@
   {
    "code": "CPV",
    "iso2": "CV",
-   "region": "Western Africa",
+   "continent": "africa",
    "names": {
     "en": "Cape Verde",
     "nl": "Kaapverdië"
@@ -1046,7 +1046,7 @@
   {
    "code": "CRI",
    "iso2": "CR",
-   "region": "Central America",
+   "continent": "americas",
    "names": {
     "en": "Costa Rica",
     "nl": "Costa Rica"
@@ -1069,7 +1069,7 @@
   {
    "code": "CUB",
    "iso2": "CU",
-   "region": "Caribbean",
+   "continent": "americas",
    "names": {
     "en": "Cuba",
     "nl": "Cuba"
@@ -1092,7 +1092,7 @@
   {
    "code": "CUW",
    "iso2": "CW",
-   "region": "Caribbean",
+   "continent": "americas",
    "names": {
     "en": "Curaçao",
     "nl": "Curaçao"
@@ -1118,7 +1118,7 @@
   {
    "code": "CYM",
    "iso2": "KY",
-   "region": "Caribbean",
+   "continent": "americas",
    "names": {
     "en": "Cayman Islands",
     "nl": "Caymaneilanden"
@@ -1138,7 +1138,7 @@
   {
    "code": "CYP",
    "iso2": "CY",
-   "region": "Southern Europe",
+   "continent": "europe",
    "names": {
     "en": "Cyprus",
     "nl": "Cyprus"
@@ -1163,7 +1163,7 @@
   {
    "code": "CZE",
    "iso2": "CZ",
-   "region": "Central Europe",
+   "continent": "europe",
    "names": {
     "en": "Czechia",
     "nl": "Tsjechië"
@@ -1187,7 +1187,7 @@
   {
    "code": "DEU",
    "iso2": "DE",
-   "region": "Western Europe",
+   "continent": "europe",
    "names": {
     "en": "Germany",
     "nl": "Duitsland"
@@ -1210,7 +1210,7 @@
   {
    "code": "DJI",
    "iso2": "DJ",
-   "region": "Eastern Africa",
+   "continent": "africa",
    "names": {
     "en": "Djibouti",
     "nl": "Djibouti"
@@ -1237,7 +1237,7 @@
   {
    "code": "DMA",
    "iso2": "DM",
-   "region": "Caribbean",
+   "continent": "americas",
    "names": {
     "en": "Dominica",
     "nl": "Dominica"
@@ -1261,7 +1261,7 @@
   {
    "code": "DNK",
    "iso2": "DK",
-   "region": "Northern Europe",
+   "continent": "europe",
    "names": {
     "en": "Denmark",
     "nl": "Denemarken"
@@ -1285,7 +1285,7 @@
   {
    "code": "DOM",
    "iso2": "DO",
-   "region": "Caribbean",
+   "continent": "americas",
    "names": {
     "en": "Dominican Republic",
     "nl": "Dominicaanse Republiek"
@@ -1305,7 +1305,7 @@
   {
    "code": "DZA",
    "iso2": "DZ",
-   "region": "Northern Africa",
+   "continent": "africa",
    "names": {
     "en": "Algeria",
     "nl": "Algerije"
@@ -1329,7 +1329,7 @@
   {
    "code": "ECU",
    "iso2": "EC",
-   "region": "South America",
+   "continent": "americas",
    "names": {
     "en": "Ecuador",
     "nl": "Ecuador"
@@ -1352,7 +1352,7 @@
   {
    "code": "EGY",
    "iso2": "EG",
-   "region": "Northern Africa",
+   "continent": "africa",
    "names": {
     "en": "Egypt",
     "nl": "Egypte"
@@ -1375,7 +1375,7 @@
   {
    "code": "ERI",
    "iso2": "ER",
-   "region": "Eastern Africa",
+   "continent": "africa",
    "names": {
     "en": "Eritrea",
     "nl": "Eritrea"
@@ -1399,7 +1399,7 @@
   {
    "code": "ESP",
    "iso2": "ES",
-   "region": "Southern Europe",
+   "continent": "europe",
    "names": {
     "en": "Spain",
     "nl": "Spanje"
@@ -1422,7 +1422,7 @@
   {
    "code": "EST",
    "iso2": "EE",
-   "region": "Northern Europe",
+   "continent": "europe",
    "names": {
     "en": "Estonia",
     "nl": "Estland"
@@ -1446,7 +1446,7 @@
   {
    "code": "ETH",
    "iso2": "ET",
-   "region": "Eastern Africa",
+   "continent": "africa",
    "names": {
     "en": "Ethiopia",
     "nl": "Ethiopië"
@@ -1468,7 +1468,7 @@
   {
    "code": "FIN",
    "iso2": "FI",
-   "region": "Northern Europe",
+   "continent": "europe",
    "names": {
     "en": "Finland",
     "nl": "Finland"
@@ -1493,7 +1493,7 @@
   {
    "code": "FJI",
    "iso2": "FJ",
-   "region": "Melanesia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Fiji",
     "nl": "Fiji"
@@ -1518,7 +1518,7 @@
   {
    "code": "FRA",
    "iso2": "FR",
-   "region": "Western Europe",
+   "continent": "europe",
    "names": {
     "en": "France",
     "nl": "Frankrijk"
@@ -1541,7 +1541,7 @@
   {
    "code": "FRO",
    "iso2": "FO",
-   "region": "Northern Europe",
+   "continent": "europe",
    "names": {
     "en": "Faroe Islands",
     "nl": "Faeröer"
@@ -1566,7 +1566,7 @@
   {
    "code": "FSM",
    "iso2": "FM",
-   "region": "Micronesia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Micronesia",
     "nl": "Micronesië"
@@ -1590,7 +1590,7 @@
   {
    "code": "GAB",
    "iso2": "GA",
-   "region": "Middle Africa",
+   "continent": "africa",
    "names": {
     "en": "Gabon",
     "nl": "Gabon"
@@ -1613,7 +1613,7 @@
   {
    "code": "GBR",
    "iso2": "GB",
-   "region": "Northern Europe",
+   "continent": "europe",
    "names": {
     "en": "United Kingdom",
     "nl": "Verenigd Koninkrijk"
@@ -1642,7 +1642,7 @@
   {
    "code": "GEO",
    "iso2": "GE",
-   "region": "Western Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Georgia",
     "nl": "Georgië"
@@ -1664,7 +1664,7 @@
   {
    "code": "GHA",
    "iso2": "GH",
-   "region": "Western Africa",
+   "continent": "africa",
    "names": {
     "en": "Ghana",
     "nl": "Ghana"
@@ -1686,7 +1686,7 @@
   {
    "code": "GIB",
    "iso2": "GI",
-   "region": "Southern Europe",
+   "continent": "europe",
    "names": {
     "en": "Gibraltar",
     "nl": "Gibraltar"
@@ -1706,7 +1706,7 @@
   {
    "code": "GIN",
    "iso2": "GN",
-   "region": "Western Africa",
+   "continent": "africa",
    "names": {
     "en": "Guinea",
     "nl": "Guinee"
@@ -1729,7 +1729,7 @@
   {
    "code": "GMB",
    "iso2": "GM",
-   "region": "Western Africa",
+   "continent": "africa",
    "names": {
     "en": "Gambia",
     "nl": "Gambia"
@@ -1752,7 +1752,7 @@
   {
    "code": "GNB",
    "iso2": "GW",
-   "region": "Western Africa",
+   "continent": "africa",
    "names": {
     "en": "Guinea-Bissau",
     "nl": "Guinee-Bissau"
@@ -1775,7 +1775,7 @@
   {
    "code": "GNQ",
    "iso2": "GQ",
-   "region": "Middle Africa",
+   "continent": "africa",
    "names": {
     "en": "Equatorial Guinea",
     "nl": "Equatoriaal-Guinea"
@@ -1800,7 +1800,7 @@
   {
    "code": "GRC",
    "iso2": "GR",
-   "region": "Southern Europe",
+   "continent": "europe",
    "names": {
     "en": "Greece",
     "nl": "Griekenland"
@@ -1823,7 +1823,7 @@
   {
    "code": "GRD",
    "iso2": "GD",
-   "region": "Caribbean",
+   "continent": "americas",
    "names": {
     "en": "Grenada",
     "nl": "Grenada"
@@ -1843,7 +1843,7 @@
   {
    "code": "GRL",
    "iso2": "GL",
-   "region": "North America",
+   "continent": "americas",
    "names": {
     "en": "Greenland",
     "nl": "Groenland"
@@ -1864,7 +1864,7 @@
   {
    "code": "GTM",
    "iso2": "GT",
-   "region": "Central America",
+   "continent": "americas",
    "names": {
     "en": "Guatemala",
     "nl": "Guatemala"
@@ -1886,7 +1886,7 @@
   {
    "code": "GUM",
    "iso2": "GU",
-   "region": "Micronesia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Guam",
     "nl": "Guam"
@@ -1907,7 +1907,7 @@
   {
    "code": "GUY",
    "iso2": "GY",
-   "region": "South America",
+   "continent": "americas",
    "names": {
     "en": "Guyana",
     "nl": "Guyana"
@@ -1927,32 +1927,9 @@
    ]
   },
   {
-   "code": "HKG",
-   "iso2": "HK",
-   "region": "Eastern Asia",
-   "names": {
-    "en": "Hong Kong",
-    "nl": "Hongkong"
-   },
-   "accepted": {
-    "en": [
-     "Hong Kong",
-     "Hong Kong Special Administrative Region of the People's Republic of China",
-     "Hong Kong SAR, China"
-    ],
-    "nl": [
-     "Hongkong",
-     "Hong Kong Speciale Administratieve Regio van de Volksrepubliek China"
-    ]
-   },
-   "capitals": [
-    "City of Victoria"
-   ]
-  },
-  {
    "code": "HND",
    "iso2": "HN",
-   "region": "Central America",
+   "continent": "americas",
    "names": {
     "en": "Honduras",
     "nl": "Honduras"
@@ -1975,7 +1952,7 @@
   {
    "code": "HRV",
    "iso2": "HR",
-   "region": "Southeast Europe",
+   "continent": "europe",
    "names": {
     "en": "Croatia",
     "nl": "Kroatië"
@@ -1999,7 +1976,7 @@
   {
    "code": "HTI",
    "iso2": "HT",
-   "region": "Caribbean",
+   "continent": "americas",
    "names": {
     "en": "Haiti",
     "nl": "Haïti"
@@ -2023,7 +2000,7 @@
   {
    "code": "HUN",
    "iso2": "HU",
-   "region": "Central Europe",
+   "continent": "europe",
    "names": {
     "en": "Hungary",
     "nl": "Hongarije"
@@ -2043,7 +2020,7 @@
   {
    "code": "IDN",
    "iso2": "ID",
-   "region": "South-Eastern Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Indonesia",
     "nl": "Indonesië"
@@ -2066,7 +2043,7 @@
   {
    "code": "IMN",
    "iso2": "IM",
-   "region": "Northern Europe",
+   "continent": "europe",
    "names": {
     "en": "Isle of Man",
     "nl": "Isle of Man"
@@ -2091,7 +2068,7 @@
   {
    "code": "IND",
    "iso2": "IN",
-   "region": "Southern Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "India",
     "nl": "India"
@@ -2115,7 +2092,7 @@
   {
    "code": "IRL",
    "iso2": "IE",
-   "region": "Northern Europe",
+   "continent": "europe",
    "names": {
     "en": "Ireland",
     "nl": "Ierland"
@@ -2139,7 +2116,7 @@
   {
    "code": "IRN",
    "iso2": "IR",
-   "region": "Southern Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Iran",
     "nl": "Iran"
@@ -2164,7 +2141,7 @@
   {
    "code": "IRQ",
    "iso2": "IQ",
-   "region": "Western Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Iraq",
     "nl": "Irak"
@@ -2187,7 +2164,7 @@
   {
    "code": "ISL",
    "iso2": "IS",
-   "region": "Northern Europe",
+   "continent": "europe",
    "names": {
     "en": "Iceland",
     "nl": "IJsland"
@@ -2210,7 +2187,7 @@
   {
    "code": "ISR",
    "iso2": "IL",
-   "region": "Western Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Israel",
     "nl": "Israël"
@@ -2233,7 +2210,7 @@
   {
    "code": "ITA",
    "iso2": "IT",
-   "region": "Southern Europe",
+   "continent": "europe",
    "names": {
     "en": "Italy",
     "nl": "Italië"
@@ -2256,7 +2233,7 @@
   {
    "code": "JAM",
    "iso2": "JM",
-   "region": "Caribbean",
+   "continent": "americas",
    "names": {
     "en": "Jamaica",
     "nl": "Jamaica"
@@ -2276,7 +2253,7 @@
   {
    "code": "JOR",
    "iso2": "JO",
-   "region": "Western Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Jordan",
     "nl": "Jordanië"
@@ -2299,7 +2276,7 @@
   {
    "code": "JPN",
    "iso2": "JP",
-   "region": "Eastern Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Japan",
     "nl": "Japan"
@@ -2321,7 +2298,7 @@
   {
    "code": "KAZ",
    "iso2": "KZ",
-   "region": "Central Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Kazakhstan",
     "nl": "Kazachstan"
@@ -2346,7 +2323,7 @@
   {
    "code": "KEN",
    "iso2": "KE",
-   "region": "Eastern Africa",
+   "continent": "africa",
    "names": {
     "en": "Kenya",
     "nl": "Kenia"
@@ -2369,7 +2346,7 @@
   {
    "code": "KGZ",
    "iso2": "KG",
-   "region": "Central Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Kyrgyzstan",
     "nl": "Kirgizië"
@@ -2392,7 +2369,7 @@
   {
    "code": "KHM",
    "iso2": "KH",
-   "region": "South-Eastern Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Cambodia",
     "nl": "Cambodja"
@@ -2414,7 +2391,7 @@
   {
    "code": "KIR",
    "iso2": "KI",
-   "region": "Micronesia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Kiribati",
     "nl": "Kiribati"
@@ -2438,7 +2415,7 @@
   {
    "code": "KNA",
    "iso2": "KN",
-   "region": "Caribbean",
+   "continent": "americas",
    "names": {
     "en": "Saint Kitts and Nevis",
     "nl": "Saint Kitts en Nevis"
@@ -2465,7 +2442,7 @@
   {
    "code": "KOR",
    "iso2": "KR",
-   "region": "Eastern Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "South Korea",
     "nl": "Zuid-Korea"
@@ -2489,7 +2466,7 @@
   {
    "code": "KWT",
    "iso2": "KW",
-   "region": "Western Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Kuwait",
     "nl": "Koeweit"
@@ -2512,7 +2489,7 @@
   {
    "code": "LAO",
    "iso2": "LA",
-   "region": "South-Eastern Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Laos",
     "nl": "Laos"
@@ -2537,7 +2514,7 @@
   {
    "code": "LBN",
    "iso2": "LB",
-   "region": "Western Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Lebanon",
     "nl": "Libanon"
@@ -2560,7 +2537,7 @@
   {
    "code": "LBR",
    "iso2": "LR",
-   "region": "Western Africa",
+   "continent": "africa",
    "names": {
     "en": "Liberia",
     "nl": "Liberia"
@@ -2582,7 +2559,7 @@
   {
    "code": "LBY",
    "iso2": "LY",
-   "region": "Northern Africa",
+   "continent": "africa",
    "names": {
     "en": "Libya",
     "nl": "Libië"
@@ -2605,7 +2582,7 @@
   {
    "code": "LCA",
    "iso2": "LC",
-   "region": "Caribbean",
+   "continent": "americas",
    "names": {
     "en": "Saint Lucia",
     "nl": "Saint Lucia"
@@ -2626,7 +2603,7 @@
   {
    "code": "LIE",
    "iso2": "LI",
-   "region": "Western Europe",
+   "continent": "europe",
    "names": {
     "en": "Liechtenstein",
     "nl": "Liechtenstein"
@@ -2649,7 +2626,7 @@
   {
    "code": "LKA",
    "iso2": "LK",
-   "region": "Southern Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Sri Lanka",
     "nl": "Sri Lanka"
@@ -2672,7 +2649,7 @@
   {
    "code": "LSO",
    "iso2": "LS",
-   "region": "Southern Africa",
+   "continent": "africa",
    "names": {
     "en": "Lesotho",
     "nl": "Lesotho"
@@ -2695,7 +2672,7 @@
   {
    "code": "LTU",
    "iso2": "LT",
-   "region": "Northern Europe",
+   "continent": "europe",
    "names": {
     "en": "Lithuania",
     "nl": "Litouwen"
@@ -2718,7 +2695,7 @@
   {
    "code": "LUX",
    "iso2": "LU",
-   "region": "Western Europe",
+   "continent": "europe",
    "names": {
     "en": "Luxembourg",
     "nl": "Luxemburg"
@@ -2743,7 +2720,7 @@
   {
    "code": "LVA",
    "iso2": "LV",
-   "region": "Northern Europe",
+   "continent": "europe",
    "names": {
     "en": "Latvia",
     "nl": "Letland"
@@ -2764,31 +2741,9 @@
    ]
   },
   {
-   "code": "MAC",
-   "iso2": "MO",
-   "region": "Eastern Asia",
-   "names": {
-    "en": "Macao",
-    "nl": "Macau"
-   },
-   "accepted": {
-    "en": [
-     "Macao",
-     "Macao Special Administrative Region of the People's Republic of China",
-     "Macao SAR, China",
-     "Região Administrativa Especial de Macau da República Popular da China"
-    ],
-    "nl": [
-     "Macau",
-     "Speciale Administratieve Regio Macau van de Volksrepubliek China"
-    ]
-   },
-   "capitals": []
-  },
-  {
    "code": "MAF",
    "iso2": "MF",
-   "region": "Caribbean",
+   "continent": "americas",
    "names": {
     "en": "Saint Martin",
     "nl": "Saint-Martin"
@@ -2815,7 +2770,7 @@
   {
    "code": "MAR",
    "iso2": "MA",
-   "region": "Northern Africa",
+   "continent": "africa",
    "names": {
     "en": "Morocco",
     "nl": "Marokko"
@@ -2838,7 +2793,7 @@
   {
    "code": "MCO",
    "iso2": "MC",
-   "region": "Western Europe",
+   "continent": "europe",
    "names": {
     "en": "Monaco",
     "nl": "Monaco"
@@ -2861,7 +2816,7 @@
   {
    "code": "MDA",
    "iso2": "MD",
-   "region": "Eastern Europe",
+   "continent": "europe",
    "names": {
     "en": "Moldova",
     "nl": "Moldavië"
@@ -2885,7 +2840,7 @@
   {
    "code": "MDG",
    "iso2": "MG",
-   "region": "Eastern Africa",
+   "continent": "africa",
    "names": {
     "en": "Madagascar",
     "nl": "Madagaskar"
@@ -2909,7 +2864,7 @@
   {
    "code": "MDV",
    "iso2": "MV",
-   "region": "Southern Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Maldives",
     "nl": "Maldiven"
@@ -2933,7 +2888,7 @@
   {
    "code": "MEX",
    "iso2": "MX",
-   "region": "North America",
+   "continent": "americas",
    "names": {
     "en": "Mexico",
     "nl": "Mexico"
@@ -2957,7 +2912,7 @@
   {
    "code": "MHL",
    "iso2": "MH",
-   "region": "Micronesia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Marshall Islands",
     "nl": "Marshalleilanden"
@@ -2979,7 +2934,7 @@
   {
    "code": "MKD",
    "iso2": "MK",
-   "region": "Southeast Europe",
+   "continent": "europe",
    "names": {
     "en": "North Macedonia",
     "nl": "Noord-Macedonië"
@@ -3005,7 +2960,7 @@
   {
    "code": "MLI",
    "iso2": "ML",
-   "region": "Western Africa",
+   "continent": "africa",
    "names": {
     "en": "Mali",
     "nl": "Mali"
@@ -3028,7 +2983,7 @@
   {
    "code": "MLT",
    "iso2": "MT",
-   "region": "Southern Europe",
+   "continent": "europe",
    "names": {
     "en": "Malta",
     "nl": "Malta"
@@ -3051,7 +3006,7 @@
   {
    "code": "MMR",
    "iso2": "MM",
-   "region": "South-Eastern Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Myanmar",
     "nl": "Myanmar"
@@ -3077,7 +3032,7 @@
   {
    "code": "MNE",
    "iso2": "ME",
-   "region": "Southeast Europe",
+   "continent": "europe",
    "names": {
     "en": "Montenegro",
     "nl": "Montenegro"
@@ -3098,7 +3053,7 @@
   {
    "code": "MNG",
    "iso2": "MN",
-   "region": "Eastern Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Mongolia",
     "nl": "Mongolië"
@@ -3118,7 +3073,7 @@
   {
    "code": "MNP",
    "iso2": "MP",
-   "region": "Micronesia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Northern Mariana Islands",
     "nl": "Noordelijke Marianeneilanden"
@@ -3141,7 +3096,7 @@
   {
    "code": "MOZ",
    "iso2": "MZ",
-   "region": "Eastern Africa",
+   "continent": "africa",
    "names": {
     "en": "Mozambique",
     "nl": "Mozambique"
@@ -3164,7 +3119,7 @@
   {
    "code": "MRT",
    "iso2": "MR",
-   "region": "Western Africa",
+   "continent": "africa",
    "names": {
     "en": "Mauritania",
     "nl": "Mauritanië"
@@ -3186,7 +3141,7 @@
   {
    "code": "MUS",
    "iso2": "MU",
-   "region": "Eastern Africa",
+   "continent": "africa",
    "names": {
     "en": "Mauritius",
     "nl": "Mauritius"
@@ -3209,7 +3164,7 @@
   {
    "code": "MWI",
    "iso2": "MW",
-   "region": "Eastern Africa",
+   "continent": "africa",
    "names": {
     "en": "Malawi",
     "nl": "Malawi"
@@ -3231,7 +3186,7 @@
   {
    "code": "MYS",
    "iso2": "MY",
-   "region": "South-Eastern Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Malaysia",
     "nl": "Maleisië"
@@ -3251,7 +3206,7 @@
   {
    "code": "NAM",
    "iso2": "NA",
-   "region": "Southern Africa",
+   "continent": "africa",
    "names": {
     "en": "Namibia",
     "nl": "Namibië"
@@ -3274,7 +3229,7 @@
   {
    "code": "NCL",
    "iso2": "NC",
-   "region": "Melanesia",
+   "continent": "asia-oceania",
    "names": {
     "en": "New Caledonia",
     "nl": "Nieuw-Caledonië"
@@ -3295,7 +3250,7 @@
   {
    "code": "NER",
    "iso2": "NE",
-   "region": "Western Africa",
+   "continent": "africa",
    "names": {
     "en": "Niger",
     "nl": "Niger"
@@ -3318,7 +3273,7 @@
   {
    "code": "NGA",
    "iso2": "NG",
-   "region": "Western Africa",
+   "continent": "africa",
    "names": {
     "en": "Nigeria",
     "nl": "Nigeria"
@@ -3342,7 +3297,7 @@
   {
    "code": "NIC",
    "iso2": "NI",
-   "region": "Central America",
+   "continent": "americas",
    "names": {
     "en": "Nicaragua",
     "nl": "Nicaragua"
@@ -3365,7 +3320,7 @@
   {
    "code": "NLD",
    "iso2": "NL",
-   "region": "Western Europe",
+   "continent": "europe",
    "names": {
     "en": "Netherlands",
     "nl": "Nederland"
@@ -3390,7 +3345,7 @@
   {
    "code": "NOR",
    "iso2": "NO",
-   "region": "Northern Europe",
+   "continent": "europe",
    "names": {
     "en": "Norway",
     "nl": "Noorwegen"
@@ -3416,7 +3371,7 @@
   {
    "code": "NPL",
    "iso2": "NP",
-   "region": "Southern Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Nepal",
     "nl": "Nepal"
@@ -3439,7 +3394,7 @@
   {
    "code": "NRU",
    "iso2": "NR",
-   "region": "Micronesia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Nauru",
     "nl": "Nauru"
@@ -3464,7 +3419,7 @@
   {
    "code": "NZL",
    "iso2": "NZ",
-   "region": "Australia and New Zealand",
+   "continent": "asia-oceania",
    "names": {
     "en": "New Zealand",
     "nl": "Nieuw-Zeeland"
@@ -3486,7 +3441,7 @@
   {
    "code": "OMN",
    "iso2": "OM",
-   "region": "Western Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Oman",
     "nl": "Oman"
@@ -3508,7 +3463,7 @@
   {
    "code": "PAK",
    "iso2": "PK",
-   "region": "Southern Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Pakistan",
     "nl": "Pakistan"
@@ -3532,7 +3487,7 @@
   {
    "code": "PAN",
    "iso2": "PA",
-   "region": "Central America",
+   "continent": "americas",
    "names": {
     "en": "Panama",
     "nl": "Panama"
@@ -3555,7 +3510,7 @@
   {
    "code": "PER",
    "iso2": "PE",
-   "region": "South America",
+   "continent": "americas",
    "names": {
     "en": "Peru",
     "nl": "Peru"
@@ -3578,7 +3533,7 @@
   {
    "code": "PHL",
    "iso2": "PH",
-   "region": "South-Eastern Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Philippines",
     "nl": "Filipijnen"
@@ -3601,7 +3556,7 @@
   {
    "code": "PLW",
    "iso2": "PW",
-   "region": "Micronesia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Palau",
     "nl": "Palau"
@@ -3624,7 +3579,7 @@
   {
    "code": "PNG",
    "iso2": "PG",
-   "region": "Melanesia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Papua New Guinea",
     "nl": "Papoea-Nieuw-Guinea"
@@ -3647,7 +3602,7 @@
   {
    "code": "POL",
    "iso2": "PL",
-   "region": "Central Europe",
+   "continent": "europe",
    "names": {
     "en": "Poland",
     "nl": "Polen"
@@ -3670,7 +3625,7 @@
   {
    "code": "PRI",
    "iso2": "PR",
-   "region": "Caribbean",
+   "continent": "americas",
    "names": {
     "en": "Puerto Rico",
     "nl": "Puerto Rico"
@@ -3694,7 +3649,7 @@
   {
    "code": "PRK",
    "iso2": "KP",
-   "region": "Eastern Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "North Korea",
     "nl": "Noord-Korea"
@@ -3720,7 +3675,7 @@
   {
    "code": "PRT",
    "iso2": "PT",
-   "region": "Southern Europe",
+   "continent": "europe",
    "names": {
     "en": "Portugal",
     "nl": "Portugal"
@@ -3744,7 +3699,7 @@
   {
    "code": "PRY",
    "iso2": "PY",
-   "region": "South America",
+   "continent": "americas",
    "names": {
     "en": "Paraguay",
     "nl": "Paraguay"
@@ -3768,7 +3723,7 @@
   {
    "code": "PSE",
    "iso2": "PS",
-   "region": "Western Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Palestine",
     "nl": "Palestina"
@@ -3796,7 +3751,7 @@
   {
    "code": "PYF",
    "iso2": "PF",
-   "region": "Polynesia",
+   "continent": "asia-oceania",
    "names": {
     "en": "French Polynesia",
     "nl": "Frans-Polynesië"
@@ -3818,7 +3773,7 @@
   {
    "code": "QAT",
    "iso2": "QA",
-   "region": "Western Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Qatar",
     "nl": "Qatar"
@@ -3841,7 +3796,7 @@
   {
    "code": "ROU",
    "iso2": "RO",
-   "region": "Southeast Europe",
+   "continent": "europe",
    "names": {
     "en": "Romania",
     "nl": "Roemenië"
@@ -3864,7 +3819,7 @@
   {
    "code": "RUS",
    "iso2": "RU",
-   "region": "Eastern Europe",
+   "continent": "europe",
    "names": {
     "en": "Russia",
     "nl": "Rusland"
@@ -3886,7 +3841,7 @@
   {
    "code": "RWA",
    "iso2": "RW",
-   "region": "Eastern Africa",
+   "continent": "africa",
    "names": {
     "en": "Rwanda",
     "nl": "Rwanda"
@@ -3910,7 +3865,7 @@
   {
    "code": "SAU",
    "iso2": "SA",
-   "region": "Western Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Saudi Arabia",
     "nl": "Saoedi-Arabië"
@@ -3934,7 +3889,7 @@
   {
    "code": "SDN",
    "iso2": "SD",
-   "region": "Northern Africa",
+   "continent": "africa",
    "names": {
     "en": "Sudan",
     "nl": "Soedan"
@@ -3957,7 +3912,7 @@
   {
    "code": "SEN",
    "iso2": "SN",
-   "region": "Western Africa",
+   "continent": "africa",
    "names": {
     "en": "Senegal",
     "nl": "Senegal"
@@ -3980,7 +3935,7 @@
   {
    "code": "SGP",
    "iso2": "SG",
-   "region": "South-Eastern Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Singapore",
     "nl": "Singapore"
@@ -4004,7 +3959,7 @@
   {
    "code": "SLB",
    "iso2": "SB",
-   "region": "Melanesia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Solomon Islands",
     "nl": "Salomonseilanden"
@@ -4025,7 +3980,7 @@
   {
    "code": "SLE",
    "iso2": "SL",
-   "region": "Western Africa",
+   "continent": "africa",
    "names": {
     "en": "Sierra Leone",
     "nl": "Sierra Leone"
@@ -4047,7 +4002,7 @@
   {
    "code": "SLV",
    "iso2": "SV",
-   "region": "Central America",
+   "continent": "americas",
    "names": {
     "en": "El Salvador",
     "nl": "El Salvador"
@@ -4070,7 +4025,7 @@
   {
    "code": "SMR",
    "iso2": "SM",
-   "region": "Southern Europe",
+   "continent": "europe",
    "names": {
     "en": "San Marino",
     "nl": "San Marino"
@@ -4094,7 +4049,7 @@
   {
    "code": "SOM",
    "iso2": "SO",
-   "region": "Eastern Africa",
+   "continent": "africa",
    "names": {
     "en": "Somalia",
     "nl": "Somalië"
@@ -4120,7 +4075,7 @@
   {
    "code": "SRB",
    "iso2": "RS",
-   "region": "Southeast Europe",
+   "continent": "europe",
    "names": {
     "en": "Serbia",
     "nl": "Servië"
@@ -4144,7 +4099,7 @@
   {
    "code": "SSD",
    "iso2": "SS",
-   "region": "Middle Africa",
+   "continent": "africa",
    "names": {
     "en": "South Sudan",
     "nl": "Zuid-Soedan"
@@ -4166,7 +4121,7 @@
   {
    "code": "STP",
    "iso2": "ST",
-   "region": "Middle Africa",
+   "continent": "africa",
    "names": {
     "en": "São Tomé and Príncipe",
     "nl": "Sao Tomé en Principe"
@@ -4191,7 +4146,7 @@
   {
    "code": "SUR",
    "iso2": "SR",
-   "region": "South America",
+   "continent": "americas",
    "names": {
     "en": "Suriname",
     "nl": "Suriname"
@@ -4216,7 +4171,7 @@
   {
    "code": "SVK",
    "iso2": "SK",
-   "region": "Central Europe",
+   "continent": "europe",
    "names": {
     "en": "Slovakia",
     "nl": "Slowakije"
@@ -4239,7 +4194,7 @@
   {
    "code": "SVN",
    "iso2": "SI",
-   "region": "Central Europe",
+   "continent": "europe",
    "names": {
     "en": "Slovenia",
     "nl": "Slovenië"
@@ -4262,7 +4217,7 @@
   {
    "code": "SWE",
    "iso2": "SE",
-   "region": "Northern Europe",
+   "continent": "europe",
    "names": {
     "en": "Sweden",
     "nl": "Zweden"
@@ -4285,7 +4240,7 @@
   {
    "code": "SWZ",
    "iso2": "SZ",
-   "region": "Southern Africa",
+   "continent": "africa",
    "names": {
     "en": "Eswatini",
     "nl": "Swaziland"
@@ -4313,7 +4268,7 @@
   {
    "code": "SXM",
    "iso2": "SX",
-   "region": "Caribbean",
+   "continent": "americas",
    "names": {
     "en": "Sint Maarten",
     "nl": "Sint Maarten"
@@ -4336,7 +4291,7 @@
   {
    "code": "SYC",
    "iso2": "SC",
-   "region": "Eastern Africa",
+   "continent": "africa",
    "names": {
     "en": "Seychelles",
     "nl": "Seychellen"
@@ -4360,7 +4315,7 @@
   {
    "code": "SYR",
    "iso2": "SY",
-   "region": "Western Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Syria",
     "nl": "Syrië"
@@ -4382,7 +4337,7 @@
   {
    "code": "TCA",
    "iso2": "TC",
-   "region": "Caribbean",
+   "continent": "americas",
    "names": {
     "en": "Turks and Caicos Islands",
     "nl": "Turks-en Caicoseilanden"
@@ -4402,7 +4357,7 @@
   {
    "code": "TCD",
    "iso2": "TD",
-   "region": "Middle Africa",
+   "continent": "africa",
    "names": {
     "en": "Chad",
     "nl": "Tsjaad"
@@ -4426,7 +4381,7 @@
   {
    "code": "TGO",
    "iso2": "TG",
-   "region": "Western Africa",
+   "continent": "africa",
    "names": {
     "en": "Togo",
     "nl": "Togo"
@@ -4450,7 +4405,7 @@
   {
    "code": "THA",
    "iso2": "TH",
-   "region": "South-Eastern Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Thailand",
     "nl": "Thailand"
@@ -4475,7 +4430,7 @@
   {
    "code": "TJK",
    "iso2": "TJ",
-   "region": "Central Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Tajikistan",
     "nl": "Tadzjikistan"
@@ -4498,7 +4453,7 @@
   {
    "code": "TKM",
    "iso2": "TM",
-   "region": "Central Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Turkmenistan",
     "nl": "Turkmenistan"
@@ -4518,7 +4473,7 @@
   {
    "code": "TLS",
    "iso2": "TL",
-   "region": "South-Eastern Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Timor-Leste",
     "nl": "Oost-Timor"
@@ -4547,7 +4502,7 @@
   {
    "code": "TON",
    "iso2": "TO",
-   "region": "Polynesia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Tonga",
     "nl": "Tonga"
@@ -4569,7 +4524,7 @@
   {
    "code": "TTO",
    "iso2": "TT",
-   "region": "Caribbean",
+   "continent": "americas",
    "names": {
     "en": "Trinidad and Tobago",
     "nl": "Trinidad en Tobago"
@@ -4592,7 +4547,7 @@
   {
    "code": "TUN",
    "iso2": "TN",
-   "region": "Northern Africa",
+   "continent": "africa",
    "names": {
     "en": "Tunisia",
     "nl": "Tunesië"
@@ -4616,7 +4571,7 @@
   {
    "code": "TUR",
    "iso2": "TR",
-   "region": "Western Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Türkiye",
     "nl": "Turkije"
@@ -4643,7 +4598,7 @@
   {
    "code": "TUV",
    "iso2": "TV",
-   "region": "Polynesia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Tuvalu",
     "nl": "Tuvalu"
@@ -4663,7 +4618,7 @@
   {
    "code": "TWN",
    "iso2": "TW",
-   "region": "Eastern Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Taiwan",
     "nl": "Taiwan"
@@ -4689,7 +4644,7 @@
   {
    "code": "TZA",
    "iso2": "TZ",
-   "region": "Eastern Africa",
+   "continent": "africa",
    "names": {
     "en": "Tanzania",
     "nl": "Tanzania"
@@ -4713,7 +4668,7 @@
   {
    "code": "UGA",
    "iso2": "UG",
-   "region": "Eastern Africa",
+   "continent": "africa",
    "names": {
     "en": "Uganda",
     "nl": "Oeganda"
@@ -4736,7 +4691,7 @@
   {
    "code": "UKR",
    "iso2": "UA",
-   "region": "Eastern Europe",
+   "continent": "europe",
    "names": {
     "en": "Ukraine",
     "nl": "Oekraïne"
@@ -4757,7 +4712,7 @@
   {
    "code": "URY",
    "iso2": "UY",
-   "region": "South America",
+   "continent": "americas",
    "names": {
     "en": "Uruguay",
     "nl": "Uruguay"
@@ -4780,7 +4735,7 @@
   {
    "code": "USA",
    "iso2": "US",
-   "region": "North America",
+   "continent": "americas",
    "names": {
     "en": "United States",
     "nl": "Verenigde Staten"
@@ -4808,7 +4763,7 @@
   {
    "code": "UZB",
    "iso2": "UZ",
-   "region": "Central Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Uzbekistan",
     "nl": "Oezbekistan"
@@ -4831,7 +4786,7 @@
   {
    "code": "VCT",
    "iso2": "VC",
-   "region": "Caribbean",
+   "continent": "americas",
    "names": {
     "en": "Saint Vincent and the Grenadines",
     "nl": "Saint Vincent en de Grenadines"
@@ -4855,7 +4810,7 @@
   {
    "code": "VEN",
    "iso2": "VE",
-   "region": "South America",
+   "continent": "americas",
    "names": {
     "en": "Venezuela",
     "nl": "Venezuela"
@@ -4880,7 +4835,7 @@
   {
    "code": "VGB",
    "iso2": "VG",
-   "region": "Caribbean",
+   "continent": "americas",
    "names": {
     "en": "British Virgin Islands",
     "nl": "Britse Maagdeneilanden"
@@ -4902,7 +4857,7 @@
   {
    "code": "VIR",
    "iso2": "VI",
-   "region": "Caribbean",
+   "continent": "americas",
    "names": {
     "en": "United States Virgin Islands",
     "nl": "Amerikaanse Maagdeneilanden"
@@ -4928,7 +4883,7 @@
   {
    "code": "VNM",
    "iso2": "VN",
-   "region": "South-Eastern Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Vietnam",
     "nl": "Vietnam"
@@ -4952,7 +4907,7 @@
   {
    "code": "VUT",
    "iso2": "VU",
-   "region": "Melanesia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Vanuatu",
     "nl": "Vanuatu"
@@ -4976,7 +4931,7 @@
   {
    "code": "WSM",
    "iso2": "WS",
-   "region": "Polynesia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Samoa",
     "nl": "Samoa"
@@ -4998,7 +4953,7 @@
   {
    "code": "XKX",
    "iso2": "XK",
-   "region": "Southeast Europe",
+   "continent": "europe",
    "names": {
     "en": "Kosovo",
     "nl": "Kosovo"
@@ -5020,7 +4975,7 @@
   {
    "code": "YEM",
    "iso2": "YE",
-   "region": "Western Asia",
+   "continent": "asia-oceania",
    "names": {
     "en": "Yemen",
     "nl": "Jemen"
@@ -5045,7 +5000,7 @@
   {
    "code": "ZAF",
    "iso2": "ZA",
-   "region": "Southern Africa",
+   "continent": "africa",
    "names": {
     "en": "South Africa",
     "nl": "Zuid-Afrika"
@@ -5071,7 +5026,7 @@
   {
    "code": "ZMB",
    "iso2": "ZM",
-   "region": "Eastern Africa",
+   "continent": "africa",
    "names": {
     "en": "Zambia",
     "nl": "Zambia"
@@ -5093,7 +5048,7 @@
   {
    "code": "ZWE",
    "iso2": "ZW",
-   "region": "Eastern Africa",
+   "continent": "africa",
    "names": {
     "en": "Zimbabwe",
     "nl": "Zimbabwe"

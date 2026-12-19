@@ -1,5 +1,9 @@
 {
-  "_comment": "Hand-made country data. 'codeForName': ISO 3-letter codes for names in countries.txt that world-countries doesn't know. See NOTES.md.",
+  "_comment": "Hand-made country data. 'leaveOut': codes from countries.txt not asked in the game (their land is drawn as part of another country, see map-mapping.json). 'codeForName': ISO 3-letter codes for names in countries.txt that world-countries doesn't know. See NOTES.md.",
+  "leaveOut": [
+    "HKG",
+    "MAC"
+  ],
   "addToList": [
     {
       "id": "TWN",
@@ -48,7 +52,8 @@
       "capitals": [
         "Saint Helier",
         "Saint Peter Port"
-      ]
+      ],
+      "continent": "Europe"
     }
   }
 }

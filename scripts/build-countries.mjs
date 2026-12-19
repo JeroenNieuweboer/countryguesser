@@ -11,6 +11,8 @@ const aliases = read('../data/aliases.json');
 const wc = require('world-countries/countries.json');
 const wcByCode = new Map(wc.map((c) => [c.cca3, c]));
 const LANGS = ['en', 'nl'];
+// Practice continents: Asia with Oceania, North with South America (world-countries has one "Americas").
+const CONTINENT = { Europe: 'europe', Africa: 'africa', Asia: 'asia-oceania', Oceania: 'asia-oceania', Americas: 'americas' };
 const latin = (s) => /^[\p{Script=Latin}\p{N}\p{P}\p{Zs}'’]+$/u.test(s);
 
 // countries.txt: one World Bank name per line; single-letter lines are alphabet headings.
@@ -21,13 +23,14 @@ for (const c of wc)
   for (const n of [c.name.common, c.name.official, ...c.altSpellings])
     wcByName.set(key(n), [...new Set([...(wcByName.get(key(n)) ?? []), c.cca3])]);
 const lines = readFileSync(new URL('../countries.txt', import.meta.url), 'utf8').split(/\r?\n/).map((l) => l.trim());
+const leaveOut = new Set(extra.leaveOut);
 const list = [...lines.filter((l) => l && !/^\p{L}$/u.test(l)), ...extra.addToList.map((e) => e.name)].map((name) => {
   const found = wcByName.get(key(name)) ?? [];
   const id = extra.codeForName[name] ?? (found.length === 1 ? found[0] : null);
   if (!id) problems.push(`"${name}": no code (add it to codeForName in data/extra-countries.json)`);
   const w = wcByCode.get(extra.worldCountriesCode[id] ?? id);
-  return { id, name, iso2: w?.cca2 ?? '', region: w?.subregion || w?.region || 'Europe' };
-});
+  return { id, name, iso2: w?.cca2 ?? '', continent: CONTINENT[extra.ownEntries[id]?.continent ?? w?.region] };
+}).filter((e) => !leaveOut.has(e.id));
 const dupes = list.map((e) => e.id).filter((id, i, a) => id && a.indexOf(id) !== i);
 if (dupes.length) problems.push(`codes used twice: ${dupes.join(', ')}`);
 if (problems.length) throw new Error('Country list problems:\n' + problems.join('\n'));
@@ -54,7 +57,7 @@ const countries = list.map((e) => {
   return {
     code: e.id,
     iso2: e.iso2,
-    region: e.region,
+    continent: e.continent,
     names,
     accepted,
     capitals: own?.capitals ?? w?.capital ?? [],

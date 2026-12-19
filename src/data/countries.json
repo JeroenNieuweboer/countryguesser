@@ -1,8 +1,9 @@
 {
- "count": 216,
+ "count": 218,
  "countries": [
   {
    "code": "ABW",
+   "status": "country",
    "iso2": "AW",
    "continent": "americas",
    "names": {
@@ -23,6 +24,7 @@
   },
   {
    "code": "AFG",
+   "status": "country",
    "iso2": "AF",
    "continent": "asia-oceania",
    "names": {
@@ -46,6 +48,7 @@
   },
   {
    "code": "AGO",
+   "status": "country",
    "iso2": "AO",
    "continent": "africa",
    "names": {
@@ -70,6 +73,7 @@
   },
   {
    "code": "ALB",
+   "status": "country",
    "iso2": "AL",
    "continent": "europe",
    "names": {
@@ -95,6 +99,7 @@
   },
   {
    "code": "AND",
+   "status": "country",
    "iso2": "AD",
    "continent": "europe",
    "names": {
@@ -118,6 +123,7 @@
   },
   {
    "code": "ARE",
+   "status": "country",
    "iso2": "AE",
    "continent": "asia-oceania",
    "names": {
@@ -142,6 +148,7 @@
   },
   {
    "code": "ARG",
+   "status": "country",
    "iso2": "AR",
    "continent": "americas",
    "names": {
@@ -165,6 +172,7 @@
   },
   {
    "code": "ARM",
+   "status": "country",
    "iso2": "AM",
    "continent": "asia-oceania",
    "names": {
@@ -188,6 +196,7 @@
   },
   {
    "code": "ASM",
+   "status": "territory",
    "iso2": "AS",
    "continent": "asia-oceania",
    "names": {
@@ -211,6 +220,7 @@
   },
   {
    "code": "ATG",
+   "status": "country",
    "iso2": "AG",
    "continent": "americas",
    "names": {
@@ -231,6 +241,7 @@
   },
   {
    "code": "AUS",
+   "status": "country",
    "iso2": "AU",
    "continent": "asia-oceania",
    "names": {
@@ -253,6 +264,7 @@
   },
   {
    "code": "AUT",
+   "status": "country",
    "iso2": "AT",
    "continent": "europe",
    "names": {
@@ -277,6 +289,7 @@
   },
   {
    "code": "AZE",
+   "status": "country",
    "iso2": "AZ",
    "continent": "asia-oceania",
    "names": {
@@ -300,6 +313,7 @@
   },
   {
    "code": "BDI",
+   "status": "country",
    "iso2": "BI",
    "continent": "africa",
    "names": {
@@ -324,6 +338,7 @@
   },
   {
    "code": "BEL",
+   "status": "country",
    "iso2": "BE",
    "continent": "europe",
    "names": {
@@ -353,6 +368,7 @@
   },
   {
    "code": "BEN",
+   "status": "country",
    "iso2": "BJ",
    "continent": "africa",
    "names": {
@@ -376,6 +392,7 @@
   },
   {
    "code": "BFA",
+   "status": "country",
    "iso2": "BF",
    "continent": "africa",
    "names": {
@@ -396,6 +413,7 @@
   },
   {
    "code": "BGD",
+   "status": "country",
    "iso2": "BD",
    "continent": "asia-oceania",
    "names": {
@@ -419,6 +437,7 @@
   },
   {
    "code": "BGR",
+   "status": "country",
    "iso2": "BG",
    "continent": "europe",
    "names": {
@@ -441,6 +460,7 @@
   },
   {
    "code": "BHR",
+   "status": "country",
    "iso2": "BH",
    "continent": "asia-oceania",
    "names": {
@@ -464,6 +484,7 @@
   },
   {
    "code": "BHS",
+   "status": "country",
    "iso2": "BS",
    "continent": "americas",
    "names": {
@@ -487,6 +508,7 @@
   },
   {
    "code": "BIH",
+   "status": "country",
    "iso2": "BA",
    "continent": "europe",
    "names": {
@@ -511,6 +533,7 @@
   },
   {
    "code": "BLR",
+   "status": "country",
    "iso2": "BY",
    "continent": "europe",
    "names": {
@@ -535,6 +558,7 @@
   },
   {
    "code": "BLZ",
+   "status": "country",
    "iso2": "BZ",
    "continent": "americas",
    "names": {
@@ -555,6 +579,7 @@
   },
   {
    "code": "BMU",
+   "status": "territory",
    "iso2": "BM",
    "continent": "americas",
    "names": {
@@ -578,6 +603,7 @@
   },
   {
    "code": "BOL",
+   "status": "country",
    "iso2": "BO",
    "continent": "americas",
    "names": {
@@ -607,6 +633,7 @@
   },
   {
    "code": "BRA",
+   "status": "country",
    "iso2": "BR",
    "continent": "americas",
    "names": {
@@ -631,6 +658,7 @@
   },
   {
    "code": "BRB",
+   "status": "country",
    "iso2": "BB",
    "continent": "americas",
    "names": {
@@ -651,6 +679,7 @@
   },
   {
    "code": "BRN",
+   "status": "country",
    "iso2": "BN",
    "continent": "asia-oceania",
    "names": {
@@ -676,6 +705,7 @@
   },
   {
    "code": "BTN",
+   "status": "country",
    "iso2": "BT",
    "continent": "asia-oceania",
    "names": {
@@ -698,6 +728,7 @@
   },
   {
    "code": "BWA",
+   "status": "country",
    "iso2": "BW",
    "continent": "africa",
    "names": {
@@ -721,6 +752,7 @@
   },
   {
    "code": "CAF",
+   "status": "country",
    "iso2": "CF",
    "continent": "africa",
    "names": {
@@ -742,6 +774,7 @@
   },
   {
    "code": "CAN",
+   "status": "country",
    "iso2": "CA",
    "continent": "americas",
    "names": {
@@ -762,6 +795,7 @@
   },
   {
    "code": "CHE",
+   "status": "country",
    "iso2": "CH",
    "continent": "europe",
    "names": {
@@ -788,6 +822,7 @@
   },
   {
    "code": "CHI",
+   "status": "territory",
    "iso2": "",
    "continent": "europe",
    "names": {
@@ -819,6 +854,7 @@
   },
   {
    "code": "CHL",
+   "status": "country",
    "iso2": "CL",
    "continent": "americas",
    "names": {
@@ -842,6 +878,7 @@
   },
   {
    "code": "CHN",
+   "status": "country",
    "iso2": "CN",
    "continent": "asia-oceania",
    "names": {
@@ -868,6 +905,7 @@
   },
   {
    "code": "CIV",
+   "status": "country",
    "iso2": "CI",
    "continent": "africa",
    "names": {
@@ -894,6 +932,7 @@
   },
   {
    "code": "CMR",
+   "status": "country",
    "iso2": "CM",
    "continent": "africa",
    "names": {
@@ -917,6 +956,7 @@
   },
   {
    "code": "COD",
+   "status": "country",
    "iso2": "CD",
    "continent": "africa",
    "names": {
@@ -946,6 +986,7 @@
   },
   {
    "code": "COG",
+   "status": "country",
    "iso2": "CG",
    "continent": "africa",
    "names": {
@@ -971,6 +1012,7 @@
   },
   {
    "code": "COL",
+   "status": "country",
    "iso2": "CO",
    "continent": "americas",
    "names": {
@@ -994,6 +1036,7 @@
   },
   {
    "code": "COM",
+   "status": "country",
    "iso2": "KM",
    "continent": "africa",
    "names": {
@@ -1019,6 +1062,7 @@
   },
   {
    "code": "CPV",
+   "status": "country",
    "iso2": "CV",
    "continent": "africa",
    "names": {
@@ -1045,6 +1089,7 @@
   },
   {
    "code": "CRI",
+   "status": "country",
    "iso2": "CR",
    "continent": "americas",
    "names": {
@@ -1068,6 +1113,7 @@
   },
   {
    "code": "CUB",
+   "status": "country",
    "iso2": "CU",
    "continent": "americas",
    "names": {
@@ -1091,6 +1137,7 @@
   },
   {
    "code": "CUW",
+   "status": "country",
    "iso2": "CW",
    "continent": "americas",
    "names": {
@@ -1117,6 +1164,7 @@
   },
   {
    "code": "CYM",
+   "status": "territory",
    "iso2": "KY",
    "continent": "americas",
    "names": {
@@ -1137,6 +1185,7 @@
   },
   {
    "code": "CYP",
+   "status": "country",
    "iso2": "CY",
    "continent": "europe",
    "names": {
@@ -1162,6 +1211,7 @@
   },
   {
    "code": "CZE",
+   "status": "country",
    "iso2": "CZ",
    "continent": "europe",
    "names": {
@@ -1186,6 +1236,7 @@
   },
   {
    "code": "DEU",
+   "status": "country",
    "iso2": "DE",
    "continent": "europe",
    "names": {
@@ -1209,6 +1260,7 @@
   },
   {
    "code": "DJI",
+   "status": "country",
    "iso2": "DJ",
    "continent": "africa",
    "names": {
@@ -1236,6 +1288,7 @@
   },
   {
    "code": "DMA",
+   "status": "country",
    "iso2": "DM",
    "continent": "americas",
    "names": {
@@ -1260,6 +1313,7 @@
   },
   {
    "code": "DNK",
+   "status": "country",
    "iso2": "DK",
    "continent": "europe",
    "names": {
@@ -1284,6 +1338,7 @@
   },
   {
    "code": "DOM",
+   "status": "country",
    "iso2": "DO",
    "continent": "americas",
    "names": {
@@ -1304,6 +1359,7 @@
   },
   {
    "code": "DZA",
+   "status": "country",
    "iso2": "DZ",
    "continent": "africa",
    "names": {
@@ -1328,6 +1384,7 @@
   },
   {
    "code": "ECU",
+   "status": "country",
    "iso2": "EC",
    "continent": "americas",
    "names": {
@@ -1351,6 +1408,7 @@
   },
   {
    "code": "EGY",
+   "status": "country",
    "iso2": "EG",
    "continent": "africa",
    "names": {
@@ -1374,6 +1432,7 @@
   },
   {
    "code": "ERI",
+   "status": "country",
    "iso2": "ER",
    "continent": "africa",
    "names": {
@@ -1398,6 +1457,7 @@
   },
   {
    "code": "ESP",
+   "status": "country",
    "iso2": "ES",
    "continent": "europe",
    "names": {
@@ -1421,6 +1481,7 @@
   },
   {
    "code": "EST",
+   "status": "country",
    "iso2": "EE",
    "continent": "europe",
    "names": {
@@ -1445,6 +1506,7 @@
   },
   {
    "code": "ETH",
+   "status": "country",
    "iso2": "ET",
    "continent": "africa",
    "names": {
@@ -1467,6 +1529,7 @@
   },
   {
    "code": "FIN",
+   "status": "country",
    "iso2": "FI",
    "continent": "europe",
    "names": {
@@ -1492,6 +1555,7 @@
   },
   {
    "code": "FJI",
+   "status": "country",
    "iso2": "FJ",
    "continent": "asia-oceania",
    "names": {
@@ -1517,6 +1581,7 @@
   },
   {
    "code": "FRA",
+   "status": "country",
    "iso2": "FR",
    "continent": "europe",
    "names": {
@@ -1540,6 +1605,7 @@
   },
   {
    "code": "FRO",
+   "status": "territory",
    "iso2": "FO",
    "continent": "europe",
    "names": {
@@ -1565,6 +1631,7 @@
   },
   {
    "code": "FSM",
+   "status": "country",
    "iso2": "FM",
    "continent": "asia-oceania",
    "names": {
@@ -1589,6 +1656,7 @@
   },
   {
    "code": "GAB",
+   "status": "country",
    "iso2": "GA",
    "continent": "africa",
    "names": {
@@ -1612,6 +1680,7 @@
   },
   {
    "code": "GBR",
+   "status": "country",
    "iso2": "GB",
    "continent": "europe",
    "names": {
@@ -1641,6 +1710,7 @@
   },
   {
    "code": "GEO",
+   "status": "country",
    "iso2": "GE",
    "continent": "asia-oceania",
    "names": {
@@ -1663,6 +1733,7 @@
   },
   {
    "code": "GHA",
+   "status": "country",
    "iso2": "GH",
    "continent": "africa",
    "names": {
@@ -1685,6 +1756,7 @@
   },
   {
    "code": "GIB",
+   "status": "territory",
    "iso2": "GI",
    "continent": "europe",
    "names": {
@@ -1705,6 +1777,7 @@
   },
   {
    "code": "GIN",
+   "status": "country",
    "iso2": "GN",
    "continent": "africa",
    "names": {
@@ -1728,6 +1801,7 @@
   },
   {
    "code": "GMB",
+   "status": "country",
    "iso2": "GM",
    "continent": "africa",
    "names": {
@@ -1751,6 +1825,7 @@
   },
   {
    "code": "GNB",
+   "status": "country",
    "iso2": "GW",
    "continent": "africa",
    "names": {
@@ -1774,6 +1849,7 @@
   },
   {
    "code": "GNQ",
+   "status": "country",
    "iso2": "GQ",
    "continent": "africa",
    "names": {
@@ -1799,6 +1875,7 @@
   },
   {
    "code": "GRC",
+   "status": "country",
    "iso2": "GR",
    "continent": "europe",
    "names": {
@@ -1822,6 +1899,7 @@
   },
   {
    "code": "GRD",
+   "status": "country",
    "iso2": "GD",
    "continent": "americas",
    "names": {
@@ -1842,6 +1920,7 @@
   },
   {
    "code": "GRL",
+   "status": "country",
    "iso2": "GL",
    "continent": "americas",
    "names": {
@@ -1863,6 +1942,7 @@
   },
   {
    "code": "GTM",
+   "status": "country",
    "iso2": "GT",
    "continent": "americas",
    "names": {
@@ -1885,6 +1965,7 @@
   },
   {
    "code": "GUM",
+   "status": "territory",
    "iso2": "GU",
    "continent": "asia-oceania",
    "names": {
@@ -1906,6 +1987,7 @@
   },
   {
    "code": "GUY",
+   "status": "country",
    "iso2": "GY",
    "continent": "americas",
    "names": {
@@ -1927,7 +2009,32 @@
    ]
   },
   {
+   "code": "HKG",
+   "status": "special-region",
+   "iso2": "HK",
+   "continent": "asia-oceania",
+   "names": {
+    "en": "Hong Kong",
+    "nl": "Hongkong"
+   },
+   "accepted": {
+    "en": [
+     "Hong Kong",
+     "Hong Kong Special Administrative Region of the People's Republic of China",
+     "Hong Kong SAR, China"
+    ],
+    "nl": [
+     "Hongkong",
+     "Hong Kong Speciale Administratieve Regio van de Volksrepubliek China"
+    ]
+   },
+   "capitals": [
+    "City of Victoria"
+   ]
+  },
+  {
    "code": "HND",
+   "status": "country",
    "iso2": "HN",
    "continent": "americas",
    "names": {
@@ -1951,6 +2058,7 @@
   },
   {
    "code": "HRV",
+   "status": "country",
    "iso2": "HR",
    "continent": "europe",
    "names": {
@@ -1975,6 +2083,7 @@
   },
   {
    "code": "HTI",
+   "status": "country",
    "iso2": "HT",
    "continent": "americas",
    "names": {
@@ -1999,6 +2108,7 @@
   },
   {
    "code": "HUN",
+   "status": "country",
    "iso2": "HU",
    "continent": "europe",
    "names": {
@@ -2019,6 +2129,7 @@
   },
   {
    "code": "IDN",
+   "status": "country",
    "iso2": "ID",
    "continent": "asia-oceania",
    "names": {
@@ -2042,6 +2153,7 @@
   },
   {
    "code": "IMN",
+   "status": "territory",
    "iso2": "IM",
    "continent": "europe",
    "names": {
@@ -2067,6 +2179,7 @@
   },
   {
    "code": "IND",
+   "status": "country",
    "iso2": "IN",
    "continent": "asia-oceania",
    "names": {
@@ -2091,6 +2204,7 @@
   },
   {
    "code": "IRL",
+   "status": "country",
    "iso2": "IE",
    "continent": "europe",
    "names": {
@@ -2115,6 +2229,7 @@
   },
   {
    "code": "IRN",
+   "status": "country",
    "iso2": "IR",
    "continent": "asia-oceania",
    "names": {
@@ -2140,6 +2255,7 @@
   },
   {
    "code": "IRQ",
+   "status": "country",
    "iso2": "IQ",
    "continent": "asia-oceania",
    "names": {
@@ -2163,6 +2279,7 @@
   },
   {
    "code": "ISL",
+   "status": "country",
    "iso2": "IS",
    "continent": "europe",
    "names": {
@@ -2186,6 +2303,7 @@
   },
   {
    "code": "ISR",
+   "status": "country",
    "iso2": "IL",
    "continent": "asia-oceania",
    "names": {
@@ -2209,6 +2327,7 @@
   },
   {
    "code": "ITA",
+   "status": "country",
    "iso2": "IT",
    "continent": "europe",
    "names": {
@@ -2232,6 +2351,7 @@
   },
   {
    "code": "JAM",
+   "status": "country",
    "iso2": "JM",
    "continent": "americas",
    "names": {
@@ -2252,6 +2372,7 @@
   },
   {
    "code": "JOR",
+   "status": "country",
    "iso2": "JO",
    "continent": "asia-oceania",
    "names": {
@@ -2275,6 +2396,7 @@
   },
   {
    "code": "JPN",
+   "status": "country",
    "iso2": "JP",
    "continent": "asia-oceania",
    "names": {
@@ -2297,6 +2419,7 @@
   },
   {
    "code": "KAZ",
+   "status": "country",
    "iso2": "KZ",
    "continent": "asia-oceania",
    "names": {
@@ -2322,6 +2445,7 @@
   },
   {
    "code": "KEN",
+   "status": "country",
    "iso2": "KE",
    "continent": "africa",
    "names": {
@@ -2345,6 +2469,7 @@
   },
   {
    "code": "KGZ",
+   "status": "country",
    "iso2": "KG",
    "continent": "asia-oceania",
    "names": {
@@ -2368,6 +2493,7 @@
   },
   {
    "code": "KHM",
+   "status": "country",
    "iso2": "KH",
    "continent": "asia-oceania",
    "names": {
@@ -2390,6 +2516,7 @@
   },
   {
    "code": "KIR",
+   "status": "country",
    "iso2": "KI",
    "continent": "asia-oceania",
    "names": {
@@ -2414,6 +2541,7 @@
   },
   {
    "code": "KNA",
+   "status": "country",
    "iso2": "KN",
    "continent": "americas",
    "names": {
@@ -2441,6 +2569,7 @@
   },
   {
    "code": "KOR",
+   "status": "country",
    "iso2": "KR",
    "continent": "asia-oceania",
    "names": {
@@ -2465,6 +2594,7 @@
   },
   {
    "code": "KWT",
+   "status": "country",
    "iso2": "KW",
    "continent": "asia-oceania",
    "names": {
@@ -2488,6 +2618,7 @@
   },
   {
    "code": "LAO",
+   "status": "country",
    "iso2": "LA",
    "continent": "asia-oceania",
    "names": {
@@ -2513,6 +2644,7 @@
   },
   {
    "code": "LBN",
+   "status": "country",
    "iso2": "LB",
    "continent": "asia-oceania",
    "names": {
@@ -2536,6 +2668,7 @@
   },
   {
    "code": "LBR",
+   "status": "country",
    "iso2": "LR",
    "continent": "africa",
    "names": {
@@ -2558,6 +2691,7 @@
   },
   {
    "code": "LBY",
+   "status": "country",
    "iso2": "LY",
    "continent": "africa",
    "names": {
@@ -2581,6 +2715,7 @@
   },
   {
    "code": "LCA",
+   "status": "country",
    "iso2": "LC",
    "continent": "americas",
    "names": {
@@ -2602,6 +2737,7 @@
   },
   {
    "code": "LIE",
+   "status": "country",
    "iso2": "LI",
    "continent": "europe",
    "names": {
@@ -2625,6 +2761,7 @@
   },
   {
    "code": "LKA",
+   "status": "country",
    "iso2": "LK",
    "continent": "asia-oceania",
    "names": {
@@ -2648,6 +2785,7 @@
   },
   {
    "code": "LSO",
+   "status": "country",
    "iso2": "LS",
    "continent": "africa",
    "names": {
@@ -2671,6 +2809,7 @@
   },
   {
    "code": "LTU",
+   "status": "country",
    "iso2": "LT",
    "continent": "europe",
    "names": {
@@ -2694,6 +2833,7 @@
   },
   {
    "code": "LUX",
+   "status": "country",
    "iso2": "LU",
    "continent": "europe",
    "names": {
@@ -2719,6 +2859,7 @@
   },
   {
    "code": "LVA",
+   "status": "country",
    "iso2": "LV",
    "continent": "europe",
    "names": {
@@ -2741,7 +2882,32 @@
    ]
   },
   {
+   "code": "MAC",
+   "status": "special-region",
+   "iso2": "MO",
+   "continent": "asia-oceania",
+   "names": {
+    "en": "Macau",
+    "nl": "Macao"
+   },
+   "accepted": {
+    "en": [
+     "Macau",
+     "Macao Special Administrative Region of the People's Republic of China",
+     "Macao SAR, China",
+     "Macao",
+     "Região Administrativa Especial de Macau da República Popular da China"
+    ],
+    "nl": [
+     "Macao",
+     "Speciale Administratieve Regio Macau van de Volksrepubliek China"
+    ]
+   },
+   "capitals": []
+  },
+  {
    "code": "MAF",
+   "status": "territory",
    "iso2": "MF",
    "continent": "americas",
    "names": {
@@ -2769,6 +2935,7 @@
   },
   {
    "code": "MAR",
+   "status": "country",
    "iso2": "MA",
    "continent": "africa",
    "names": {
@@ -2792,6 +2959,7 @@
   },
   {
    "code": "MCO",
+   "status": "country",
    "iso2": "MC",
    "continent": "europe",
    "names": {
@@ -2815,6 +2983,7 @@
   },
   {
    "code": "MDA",
+   "status": "country",
    "iso2": "MD",
    "continent": "europe",
    "names": {
@@ -2839,6 +3008,7 @@
   },
   {
    "code": "MDG",
+   "status": "country",
    "iso2": "MG",
    "continent": "africa",
    "names": {
@@ -2863,6 +3033,7 @@
   },
   {
    "code": "MDV",
+   "status": "country",
    "iso2": "MV",
    "continent": "asia-oceania",
    "names": {
@@ -2887,6 +3058,7 @@
   },
   {
    "code": "MEX",
+   "status": "country",
    "iso2": "MX",
    "continent": "americas",
    "names": {
@@ -2911,6 +3083,7 @@
   },
   {
    "code": "MHL",
+   "status": "country",
    "iso2": "MH",
    "continent": "asia-oceania",
    "names": {
@@ -2933,6 +3106,7 @@
   },
   {
    "code": "MKD",
+   "status": "country",
    "iso2": "MK",
    "continent": "europe",
    "names": {
@@ -2959,6 +3133,7 @@
   },
   {
    "code": "MLI",
+   "status": "country",
    "iso2": "ML",
    "continent": "africa",
    "names": {
@@ -2982,6 +3157,7 @@
   },
   {
    "code": "MLT",
+   "status": "country",
    "iso2": "MT",
    "continent": "europe",
    "names": {
@@ -3005,6 +3181,7 @@
   },
   {
    "code": "MMR",
+   "status": "country",
    "iso2": "MM",
    "continent": "asia-oceania",
    "names": {
@@ -3031,6 +3208,7 @@
   },
   {
    "code": "MNE",
+   "status": "country",
    "iso2": "ME",
    "continent": "europe",
    "names": {
@@ -3052,6 +3230,7 @@
   },
   {
    "code": "MNG",
+   "status": "country",
    "iso2": "MN",
    "continent": "asia-oceania",
    "names": {
@@ -3072,6 +3251,7 @@
   },
   {
    "code": "MNP",
+   "status": "territory",
    "iso2": "MP",
    "continent": "asia-oceania",
    "names": {
@@ -3095,6 +3275,7 @@
   },
   {
    "code": "MOZ",
+   "status": "country",
    "iso2": "MZ",
    "continent": "africa",
    "names": {
@@ -3118,6 +3299,7 @@
   },
   {
    "code": "MRT",
+   "status": "country",
    "iso2": "MR",
    "continent": "africa",
    "names": {
@@ -3140,6 +3322,7 @@
   },
   {
    "code": "MUS",
+   "status": "country",
    "iso2": "MU",
    "continent": "africa",
    "names": {
@@ -3163,6 +3346,7 @@
   },
   {
    "code": "MWI",
+   "status": "country",
    "iso2": "MW",
    "continent": "africa",
    "names": {
@@ -3185,6 +3369,7 @@
   },
   {
    "code": "MYS",
+   "status": "country",
    "iso2": "MY",
    "continent": "asia-oceania",
    "names": {
@@ -3205,6 +3390,7 @@
   },
   {
    "code": "NAM",
+   "status": "country",
    "iso2": "NA",
    "continent": "africa",
    "names": {
@@ -3228,6 +3414,7 @@
   },
   {
    "code": "NCL",
+   "status": "territory",
    "iso2": "NC",
    "continent": "asia-oceania",
    "names": {
@@ -3249,6 +3436,7 @@
   },
   {
    "code": "NER",
+   "status": "country",
    "iso2": "NE",
    "continent": "africa",
    "names": {
@@ -3272,6 +3460,7 @@
   },
   {
    "code": "NGA",
+   "status": "country",
    "iso2": "NG",
    "continent": "africa",
    "names": {
@@ -3296,6 +3485,7 @@
   },
   {
    "code": "NIC",
+   "status": "country",
    "iso2": "NI",
    "continent": "americas",
    "names": {
@@ -3319,6 +3509,7 @@
   },
   {
    "code": "NLD",
+   "status": "country",
    "iso2": "NL",
    "continent": "europe",
    "names": {
@@ -3344,6 +3535,7 @@
   },
   {
    "code": "NOR",
+   "status": "country",
    "iso2": "NO",
    "continent": "europe",
    "names": {
@@ -3370,6 +3562,7 @@
   },
   {
    "code": "NPL",
+   "status": "country",
    "iso2": "NP",
    "continent": "asia-oceania",
    "names": {
@@ -3393,6 +3586,7 @@
   },
   {
    "code": "NRU",
+   "status": "country",
    "iso2": "NR",
    "continent": "asia-oceania",
    "names": {
@@ -3418,6 +3612,7 @@
   },
   {
    "code": "NZL",
+   "status": "country",
    "iso2": "NZ",
    "continent": "asia-oceania",
    "names": {
@@ -3440,6 +3635,7 @@
   },
   {
    "code": "OMN",
+   "status": "country",
    "iso2": "OM",
    "continent": "asia-oceania",
    "names": {
@@ -3462,6 +3658,7 @@
   },
   {
    "code": "PAK",
+   "status": "country",
    "iso2": "PK",
    "continent": "asia-oceania",
    "names": {
@@ -3486,6 +3683,7 @@
   },
   {
    "code": "PAN",
+   "status": "country",
    "iso2": "PA",
    "continent": "americas",
    "names": {
@@ -3509,6 +3707,7 @@
   },
   {
    "code": "PER",
+   "status": "country",
    "iso2": "PE",
    "continent": "americas",
    "names": {
@@ -3532,6 +3731,7 @@
   },
   {
    "code": "PHL",
+   "status": "country",
    "iso2": "PH",
    "continent": "asia-oceania",
    "names": {
@@ -3555,6 +3755,7 @@
   },
   {
    "code": "PLW",
+   "status": "country",
    "iso2": "PW",
    "continent": "asia-oceania",
    "names": {
@@ -3578,6 +3779,7 @@
   },
   {
    "code": "PNG",
+   "status": "country",
    "iso2": "PG",
    "continent": "asia-oceania",
    "names": {
@@ -3601,6 +3803,7 @@
   },
   {
    "code": "POL",
+   "status": "country",
    "iso2": "PL",
    "continent": "europe",
    "names": {
@@ -3624,6 +3827,7 @@
   },
   {
    "code": "PRI",
+   "status": "country",
    "iso2": "PR",
    "continent": "americas",
    "names": {
@@ -3648,6 +3852,7 @@
   },
   {
    "code": "PRK",
+   "status": "country",
    "iso2": "KP",
    "continent": "asia-oceania",
    "names": {
@@ -3674,6 +3879,7 @@
   },
   {
    "code": "PRT",
+   "status": "country",
    "iso2": "PT",
    "continent": "europe",
    "names": {
@@ -3698,6 +3904,7 @@
   },
   {
    "code": "PRY",
+   "status": "country",
    "iso2": "PY",
    "continent": "americas",
    "names": {
@@ -3722,6 +3929,7 @@
   },
   {
    "code": "PSE",
+   "status": "country",
    "iso2": "PS",
    "continent": "asia-oceania",
    "names": {
@@ -3750,6 +3958,7 @@
   },
   {
    "code": "PYF",
+   "status": "country",
    "iso2": "PF",
    "continent": "asia-oceania",
    "names": {
@@ -3772,6 +3981,7 @@
   },
   {
    "code": "QAT",
+   "status": "country",
    "iso2": "QA",
    "continent": "asia-oceania",
    "names": {
@@ -3795,6 +4005,7 @@
   },
   {
    "code": "ROU",
+   "status": "country",
    "iso2": "RO",
    "continent": "europe",
    "names": {
@@ -3818,6 +4029,7 @@
   },
   {
    "code": "RUS",
+   "status": "country",
    "iso2": "RU",
    "continent": "europe",
    "names": {
@@ -3840,6 +4052,7 @@
   },
   {
    "code": "RWA",
+   "status": "country",
    "iso2": "RW",
    "continent": "africa",
    "names": {
@@ -3864,6 +4077,7 @@
   },
   {
    "code": "SAU",
+   "status": "country",
    "iso2": "SA",
    "continent": "asia-oceania",
    "names": {
@@ -3888,6 +4102,7 @@
   },
   {
    "code": "SDN",
+   "status": "country",
    "iso2": "SD",
    "continent": "africa",
    "names": {
@@ -3911,6 +4126,7 @@
   },
   {
    "code": "SEN",
+   "status": "country",
    "iso2": "SN",
    "continent": "africa",
    "names": {
@@ -3934,6 +4150,7 @@
   },
   {
    "code": "SGP",
+   "status": "country",
    "iso2": "SG",
    "continent": "asia-oceania",
    "names": {
@@ -3958,6 +4175,7 @@
   },
   {
    "code": "SLB",
+   "status": "country",
    "iso2": "SB",
    "continent": "asia-oceania",
    "names": {
@@ -3979,6 +4197,7 @@
   },
   {
    "code": "SLE",
+   "status": "country",
    "iso2": "SL",
    "continent": "africa",
    "names": {
@@ -4001,6 +4220,7 @@
   },
   {
    "code": "SLV",
+   "status": "country",
    "iso2": "SV",
    "continent": "americas",
    "names": {
@@ -4024,6 +4244,7 @@
   },
   {
    "code": "SMR",
+   "status": "country",
    "iso2": "SM",
    "continent": "europe",
    "names": {
@@ -4048,6 +4269,7 @@
   },
   {
    "code": "SOM",
+   "status": "country",
    "iso2": "SO",
    "continent": "africa",
    "names": {
@@ -4074,6 +4296,7 @@
   },
   {
    "code": "SRB",
+   "status": "country",
    "iso2": "RS",
    "continent": "europe",
    "names": {
@@ -4098,6 +4321,7 @@
   },
   {
    "code": "SSD",
+   "status": "country",
    "iso2": "SS",
    "continent": "africa",
    "names": {
@@ -4120,6 +4344,7 @@
   },
   {
    "code": "STP",
+   "status": "country",
    "iso2": "ST",
    "continent": "africa",
    "names": {
@@ -4145,6 +4370,7 @@
   },
   {
    "code": "SUR",
+   "status": "country",
    "iso2": "SR",
    "continent": "americas",
    "names": {
@@ -4170,6 +4396,7 @@
   },
   {
    "code": "SVK",
+   "status": "country",
    "iso2": "SK",
    "continent": "europe",
    "names": {
@@ -4193,6 +4420,7 @@
   },
   {
    "code": "SVN",
+   "status": "country",
    "iso2": "SI",
    "continent": "europe",
    "names": {
@@ -4216,6 +4444,7 @@
   },
   {
    "code": "SWE",
+   "status": "country",
    "iso2": "SE",
    "continent": "europe",
    "names": {
@@ -4239,6 +4468,7 @@
   },
   {
    "code": "SWZ",
+   "status": "country",
    "iso2": "SZ",
    "continent": "africa",
    "names": {
@@ -4267,6 +4497,7 @@
   },
   {
    "code": "SXM",
+   "status": "country",
    "iso2": "SX",
    "continent": "americas",
    "names": {
@@ -4290,6 +4521,7 @@
   },
   {
    "code": "SYC",
+   "status": "country",
    "iso2": "SC",
    "continent": "africa",
    "names": {
@@ -4314,6 +4546,7 @@
   },
   {
    "code": "SYR",
+   "status": "country",
    "iso2": "SY",
    "continent": "asia-oceania",
    "names": {
@@ -4336,6 +4569,7 @@
   },
   {
    "code": "TCA",
+   "status": "territory",
    "iso2": "TC",
    "continent": "americas",
    "names": {
@@ -4356,6 +4590,7 @@
   },
   {
    "code": "TCD",
+   "status": "country",
    "iso2": "TD",
    "continent": "africa",
    "names": {
@@ -4380,6 +4615,7 @@
   },
   {
    "code": "TGO",
+   "status": "country",
    "iso2": "TG",
    "continent": "africa",
    "names": {
@@ -4404,6 +4640,7 @@
   },
   {
    "code": "THA",
+   "status": "country",
    "iso2": "TH",
    "continent": "asia-oceania",
    "names": {
@@ -4429,6 +4666,7 @@
   },
   {
    "code": "TJK",
+   "status": "country",
    "iso2": "TJ",
    "continent": "asia-oceania",
    "names": {
@@ -4452,6 +4690,7 @@
   },
   {
    "code": "TKM",
+   "status": "country",
    "iso2": "TM",
    "continent": "asia-oceania",
    "names": {
@@ -4472,6 +4711,7 @@
   },
   {
    "code": "TLS",
+   "status": "country",
    "iso2": "TL",
    "continent": "asia-oceania",
    "names": {
@@ -4501,6 +4741,7 @@
   },
   {
    "code": "TON",
+   "status": "country",
    "iso2": "TO",
    "continent": "asia-oceania",
    "names": {
@@ -4523,6 +4764,7 @@
   },
   {
    "code": "TTO",
+   "status": "country",
    "iso2": "TT",
    "continent": "americas",
    "names": {
@@ -4546,6 +4788,7 @@
   },
   {
    "code": "TUN",
+   "status": "country",
    "iso2": "TN",
    "continent": "africa",
    "names": {
@@ -4570,6 +4813,7 @@
   },
   {
    "code": "TUR",
+   "status": "country",
    "iso2": "TR",
    "continent": "asia-oceania",
    "names": {
@@ -4597,6 +4841,7 @@
   },
   {
    "code": "TUV",
+   "status": "country",
    "iso2": "TV",
    "continent": "asia-oceania",
    "names": {
@@ -4617,6 +4862,7 @@
   },
   {
    "code": "TWN",
+   "status": "country",
    "iso2": "TW",
    "continent": "asia-oceania",
    "names": {
@@ -4643,6 +4889,7 @@
   },
   {
    "code": "TZA",
+   "status": "country",
    "iso2": "TZ",
    "continent": "africa",
    "names": {
@@ -4667,6 +4914,7 @@
   },
   {
    "code": "UGA",
+   "status": "country",
    "iso2": "UG",
    "continent": "africa",
    "names": {
@@ -4690,6 +4938,7 @@
   },
   {
    "code": "UKR",
+   "status": "country",
    "iso2": "UA",
    "continent": "europe",
    "names": {
@@ -4711,6 +4960,7 @@
   },
   {
    "code": "URY",
+   "status": "country",
    "iso2": "UY",
    "continent": "americas",
    "names": {
@@ -4734,6 +4984,7 @@
   },
   {
    "code": "USA",
+   "status": "country",
    "iso2": "US",
    "continent": "americas",
    "names": {
@@ -4762,6 +5013,7 @@
   },
   {
    "code": "UZB",
+   "status": "country",
    "iso2": "UZ",
    "continent": "asia-oceania",
    "names": {
@@ -4785,6 +5037,7 @@
   },
   {
    "code": "VCT",
+   "status": "country",
    "iso2": "VC",
    "continent": "americas",
    "names": {
@@ -4809,6 +5062,7 @@
   },
   {
    "code": "VEN",
+   "status": "country",
    "iso2": "VE",
    "continent": "americas",
    "names": {
@@ -4834,6 +5088,7 @@
   },
   {
    "code": "VGB",
+   "status": "territory",
    "iso2": "VG",
    "continent": "americas",
    "names": {
@@ -4856,6 +5111,7 @@
   },
   {
    "code": "VIR",
+   "status": "territory",
    "iso2": "VI",
    "continent": "americas",
    "names": {
@@ -4882,6 +5138,7 @@
   },
   {
    "code": "VNM",
+   "status": "country",
    "iso2": "VN",
    "continent": "asia-oceania",
    "names": {
@@ -4906,6 +5163,7 @@
   },
   {
    "code": "VUT",
+   "status": "country",
    "iso2": "VU",
    "continent": "asia-oceania",
    "names": {
@@ -4930,6 +5188,7 @@
   },
   {
    "code": "WSM",
+   "status": "country",
    "iso2": "WS",
    "continent": "asia-oceania",
    "names": {
@@ -4952,6 +5211,7 @@
   },
   {
    "code": "XKX",
+   "status": "country",
    "iso2": "XK",
    "continent": "europe",
    "names": {
@@ -4974,6 +5234,7 @@
   },
   {
    "code": "YEM",
+   "status": "country",
    "iso2": "YE",
    "continent": "asia-oceania",
    "names": {
@@ -4999,6 +5260,7 @@
   },
   {
    "code": "ZAF",
+   "status": "country",
    "iso2": "ZA",
    "continent": "africa",
    "names": {
@@ -5025,6 +5287,7 @@
   },
   {
    "code": "ZMB",
+   "status": "country",
    "iso2": "ZM",
    "continent": "africa",
    "names": {
@@ -5047,6 +5310,7 @@
   },
   {
    "code": "ZWE",
+   "status": "country",
    "iso2": "ZW",
    "continent": "africa",
    "names": {

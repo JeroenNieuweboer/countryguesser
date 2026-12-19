@@ -67,8 +67,11 @@ export class WorldMap {
   private move: Move = { x: 0, y: 0, s: 1 };
   private commitTimer = 0;
   private animating = false;
+  private muted: Set<string>;
 
-  constructor(container: HTMLElement, topo: Topology) {
+  /** `muted`: countries drawn in the neutral colour, like shapes that are never asked. */
+  constructor(container: HTMLElement, topo: Topology, { muted = new Set<string>() } = {}) {
+    this.muted = muted;
     const fc = feature(topo, topo.objects[MAP_OBJECT] as GeometryCollection) as unknown as FeatureCollection<
       Polygon | MultiPolygon,
       { id: string }
@@ -96,6 +99,10 @@ export class WorldMap {
         if (w !== this.w || h !== this.h) this.show(this.code); // re-fit to the new size
       });
     }).observe(container);
+  }
+
+  private isNeutral(id: string): boolean {
+    return isNeutralId(id) || this.muted.has(id);
   }
 
   has(code: string): boolean {
@@ -171,7 +178,7 @@ export class WorldMap {
     for (const s of this.shapes) {
       if (s === target) continue;
       const d = path(s);
-      if (d) parts.push(`<path class="${isNeutralId(s.properties.id) ? 'neutral' : 'country'}" d="${d}"/>`);
+      if (d) parts.push(`<path class="${this.isNeutral(s.properties.id) ? 'neutral' : 'country'}" d="${d}"/>`);
     }
     if (target) {
       const piece = largestPiece(target);

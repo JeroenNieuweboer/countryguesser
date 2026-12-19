@@ -14,8 +14,11 @@ Short record of choices and progress. See CLAUDE.md for the brief.
 - [x] Data checks in tests (`tests/data.test.ts`), round/mode tests, `check.html` viewer.
 - [x] Game UI: start screen (EN/NL), map with zoom + circle, input, feedback, round of 10, score, credits.
 - To change the list: edit `countries.txt`, run `npm run data`, then `npm test`.
-- Hong Kong and Macao (China's two SARs) are left out (`leaveOut` in `data/extra-countries.json`) and
-  drawn as part of China (`data/map-mapping.json`). Taiwan stays.
+- Every entry has a `status` (`data/extra-countries.json`, from `non-sovereign-entries.md`): 202 are
+  `country`, 16 are `territory` or `special-region` (Hong Kong, Macao, Channel Islands, Bermuda, Guam…).
+  Only countries are asked. The others stay in the data (a later "include territories" setting), keep
+  their own map shape, are drawn in the neutral colour, and still count in answer checking, so
+  "Saint Martin" is not accepted for Sint Maarten. Hong Kong and Macao are their own shapes again.
 
 ## Practice by continent
 
@@ -24,6 +27,19 @@ Short record of choices and progress. See CLAUDE.md for the brief.
   neighbours in the Caucasus and Kazakhstan follow world-countries (Asia); Russia is Europe.
 - It's a filter on the questions, not a separate mode, so it will work for capitals/flags too.
   Answers are still checked against all countries. Best scores are kept per area.
+
+## Round length, "my mistakes" and statistics
+
+- Start screen: 10, 25 or all questions (all = every country in the chosen area once). Best scores are
+  kept per area and length; a 10-question round keeps the old key, so earlier bests still show.
+- Every answer (skips count as wrong) is stored per country in `localStorage`
+  (`countryguesser.stats.country`): right, wrong and the last 3 results. Not per language.
+- "My mistakes" mode: a normal round, but each country gets pick weight 1 + 10 × (mistakes in its
+  last 3 answers), drawn without replacement, so never twice in a round. Getting a country right
+  three times in a row takes it off the list. No best score in this mode, because it's harder on purpose.
+- Statistics screen: one bar per country asked in the area, sorted by share right (hardest or easiest
+  first), with "right/asked · %" printed on each row, so it works without hover. A red dot marks a recent
+  mistake. Countries never asked are counted below the bars. "Clear statistics" asks first.
 
 ## Map navigation
 

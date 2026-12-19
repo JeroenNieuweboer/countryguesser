@@ -52,6 +52,20 @@ h1 { margin: 0 0 0.3em; }
 .review .bad .mark { color: var(--bad); }
 .review .given { color: var(--muted); text-decoration: line-through; margin-left: auto; }
 
+/* Statistics: one bar per country, sorted */
+.links { display: flex; gap: 0.5rem; align-items: center; justify-content: center; flex-wrap: wrap; }
+.hint { max-width: 24rem; margin: 0; }
+.stats { align-items: center; gap: 0.8rem; padding: 1.5rem 1rem; overflow-y: auto; text-align: center; }
+.stats h1, .stats p { margin: 0; }
+.stats-body { display: flex; flex-direction: column; align-items: center; gap: 0.8rem; width: 100%; max-width: 32rem; }
+.bars { list-style: none; padding: 0; margin: 0; width: 100%; text-align: left; font-size: 0.95rem; }
+.bars li { display: grid; grid-template-columns: minmax(6rem, 11rem) 1fr auto; gap: 0.6rem; align-items: center; padding: 0.3rem 0; }
+.bars .name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bars .flag { color: var(--bad); font-weight: 700; }
+.bars .track { height: 0.75rem; background: #eef2f5; border-radius: 4px; overflow: hidden; }
+.bars .fill { display: block; height: 100%; background: var(--primary); border-radius: 0 4px 4px 0; min-width: 2px; }
+.bars .value { color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+
 /* Game screen */
 .bar { display: flex; align-items: center; gap: 0.6rem; padding: 0.4rem 0.6rem; padding-top: max(0.4rem, env(safe-area-inset-top)); }
 .bar .progress { font-weight: 700; }

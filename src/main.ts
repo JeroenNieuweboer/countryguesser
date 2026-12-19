@@ -1,11 +1,15 @@
 import './style.css';
-import { CONTINENTS, countries, type Continent } from './data/countries';
+import { CONTINENTS, countries, playable, type Continent } from './data/countries';
 import type { Lang } from './game/match';
-import { Round } from './game/round';
+import { Round, ROUND_LENGTHS, type RoundLength } from './game/round';
+import { mistakeWeight, ranking, record, recentMistakes } from './game/stats';
 import { strings } from './i18n';
 import { loadTopology, WorldMap } from './map/worldMap';
 import { modes, type Mode } from './modes';
-import { loadArea, loadBest, loadLang, saveArea, saveBest, saveLang } from './storage';
+import {
+  clearStats, loadArea, loadBest, loadLang, loadLearn, loadLength, loadStats,
+  saveArea, saveBest, saveLang, saveLearn, saveLength, saveStats,
+} from './storage';
 import { fitToVisualViewport, h, keepFocus } from './ui/dom';
 
 const app = document.getElementById('app')!;
@@ -20,8 +24,23 @@ type Area = 'world' | Continent;
 const AREAS: Area[] = ['world', ...CONTINENTS];
 let area: Area = AREAS.includes(loadArea() as Area) ? (loadArea() as Area) : 'world';
 const inArea = (c: { continent: Continent }) => area === 'world' || c.continent === area;
-/** Best scores are kept per mode and area. */
-const bestKey = () => (area === 'world' ? mode.id : `${mode.id}.${area}`);
+let length: RoundLength = ROUND_LENGTHS.find((l) => String(l) === loadLength()) ?? 10;
+/** "My mistakes": countries answered wrong recently come up much more often. */
+let learn = loadLearn();
+/** Best scores are kept per mode, area and round length (not in "my mistakes" mode). */
+const bestKey = () => (area === 'world' ? mode.id : `${mode.id}.${area}`) + (length === 10 ? '' : `.${length}`);
+/** Territories on the World Bank list are not asked, and drawn like shapes that are never asked. */
+const muted = new Set(countries.filter((c) => c.status !== 'country').map((c) => c.code));
+const areaCountries = () => playable.filter(inArea);
+
+/** A row of toggle chips; the active one is highlighted. */
+function chips<T>(label: string, options: [T, string][], current: T, pick: (v: T) => void): HTMLElement {
+  return h('div', { class: 'areas', role: 'group', 'aria-label': label },
+    ...options.map(([v, text]) =>
+      h('button', { class: v === current ? 'chip active' : 'chip', 'aria-pressed': String(v === current), onclick: () => pick(v) }, text),
+    ),
+  );
+}
 
 function areaSwitch(onChange: () => void): HTMLElement {
   return h('div', { class: 'areas', role: 'group', 'aria-label': t().practise },
@@ -72,6 +91,8 @@ function crosshair(): SVGSVGElement {
 
 function startScreen(): void {
   const best = loadBest(bestKey());
+  const stats = loadStats(mode.id);
+  const toLearn = areaCountries().filter((c) => recentMistakes(stats[c.code]) > 0).length;
   screen(
     h('main', { class: 'start' },
       h('h1', {}, '🌍 CountryGuesser'),
@@ -79,15 +100,29 @@ function startScreen(): void {
       langSwitch(startScreen),
       h('p', { class: 'field-label' }, t().practise),
       areaSwitch(startScreen),
+      h('p', { class: 'field-label' }, t().questions),
+      chips(t().questions, ROUND_LENGTHS.map((l) => [l, l === 'all' ? `${t().all} (${areaCountries().length})` : String(l)]), length,
+        (l) => { length = l; saveLength(String(l)); startScreen(); }),
+      h('p', { class: 'field-label' }, t().game),
+      chips(t().game, [[false, t().normal], [true, t().mistakes]], learn,
+        (on) => { learn = on; saveLearn(on); startScreen(); }),
+      learn ? h('p', { class: 'muted hint' }, t().mistakesHint(toLearn)) : null,
       h('button', { class: 'primary big', onclick: () => void gameScreen() }, t().play),
-      best !== null ? h('p', { class: 'muted' }, t().best(best)) : null,
-      h('button', { class: 'link', onclick: aboutScreen }, t().about),
+      !learn && best !== null ? h('p', { class: 'muted' }, t().best(best)) : null,
+      h('div', { class: 'links' },
+        h('button', { class: 'link', onclick: statsScreen }, t().stats),
+        h('button', { class: 'link', onclick: aboutScreen }, t().about)),
     ),
   );
 }
 
 async function gameScreen(): Promise<void> {
-  const round = new Round(mode, countries, lang, { only: inArea });
+  let stats = loadStats(mode.id);
+  const round = new Round(mode, countries, lang, {
+    only: (c) => c.status === 'country' && inArea(c),
+    size: length === 'all' ? Infinity : length,
+    weight: learn ? (c) => mistakeWeight(stats[c.code]) : undefined,
+  });
   let answered = false;
   let timer = 0;
 
@@ -121,7 +156,7 @@ async function gameScreen(): Promise<void> {
     h('main', { class: 'game' },
       h('header', { class: 'bar' },
         keepFocus(h('button', { class: 'chip', type: 'button', 'aria-label': t().home, onclick: () => { clearTimeout(timer); startScreen(); } }, '✕')),
-        progress, score, area !== 'world' ? h('span', { class: 'area' }, t().areas[area]) : null),
+        progress, score, h('span', { class: 'area' }, [learn ? t().mistakes : '', area !== 'world' ? t().areas[area] : ''].filter(Boolean).join(' · '))),
       mapBox,
       h('section', { class: 'controls' }, h('p', { class: 'prompt' }, mode.prompt[lang]), feedback, form),
     ),
@@ -130,7 +165,7 @@ async function gameScreen(): Promise<void> {
   input.focus(); // now, inside the tap on Play: phones only open the keyboard for a direct tap
   let map: WorldMap;
   try {
-    map = new WorldMap(mapBox, await topology);
+    map = new WorldMap(mapBox, await topology, { muted });
     mapBox.append(tools);
   } catch {
     mapBox.replaceChildren(h('p', { class: 'error' }, t().loadError));
@@ -155,7 +190,7 @@ async function gameScreen(): Promise<void> {
   const next = () => {
     clearTimeout(timer);
     if (round.done) {
-      saveBest(bestKey(), round.score);
+      if (!learn) saveBest(bestKey(), round.score);
       endScreen(round);
     } else ask();
   };
@@ -163,6 +198,8 @@ async function gameScreen(): Promise<void> {
   const submit = (given: string) => {
     const r = round.answer(given);
     answered = true;
+    stats = record(loadStats(mode.id), r.question.country.code, r.correct);
+    saveStats(mode.id, stats);
     score.textContent = t().score(round.score);
     input.readOnly = true;
     skipButton.hidden = true;
@@ -205,6 +242,53 @@ function endScreen(round: Round): void {
       ),
       h('button', { class: 'primary big', onclick: () => void gameScreen() }, t().playAgain),
       h('button', { class: 'link', onclick: startScreen }, t().home),
+    ),
+  );
+}
+
+let hardestFirst = true;
+
+/** How often each country was named correctly: a sorted bar per country asked so far. */
+function statsScreen(): void {
+  const stats = loadStats(mode.id);
+  const inPlay = areaCountries();
+  const byCode = new Map(inPlay.map((c) => [c.code, c]));
+  const rows = ranking(stats, inPlay.map((c) => c.code));
+  if (hardestFirst) rows.reverse();
+  const right = rows.reduce((a, r) => a + r.right, 0);
+  const answers = rows.reduce((a, r) => a + r.asked, 0);
+  const pct = (x: number) => `${Math.round(100 * x)}%`;
+  screen(
+    h('main', { class: 'stats' },
+      h('h1', {}, t().stats),
+      h('p', { class: 'muted' }, t().statsIntro),
+      areaSwitch(statsScreen),
+      rows.length
+        ? h('div', { class: 'stats-body' },
+          h('p', {}, t().statsSummary(rows.length, inPlay.length, right, answers)),
+          chips(t().stats, [[true, t().hardestFirst], [false, t().easiestFirst]], hardestFirst,
+            (v) => { hardestFirst = v; statsScreen(); }),
+          h('ol', { class: 'bars' },
+            ...rows.map((r) => {
+              const recent = recentMistakes(stats[r.code]) > 0;
+              const row = h('li', {},
+                h('span', { class: 'name' }, byCode.get(r.code)!.names[lang],
+                  recent ? h('span', { class: 'flag', title: t().recentMistake, 'aria-label': t().recentMistake }, ' •') : null),
+                h('span', { class: 'track' }, h('span', { class: 'fill' })),
+                h('span', { class: 'value' }, `${r.right}/${r.asked} · ${pct(r.share)}`),
+              );
+              (row.querySelector('.fill') as HTMLElement).style.width = pct(r.share);
+              return row;
+            }),
+          ),
+          inPlay.length > rows.length ? h('p', { class: 'muted' }, t().notAsked(inPlay.length - rows.length)) : null,
+        )
+        : h('p', {}, t().noStats),
+      h('div', { class: 'links' },
+        h('button', { class: 'primary', onclick: startScreen }, t().back),
+        Object.keys(stats).length
+          ? h('button', { class: 'link', onclick: () => { if (confirm(t().confirmClear)) { clearStats(mode.id); statsScreen(); } } }, t().clearStats)
+          : null),
     ),
   );
 }

@@ -1,5 +1,5 @@
 {
-  "_comment": "Hand-checked Natural Earth (ADM0_A3) → game code mapping. Other shapes join on ISO_A3_EH, then ADM0_A3. 'neutral' shapes are drawn grey and never asked. See NOTES.md. Hong Kong and Macao are left out of the game (extra-countries.json) and drawn as part of China.",
+  "_comment": "Hand-checked Natural Earth (ADM0_A3) → game code mapping. Other shapes join on ISO_A3_EH, then ADM0_A3. 'neutral' shapes are drawn grey and never asked. See NOTES.md.",
   "toCountry": {
     "KOS": "XKX",
     "JEY": "CHI",
@@ -9,9 +9,7 @@
     "KAB": "KAZ",
     "ALD": "FIN",
     "BRI": "BRA",
-    "PSX": "PSE",
-    "HKG": "CHN",
-    "MAC": "CHN"
+    "PSX": "PSE"
   },
   "neutral": [
     "SAH",

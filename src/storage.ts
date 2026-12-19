@@ -1,6 +1,15 @@
 import type { Lang } from './game/match';
 
-const KEY = { lang: 'countryguesser.lang', best: 'countryguesser.best', area: 'countryguesser.area' };
+import type { Stats } from './game/stats';
+
+const KEY = {
+  lang: 'countryguesser.lang',
+  best: 'countryguesser.best',
+  area: 'countryguesser.area',
+  length: 'countryguesser.length',
+  learn: 'countryguesser.learn',
+  stats: 'countryguesser.stats',
+};
 
 function get(key: string): string | null {
   try {
@@ -37,3 +46,29 @@ export function saveBest(mode: string, score: number): void {
 /** The practice area: 'world' or a continent id. */
 export const loadArea = (): string => get(KEY.area) ?? 'world';
 export const saveArea = (area: string) => set(KEY.area, area);
+
+/** Round length: '10', '25' or 'all'. */
+export const loadLength = (): string => get(KEY.length) ?? '10';
+export const saveLength = (length: string) => set(KEY.length, length);
+
+/** Whether "my mistakes" mode is on. */
+export const loadLearn = (): boolean => get(KEY.learn) === '1';
+export const saveLearn = (on: boolean) => set(KEY.learn, on ? '1' : '0');
+
+/** Answer history per country, per mode. */
+export function loadStats(mode: string): Stats {
+  try {
+    const s = JSON.parse(get(`${KEY.stats}.${mode}`) ?? '{}');
+    return s && typeof s === 'object' ? s : {};
+  } catch {
+    return {};
+  }
+}
+export const saveStats = (mode: string, stats: Stats) => set(`${KEY.stats}.${mode}`, JSON.stringify(stats));
+export function clearStats(mode: string): void {
+  try {
+    localStorage.removeItem(`${KEY.stats}.${mode}`);
+  } catch {
+    /* ignore */
+  }
+}

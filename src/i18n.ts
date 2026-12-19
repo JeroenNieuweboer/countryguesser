@@ -27,6 +27,25 @@ const en = {
   playAgain: 'Play again',
   home: 'Home',
   loadError: 'The map could not be loaded. Check your connection and reload.',
+  questions: 'Questions',
+  all: 'All',
+  game: 'Game',
+  normal: 'Normal',
+  mistakes: 'My mistakes',
+  mistakesHint: (n: number) =>
+    n === 0 ? 'No mistakes yet: play a normal round first.'
+      : `${n} ${n === 1 ? 'country' : 'countries'} you recently got wrong will come up much more often.`,
+  stats: 'Statistics',
+  statsIntro: 'How often you named each country correctly.',
+  hardestFirst: 'Hardest first',
+  easiestFirst: 'Easiest first',
+  statsSummary: (asked: number, total: number, right: number, answers: number) =>
+    `${asked} of ${total} countries asked · ${answers ? Math.round((100 * right) / answers) : 0}% of ${answers} answers right`,
+  notAsked: (n: number) => `${n} ${n === 1 ? 'country' : 'countries'} not asked yet.`,
+  noStats: 'No answers yet in this area. Play a round and come back!',
+  clearStats: 'Clear statistics',
+  confirmClear: 'Clear all statistics and mistakes?',
+  recentMistake: 'wrong recently',
 };
 
 const nl: typeof en = {
@@ -56,6 +75,25 @@ const nl: typeof en = {
   playAgain: 'Nog een keer',
   home: 'Start',
   loadError: 'De kaart kon niet worden geladen. Controleer je verbinding en herlaad de pagina.',
+  questions: 'Vragen',
+  all: 'Alle',
+  game: 'Spel',
+  normal: 'Normaal',
+  mistakes: 'Mijn fouten',
+  mistakesHint: (n) =>
+    n === 0 ? 'Nog geen fouten: speel eerst een gewone ronde.'
+      : `${n} ${n === 1 ? 'land dat' : 'landen die'} je onlangs fout had, ${n === 1 ? 'komt' : 'komen'} veel vaker langs.`,
+  stats: 'Statistieken',
+  statsIntro: 'Hoe vaak je elk land goed had.',
+  hardestFirst: 'Moeilijkste eerst',
+  easiestFirst: 'Makkelijkste eerst',
+  statsSummary: (asked, total, right, answers) =>
+    `${asked} van de ${total} landen gevraagd · ${answers ? Math.round((100 * right) / answers) : 0}% van ${answers} antwoorden goed`,
+  notAsked: (n) => `${n} ${n === 1 ? 'land' : 'landen'} nog niet gevraagd.`,
+  noStats: 'Nog geen antwoorden in dit gebied. Speel een ronde en kom terug!',
+  clearStats: 'Statistieken wissen',
+  confirmClear: 'Alle statistieken en fouten wissen?',
+  recentMistake: 'onlangs fout',
 };
 
 export type Strings = typeof en;

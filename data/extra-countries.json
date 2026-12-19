@@ -1,9 +1,23 @@
 {
-  "_comment": "Hand-made country data. 'leaveOut': codes from countries.txt not asked in the game (their land is drawn as part of another country, see map-mapping.json). 'codeForName': ISO 3-letter codes for names in countries.txt that world-countries doesn't know. See NOTES.md.",
-  "leaveOut": [
-    "HKG",
-    "MAC"
-  ],
+  "_comment": "Hand-made country data. 'status': entries that are not counted as countries (see non-sovereign-entries.md); every other entry is 'country'. Only countries are asked in the game. 'codeForName': ISO 3-letter codes for names in countries.txt that world-countries doesn't know. See NOTES.md.",
+  "status": {
+    "HKG": "special-region",
+    "MAC": "special-region",
+    "CHI": "territory",
+    "IMN": "territory",
+    "BMU": "territory",
+    "VGB": "territory",
+    "CYM": "territory",
+    "GIB": "territory",
+    "TCA": "territory",
+    "FRO": "territory",
+    "MAF": "territory",
+    "NCL": "territory",
+    "VIR": "territory",
+    "GUM": "territory",
+    "ASM": "territory",
+    "MNP": "territory"
+  },
   "addToList": [
     {
       "id": "TWN",

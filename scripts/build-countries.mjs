@@ -23,16 +23,17 @@ for (const c of wc)
   for (const n of [c.name.common, c.name.official, ...c.altSpellings])
     wcByName.set(key(n), [...new Set([...(wcByName.get(key(n)) ?? []), c.cca3])]);
 const lines = readFileSync(new URL('../countries.txt', import.meta.url), 'utf8').split(/\r?\n/).map((l) => l.trim());
-const leaveOut = new Set(extra.leaveOut);
 const list = [...lines.filter((l) => l && !/^\p{L}$/u.test(l)), ...extra.addToList.map((e) => e.name)].map((name) => {
   const found = wcByName.get(key(name)) ?? [];
   const id = extra.codeForName[name] ?? (found.length === 1 ? found[0] : null);
   if (!id) problems.push(`"${name}": no code (add it to codeForName in data/extra-countries.json)`);
   const w = wcByCode.get(extra.worldCountriesCode[id] ?? id);
   return { id, name, iso2: w?.cca2 ?? '', continent: CONTINENT[extra.ownEntries[id]?.continent ?? w?.region] };
-}).filter((e) => !leaveOut.has(e.id));
+});
 const dupes = list.map((e) => e.id).filter((id, i, a) => id && a.indexOf(id) !== i);
 if (dupes.length) problems.push(`codes used twice: ${dupes.join(', ')}`);
+for (const id of Object.keys(extra.status))
+  if (!list.some((e) => e.id === id)) problems.push(`status for ${id}, which is not in the list`);
 if (problems.length) throw new Error('Country list problems:\n' + problems.join('\n'));
 const countries = list.map((e) => {
   const own = extra.ownEntries[e.id];
@@ -56,6 +57,7 @@ const countries = list.map((e) => {
   }
   return {
     code: e.id,
+    status: extra.status[e.id] ?? 'country',
     iso2: e.iso2,
     continent: e.continent,
     names,

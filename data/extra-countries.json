@@ -1,14 +1,54 @@
 {
-  "_comment": "Hand-made country data: entries the World Bank list or world-countries lack. See NOTES.md.",
+  "_comment": "Hand-made country data. 'codeForName': ISO 3-letter codes for names in countries.txt that world-countries doesn't know. See NOTES.md.",
   "addToList": [
-    { "id": "TWN", "iso2": "TW", "name": "Taiwan", "region": "East Asia & Pacific", "capital": "Taipei" }
+    {
+      "id": "TWN",
+      "name": "Taiwan"
+    }
   ],
-  "worldCountriesCode": { "XKX": "UNK" },
+  "codeForName": {
+    "Bahamas, The": "BHS",
+    "Cabo Verde": "CPV",
+    "Channel Islands": "CHI",
+    "Congo, Dem. Rep.": "COD",
+    "Congo, Rep.": "COG",
+    "Egypt, Arab Rep.": "EGY",
+    "Gambia, The": "GMB",
+    "Hong Kong SAR, China": "HKG",
+    "Iran, Islamic Rep.": "IRN",
+    "Korea, Dem. People's Rep.": "PRK",
+    "Korea, Rep.": "KOR",
+    "Kosovo": "XKX",
+    "Lao PDR": "LAO",
+    "Macao SAR, China": "MAC",
+    "Micronesia, Fed. Sts.": "FSM",
+    "Puerto Rico (US)": "PRI",
+    "Somalia, Fed. Rep.": "SOM",
+    "St. Kitts and Nevis": "KNA",
+    "St. Lucia": "LCA",
+    "St. Martin (French part)": "MAF",
+    "St. Vincent and the Grenadines": "VCT",
+    "Venezuela, RB": "VEN",
+    "West Bank and Gaza": "PSE",
+    "Yemen, Rep.": "YEM"
+  },
+  "worldCountriesCode": {
+    "XKX": "UNK"
+  },
   "ownEntries": {
     "CHI": {
-      "names": { "en": "Channel Islands", "nl": "Kanaaleilanden" },
-      "official": { "en": "Bailiwicks of Jersey and Guernsey", "nl": "Baljuwschappen Jersey en Guernsey" },
-      "capitals": ["Saint Helier", "Saint Peter Port"]
+      "names": {
+        "en": "Channel Islands",
+        "nl": "Kanaaleilanden"
+      },
+      "official": {
+        "en": "Bailiwicks of Jersey and Guernsey",
+        "nl": "Baljuwschappen Jersey en Guernsey"
+      },
+      "capitals": [
+        "Saint Helier",
+        "Saint Peter Port"
+      ]
     }
   }
 }

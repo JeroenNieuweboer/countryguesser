@@ -11,4 +11,3 @@ export interface Country {
 }
 
 export const countries: Country[] = data.countries;
-export const worldBankDownloaded: string = data.worldBankDownloaded;

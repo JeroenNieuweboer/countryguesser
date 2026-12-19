@@ -1,0 +1,242 @@
+A
+Afghanistan
+Albania
+Algeria
+American Samoa
+Andorra
+Angola
+Antigua and Barbuda
+Argentina
+Armenia
+Aruba
+Australia
+Austria
+Azerbaijan
+B
+Bahamas, The
+Bahrain
+Bangladesh
+Barbados
+Belarus
+Belgium
+Belize
+Benin
+Bermuda
+Bhutan
+Bolivia
+Bosnia and Herzegovina
+Botswana
+Brazil
+British Virgin Islands
+Brunei Darussalam
+Bulgaria
+Burkina Faso
+Burundi
+C
+Cabo Verde
+Cambodia
+Cameroon
+Canada
+Cayman Islands
+Central African Republic
+Chad
+Channel Islands
+Chile
+China
+Colombia
+Comoros
+Congo, Dem. Rep.
+Congo, Rep.
+Costa Rica
+Cote d'Ivoire
+Croatia
+Cuba
+Curacao
+Cyprus
+Czechia
+D
+Denmark
+Djibouti
+Dominica
+Dominican Republic
+E
+Ecuador
+Egypt, Arab Rep.
+El Salvador
+Equatorial Guinea
+Eritrea
+Estonia
+Eswatini
+Ethiopia
+F
+Faroe Islands
+Fiji
+Finland
+France
+French Polynesia
+G
+Gabon
+Gambia, The
+Georgia
+Germany
+Ghana
+Gibraltar
+Greece
+Greenland
+Grenada
+Guam
+Guatemala
+Guinea
+Guinea-Bissau
+Guyana
+H
+Haiti
+Honduras
+Hong Kong SAR, China
+Hungary
+I
+Iceland
+India
+Indonesia
+Iran, Islamic Rep.
+Iraq
+Ireland
+Isle of Man
+Israel
+Italy
+J
+Jamaica
+Japan
+Jordan
+K
+Kazakhstan
+Kenya
+Kiribati
+Korea, Dem. People's Rep.
+Korea, Rep.
+Kosovo
+Kuwait
+Kyrgyz Republic
+L
+Lao PDR
+Latvia
+Lebanon
+Lesotho
+Liberia
+Libya
+Liechtenstein
+Lithuania
+Luxembourg
+M
+Macao SAR, China
+Madagascar
+Malawi
+Malaysia
+Maldives
+Mali
+Malta
+Marshall Islands
+Mauritania
+Mauritius
+Mexico
+Micronesia, Fed. Sts.
+Moldova
+Monaco
+Mongolia
+Montenegro
+Morocco
+Mozambique
+Myanmar
+N
+Namibia
+Naoero
+Nepal
+Netherlands
+New Caledonia
+New Zealand
+Nicaragua
+Niger
+Nigeria
+North Macedonia
+Northern Mariana Islands
+Norway
+O
+Oman
+P
+Pakistan
+Palau
+Panama
+Papua New Guinea
+Paraguay
+Peru
+Philippines
+Poland
+Portugal
+Puerto Rico (US)
+Q
+Qatar
+R
+Romania
+Russian Federation
+Rwanda
+S
+Samoa
+San Marino
+Sao Tome and Principe
+Saudi Arabia
+Senegal
+Serbia
+Seychelles
+Sierra Leone
+Singapore
+Sint Maarten (Dutch part)
+Slovak Republic
+Slovenia
+Solomon Islands
+Somalia, Fed. Rep.
+South Africa
+South Sudan
+Spain
+Sri Lanka
+St. Kitts and Nevis
+St. Lucia
+St. Martin (French part)
+St. Vincent and the Grenadines
+Sudan
+Suriname
+Sweden
+Switzerland
+Syrian Arab Republic
+T
+Tajikistan
+Tanzania
+Thailand
+Timor-Leste
+Togo
+Tonga
+Trinidad and Tobago
+Tunisia
+Turkiye
+Turkmenistan
+Turks and Caicos Islands
+Tuvalu
+U
+Uganda
+Ukraine
+United Arab Emirates
+United Kingdom
+United States
+Uruguay
+Uzbekistan
+V
+Vanuatu
+Venezuela, RB
+Viet Nam
+Virgin Islands (U.S.)
+W
+West Bank and Gaza
+Y
+Yemen, Rep.
+Z
+Zambia
+Zimbabwe

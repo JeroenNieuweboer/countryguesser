@@ -1,13 +1,11 @@
-// Builds src/data/countries.json: the World Bank list (+ Taiwan) with names from world-countries.
-// Run: npm run data:countries   (WB_SNAPSHOT=path overrides the snapshot, for development only)
+// Builds src/data/countries.json: the names in countries.txt (+ Taiwan) with names from world-countries.
+// Run: npm run data:countries
 import { readFileSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { normalize } from '../src/game/match.ts';
 
 const require = createRequire(import.meta.url);
 const read = (p) => JSON.parse(readFileSync(new URL(p, import.meta.url), 'utf8'));
-const wbPath = process.env.WB_SNAPSHOT ?? new URL('../data/worldbank-countries.json', import.meta.url);
-const wb = JSON.parse(readFileSync(wbPath, 'utf8'));
 const extra = read('../data/extra-countries.json');
 const aliases = read('../data/aliases.json');
 const wc = require('world-countries/countries.json');
@@ -15,8 +13,24 @@ const wcByCode = new Map(wc.map((c) => [c.cca3, c]));
 const LANGS = ['en', 'nl'];
 const latin = (s) => /^[\p{Script=Latin}\p{N}\p{P}\p{Zs}'’]+$/u.test(s);
 
-const list = [...wb.economies, ...extra.addToList];
+// countries.txt: one World Bank name per line; single-letter lines are alphabet headings.
 const problems = [];
+const key = (s) => s.toLowerCase().normalize('NFKD').replace(/\p{M}/gu, '').replace(/[^a-z0-9]+/g, ' ').trim();
+const wcByName = new Map();
+for (const c of wc)
+  for (const n of [c.name.common, c.name.official, ...c.altSpellings])
+    wcByName.set(key(n), [...new Set([...(wcByName.get(key(n)) ?? []), c.cca3])]);
+const lines = readFileSync(new URL('../countries.txt', import.meta.url), 'utf8').split(/\r?\n/).map((l) => l.trim());
+const list = [...lines.filter((l) => l && !/^\p{L}$/u.test(l)), ...extra.addToList.map((e) => e.name)].map((name) => {
+  const found = wcByName.get(key(name)) ?? [];
+  const id = extra.codeForName[name] ?? (found.length === 1 ? found[0] : null);
+  if (!id) problems.push(`"${name}": no code (add it to codeForName in data/extra-countries.json)`);
+  const w = wcByCode.get(extra.worldCountriesCode[id] ?? id);
+  return { id, name, iso2: w?.cca2 ?? '', region: w?.subregion || w?.region || 'Europe' };
+});
+const dupes = list.map((e) => e.id).filter((id, i, a) => id && a.indexOf(id) !== i);
+if (dupes.length) problems.push(`codes used twice: ${dupes.join(', ')}`);
+if (problems.length) throw new Error('Country list problems:\n' + problems.join('\n'));
 const countries = list.map((e) => {
   const own = extra.ownEntries[e.id];
   const w = wcByCode.get(extra.worldCountriesCode[e.id] ?? e.id);
@@ -43,7 +57,7 @@ const countries = list.map((e) => {
     region: e.region,
     names,
     accepted,
-    capitals: own?.capitals ?? w?.capital ?? (e.capital ? [e.capital] : []),
+    capitals: own?.capitals ?? w?.capital ?? [],
   };
 });
 
@@ -66,6 +80,6 @@ for (const l of LANGS) {
 
 if (problems.length) throw new Error('Country data problems:\n' + problems.join('\n'));
 countries.sort((a, b) => a.code.localeCompare(b.code));
-const out = { worldBankDownloaded: wb.downloaded, count: countries.length, countries };
+const out = { count: countries.length, countries };
 writeFileSync(new URL('../src/data/countries.json', import.meta.url), JSON.stringify(out, null, 1) + '\n');
-console.log(`Wrote ${countries.length} countries (World Bank snapshot ${wb.downloaded}).`);
+console.log(`Wrote ${countries.length} countries.`);

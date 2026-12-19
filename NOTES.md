@@ -2,18 +2,18 @@
 
 Short record of choices and progress. See CLAUDE.md for the brief.
 
-## Progress (Version 1)
+## Progress (Version 1) — done, on branch `version-1`
 
-- [x] Vite + TypeScript + Vitest set-up; answer matching (`src/game/match.ts`) with tests.
-- [ ] **World Bank snapshot still missing.** The proxy refuses `*.worldbank.org` (403, still on 2026-12-19
-      ~12:05) although the allow-list has it, probably because the proxy container wasn't restarted after the
-      edit. Once it works: `npm run data:worldbank && npm run data`, run the tests, review `check.html`, commit.
-- [x] `scripts/build-countries.mjs` → `src/data/countries.json`. **Currently built from a provisional list**
-      (UN members + known WB territories, not committed; `worldBankDownloaded` is `n/a`). The scripts accept
-      `WB_SNAPSHOT=path` for that.
+- [x] Answer matching (`src/game/match.ts`) with tests.
+- [x] Country list: **`countries.txt`** (World Bank names, one per line; single-letter headings are skipped)
+      plus Taiwan. Decided 2026-12-19 instead of the World Bank API, which the proxy kept refusing.
+      `scripts/build-countries.mjs` matches each name to world-countries; formal World Bank names
+      ("Egypt, Arab Rep.") and Kosovo (`XKX`) get their code from `codeForName` in `data/extra-countries.json`.
+      An unknown name stops the build.
 - [x] `scripts/build-map.mjs` → `public/world.topo.json` (597 KiB, 225 KiB gzipped), with checks.
 - [x] Data checks in tests (`tests/data.test.ts`), round/mode tests, `check.html` viewer.
 - [x] Game UI: start screen (EN/NL), map with zoom + circle, input, feedback, round of 10, score, credits.
+- To change the list: edit `countries.txt`, run `npm run data`, then `npm test`.
 
 ## Map build choices
 

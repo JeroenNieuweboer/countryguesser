@@ -9,8 +9,10 @@ const topo = JSON.parse(readFileSync(new URL('../public/world.topo.json', import
 const codes = countries.map((c) => c.code);
 
 describe('country list', () => {
-  it('has the World Bank economies plus Taiwan, each once', () => {
-    expect(countries.length).toBeGreaterThan(200);
+  it('has every name in countries.txt plus Taiwan, each once', () => {
+    const txt = readFileSync(new URL('../countries.txt', import.meta.url), 'utf8')
+      .split(/\r?\n/).map((l) => l.trim()).filter((l) => l && !/^\p{L}$/u.test(l));
+    expect(countries.length).toBe(txt.length + 1);
     expect(new Set(codes).size).toBe(codes.length);
     for (const c of ['TWN', 'XKX', 'CHI', 'PSE', 'HKG', 'GRL', 'PRI', 'NLD']) expect(codes).toContain(c);
   });

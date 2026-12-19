@@ -1,5 +1,5 @@
 import './style.css';
-import { countries, worldBankDownloaded } from './data/countries';
+import { countries } from './data/countries';
 import type { Lang } from './game/match';
 import { Round } from './game/round';
 import { strings } from './i18n';
@@ -184,7 +184,7 @@ function aboutScreen(): void {
       h('h2', {}, nlText ? 'Bronnen' : 'Credits'),
       h('ul', {},
         h('li', {}, nlText ? 'Landenlijst: ' : 'Country list: ', a('https://data.worldbank.org/country/', 'World Bank'),
-          ` (CC BY 4.0, ${worldBankDownloaded}), ${nlText ? 'plus Taiwan' : 'plus Taiwan'}.`),
+          nlText ? '-lijst van landen en economieën (CC BY 4.0), plus Taiwan.' : ' list of countries and economies (CC BY 4.0), plus Taiwan.'),
         h('li', {}, nlText ? 'Namen en hoofdsteden: ' : 'Names and capitals: ',
           a('https://github.com/mledoze/countries', 'world-countries'), ' by Mohammed Le Doze, ',
           a('https://opendatacommons.org/licenses/odbl/1-0/', 'ODbL 1.0'), '.'),

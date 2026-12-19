@@ -1,0 +1,19 @@
+{
+  "_comment": "Hand-checked Natural Earth (ADM0_A3) → game code mapping. Other shapes join on ISO_A3_EH, then ADM0_A3. 'neutral' shapes are drawn grey and never asked. See NOTES.md.",
+  "toCountry": {
+    "KOS": "XKX",
+    "JEY": "CHI",
+    "GGY": "CHI",
+    "SOL": "SOM",
+    "CYN": "CYP",
+    "KAB": "KAZ",
+    "ALD": "FIN",
+    "BRI": "BRA",
+    "PSX": "PSE"
+  },
+  "neutral": [
+    "SAH", "ATA", "CNM", "WSB", "ESB", "BRT", "KAS", "PGA", "SCR", "SER", "BJN", "USG", "SPI",
+    "AIA", "ATF", "BLM", "COK", "FLK", "HMD", "IOT", "MSR", "NFK", "NIU", "PCN", "SGS", "SHN",
+    "SPM", "UMI", "VAT", "WLF"
+  ]
+}

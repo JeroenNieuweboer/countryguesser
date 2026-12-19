@@ -4,19 +4,35 @@ Short record of choices and progress. See CLAUDE.md for the brief.
 
 ## Progress (Version 1)
 
-- [x] Vite + TypeScript + Vitest set-up.
-- [x] `src/game/match.ts`: answer matching, with tests (`tests/match.test.ts`).
-- [x] `scripts/fetch-worldbank.mjs` written. **Not run yet**: the proxy refused all `*.worldbank.org`
-      hosts (403) on 2026-12-19, although the allow-list has them; a container rebuild should fix it.
-- [ ] Run `npm run data:worldbank` → `data/worldbank-countries.json` (commit it).
-- [ ] `scripts/build-countries.mjs`: WB list + Taiwan, joined to `world-countries` on ISO3;
-      hand-made `data/extra-countries.json` (CHI names; XKX → `UNK`) and `data/aliases.json`
-      → `src/data/countries.json`.
-- [ ] `scripts/build-map.mjs`: Natural Earth 10m → `data/map-mapping.json` → mapshaper
-      `-dissolve` by game code, `-simplify keep-shapes`, TopoJSON → `public/world.topo.json`; run checks.
-- [ ] Data checks as tests; `check.html` viewer.
-- [ ] Game UI: start screen (EN/NL), map with zoom + circle, input, feedback, round of 10, score.
-- [ ] Credits screen (World Bank, world-countries ODbL, Natural Earth).
+- [x] Vite + TypeScript + Vitest set-up; answer matching (`src/game/match.ts`) with tests.
+- [ ] **World Bank snapshot still missing.** The proxy refuses `*.worldbank.org` (403, still on 2026-12-19
+      ~12:05) although the allow-list has it, probably because the proxy container wasn't restarted after the
+      edit. Once it works: `npm run data:worldbank && npm run data`, run the tests, review `check.html`, commit.
+- [x] `scripts/build-countries.mjs` → `src/data/countries.json`. **Currently built from a provisional list**
+      (UN members + known WB territories, not committed; `worldBankDownloaded` is `n/a`). The scripts accept
+      `WB_SNAPSHOT=path` for that.
+- [x] `scripts/build-map.mjs` → `public/world.topo.json` (597 KiB, 225 KiB gzipped), with checks.
+- [x] Data checks in tests (`tests/data.test.ts`), round/mode tests, `check.html` viewer.
+- [x] Game UI: start screen (EN/NL), map with zoom + circle, input, feedback, round of 10, score, credits.
+
+## Map build choices
+
+- Simplification is topology-aware with a **per-country interval** (`sqrt(area)/100`, 20 m – 5 km):
+  a fixed percentage shrank island states (Tuvalu, Maldives, Marshall Is.) to ~10% of their area.
+  The build fails if a country's area changes by more than 15% (worst now: French Polynesia, 0.96).
+- Neutral shapes get id `_<ADM0_A3>`. Every Natural Earth shape must be a country or listed as neutral
+  in `data/map-mapping.json`, so new or unexpected shapes stop the build.
+- The map is drawn in Mercator, rotated to the country's longitude and fitted to its largest piece
+  (at least a 4° radius, 1.5× zoomed out for context), so date-line countries stay whole.
+  A country smaller than 14 px gets a circle. A "World" button zooms out.
+
+## Country data choices
+
+- English accepted names: world-countries common + official names, Latin-script `altSpellings`
+  (3+ letters), the World Bank name, and `data/aliases.json`. Dutch: the Dutch common + official name
+  and Dutch aliases only.
+- A name accepted for two countries is dropped (kept only where it's the display name). A test guards this.
+- Display names overridden in `data/aliases.json` where world-countries is odd (e.g. COD "DR Congo").
 
 ## Natural Earth findings (for the mapping file)
 

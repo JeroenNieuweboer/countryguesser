@@ -1,0 +1,14 @@
+{
+  "_comment": "Hand-made country data: entries the World Bank list or world-countries lack. See NOTES.md.",
+  "addToList": [
+    { "id": "TWN", "iso2": "TW", "name": "Taiwan", "region": "East Asia & Pacific", "capital": "Taipei" }
+  ],
+  "worldCountriesCode": { "XKX": "UNK" },
+  "ownEntries": {
+    "CHI": {
+      "names": { "en": "Channel Islands", "nl": "Kanaaleilanden" },
+      "official": { "en": "Bailiwicks of Jersey and Guernsey", "nl": "Baljuwschappen Jersey en Guernsey" },
+      "capitals": ["Saint Helier", "Saint Peter Port"]
+    }
+  }
+}

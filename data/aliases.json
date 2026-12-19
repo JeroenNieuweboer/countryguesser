@@ -1,0 +1,224 @@
+{
+  "_comment": "Hand-made names. 'names' overrides the display name; 'accept' adds accepted answers; 'reject' removes a name taken from the data.",
+  "names": {
+    "en": {
+      "COD": "DR Congo",
+      "COG": "Republic of the Congo",
+      "PSE": "Palestine",
+      "MAC": "Macao"
+    },
+    "nl": {
+      "COD": "DR Congo",
+      "COG": "Republiek Congo",
+      "PSE": "Palestina",
+      "HKG": "Hongkong",
+      "MAC": "Macau"
+    }
+  },
+  "accept": {
+    "en": {
+      "ARE": [
+        "UAE",
+        "Emirates"
+      ],
+      "BIH": [
+        "Bosnia"
+      ],
+      "CHI": [
+        "Jersey and Guernsey",
+        "Guernsey and Jersey",
+        "Jersey",
+        "Guernsey"
+      ],
+      "COD": [
+        "DRC",
+        "Congo-Kinshasa",
+        "Democratic Republic of Congo"
+      ],
+      "COG": [
+        "Congo",
+        "Congo-Brazzaville"
+      ],
+      "CPV": [
+        "Cape Verde",
+        "Cabo Verde"
+      ],
+      "CZE": [
+        "Czech Republic"
+      ],
+      "FSM": [
+        "Micronesia"
+      ],
+      "GBR": [
+        "Britain",
+        "Great Britain",
+        "UK",
+        "U.K."
+      ],
+      "KNA": [
+        "Saint Kitts",
+        "Saint Kitts and Nevis"
+      ],
+      "MMR": [
+        "Burma"
+      ],
+      "NLD": [
+        "Holland",
+        "The Netherlands"
+      ],
+      "PSE": [
+        "Palestinian Territories",
+        "West Bank and Gaza",
+        "Palestine"
+      ],
+      "RUS": [
+        "Russian Federation"
+      ],
+      "STP": [
+        "Sao Tome"
+      ],
+      "TLS": [
+        "East Timor"
+      ],
+      "TTO": [
+        "Trinidad"
+      ],
+      "TUR": [
+        "Turkey",
+        "Türkiye"
+      ],
+      "USA": [
+        "America",
+        "US",
+        "U.S.",
+        "United States of America"
+      ],
+      "VCT": [
+        "Saint Vincent"
+      ],
+      "VGB": [
+        "BVI"
+      ],
+      "VIR": [
+        "US Virgin Islands",
+        "USVI"
+      ]
+    },
+    "nl": {
+      "ARE": [
+        "VAE",
+        "Emiraten"
+      ],
+      "BIH": [
+        "Bosnië"
+      ],
+      "BLR": [
+        "Wit-Rusland",
+        "Belarus"
+      ],
+      "CHI": [
+        "Jersey en Guernsey",
+        "Guernsey en Jersey",
+        "Jersey",
+        "Guernsey"
+      ],
+      "CIV": [
+        "Côte d'Ivoire"
+      ],
+      "COD": [
+        "DRC",
+        "Congo-Kinshasa",
+        "Democratische Republiek Congo"
+      ],
+      "COG": [
+        "Congo",
+        "Congo-Brazzaville"
+      ],
+      "CPV": [
+        "Kaapverdische Eilanden",
+        "Cabo Verde"
+      ],
+      "CZE": [
+        "Tsjechische Republiek"
+      ],
+      "FRO": [
+        "Faeröereilanden",
+        "Faerøer"
+      ],
+      "FSM": [
+        "Micronesië"
+      ],
+      "GBR": [
+        "Groot-Brittannië",
+        "Brittannië",
+        "VK"
+      ],
+      "IMN": [
+        "Eiland Man",
+        "Man"
+      ],
+      "KNA": [
+        "Saint Kitts en Nevis",
+        "Sint Kitts en Nevis",
+        "Saint Kitts",
+        "Sint Kitts"
+      ],
+      "MAF": [
+        "Sint-Maarten (Frans deel)",
+        "Frans Sint-Maarten",
+        "Saint Martin"
+      ],
+      "MKD": [
+        "Macedonië"
+      ],
+      "MMR": [
+        "Birma",
+        "Burma"
+      ],
+      "NLD": [
+        "Holland",
+        "Nederland"
+      ],
+      "PSE": [
+        "Palestijnse gebieden",
+        "Westelijke Jordaanoever en Gaza",
+        "Palestina"
+      ],
+      "SWZ": [
+        "Eswatini",
+        "Swaziland"
+      ],
+      "SXM": [
+        "Sint-Maarten (Nederlands deel)",
+        "Nederlands Sint-Maarten"
+      ],
+      "TLS": [
+        "Timor-Leste"
+      ],
+      "TUR": [
+        "Türkiye"
+      ],
+      "USA": [
+        "Amerika",
+        "VS",
+        "Verenigde Staten van Amerika"
+      ],
+      "VCT": [
+        "Saint Vincent",
+        "Sint Vincent"
+      ]
+    }
+  },
+  "reject": {
+    "en": {
+      "VGB": [
+        "Virgin Islands"
+      ]
+    },
+    "nl": {
+      "VGB": [
+        "Maagdeneilanden"
+      ]
+    }
+  }
+}

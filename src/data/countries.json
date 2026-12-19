@@ -1,0 +1,5097 @@
+{
+ "worldBankDownloaded": "n/a",
+ "count": 218,
+ "countries": [
+  {
+   "code": "ABW",
+   "iso2": "AW",
+   "region": "Americas",
+   "names": {
+    "en": "Aruba",
+    "nl": "Aruba"
+   },
+   "accepted": {
+    "en": [
+     "Aruba"
+    ],
+    "nl": [
+     "Aruba"
+    ]
+   },
+   "capitals": [
+    "Oranjestad"
+   ]
+  },
+  {
+   "code": "AFG",
+   "iso2": "AF",
+   "region": "Asia",
+   "names": {
+    "en": "Afghanistan",
+    "nl": "Afghanistan"
+   },
+   "accepted": {
+    "en": [
+     "Afghanistan",
+     "Islamic Republic of Afghanistan",
+     "Afġānistān"
+    ],
+    "nl": [
+     "Afghanistan",
+     "Islamitische Republiek Afghanistan"
+    ]
+   },
+   "capitals": [
+    "Kabul"
+   ]
+  },
+  {
+   "code": "AGO",
+   "iso2": "AO",
+   "region": "Africa",
+   "names": {
+    "en": "Angola",
+    "nl": "Angola"
+   },
+   "accepted": {
+    "en": [
+     "Angola",
+     "Republic of Angola",
+     "República de Angola",
+     "ʁɛpublika de an'ɡɔla"
+    ],
+    "nl": [
+     "Angola",
+     "Republiek Angola"
+    ]
+   },
+   "capitals": [
+    "Luanda"
+   ]
+  },
+  {
+   "code": "ALB",
+   "iso2": "AL",
+   "region": "Europe",
+   "names": {
+    "en": "Albania",
+    "nl": "Albanië"
+   },
+   "accepted": {
+    "en": [
+     "Albania",
+     "Republic of Albania",
+     "Shqipëri",
+     "Shqipëria",
+     "Shqipnia"
+    ],
+    "nl": [
+     "Albanië",
+     "Republiek Albanië"
+    ]
+   },
+   "capitals": [
+    "Tirana"
+   ]
+  },
+  {
+   "code": "AND",
+   "iso2": "AD",
+   "region": "Europe",
+   "names": {
+    "en": "Andorra",
+    "nl": "Andorra"
+   },
+   "accepted": {
+    "en": [
+     "Andorra",
+     "Principality of Andorra",
+     "Principat d'Andorra"
+    ],
+    "nl": [
+     "Andorra",
+     "Prinsdom Andorra"
+    ]
+   },
+   "capitals": [
+    "Andorra la Vella"
+   ]
+  },
+  {
+   "code": "ARE",
+   "iso2": "AE",
+   "region": "Asia",
+   "names": {
+    "en": "United Arab Emirates",
+    "nl": "Verenigde Arabische Emiraten"
+   },
+   "accepted": {
+    "en": [
+     "United Arab Emirates",
+     "UAE",
+     "Emirates"
+    ],
+    "nl": [
+     "Verenigde Arabische Emiraten",
+     "VAE",
+     "Emiraten"
+    ]
+   },
+   "capitals": [
+    "Abu Dhabi"
+   ]
+  },
+  {
+   "code": "ARG",
+   "iso2": "AR",
+   "region": "Americas",
+   "names": {
+    "en": "Argentina",
+    "nl": "Argentinië"
+   },
+   "accepted": {
+    "en": [
+     "Argentina",
+     "Argentine Republic",
+     "República Argentina"
+    ],
+    "nl": [
+     "Argentinië",
+     "Argentijnse Republiek"
+    ]
+   },
+   "capitals": [
+    "Buenos Aires"
+   ]
+  },
+  {
+   "code": "ARM",
+   "iso2": "AM",
+   "region": "Asia",
+   "names": {
+    "en": "Armenia",
+    "nl": "Armenië"
+   },
+   "accepted": {
+    "en": [
+     "Armenia",
+     "Republic of Armenia",
+     "Hayastan"
+    ],
+    "nl": [
+     "Armenië",
+     "Republiek Armenië"
+    ]
+   },
+   "capitals": [
+    "Yerevan"
+   ]
+  },
+  {
+   "code": "ASM",
+   "iso2": "AS",
+   "region": "Oceania",
+   "names": {
+    "en": "American Samoa",
+    "nl": "Amerikaans Samoa"
+   },
+   "accepted": {
+    "en": [
+     "American Samoa",
+     "Amerika Sāmoa",
+     "Amelika Sāmoa",
+     "Sāmoa Amelika"
+    ],
+    "nl": [
+     "Amerikaans Samoa"
+    ]
+   },
+   "capitals": [
+    "Pago Pago"
+   ]
+  },
+  {
+   "code": "ATG",
+   "iso2": "AG",
+   "region": "Americas",
+   "names": {
+    "en": "Antigua and Barbuda",
+    "nl": "Antigua en Barbuda"
+   },
+   "accepted": {
+    "en": [
+     "Antigua and Barbuda"
+    ],
+    "nl": [
+     "Antigua en Barbuda"
+    ]
+   },
+   "capitals": [
+    "Saint John's"
+   ]
+  },
+  {
+   "code": "AUS",
+   "iso2": "AU",
+   "region": "Oceania",
+   "names": {
+    "en": "Australia",
+    "nl": "Australië"
+   },
+   "accepted": {
+    "en": [
+     "Australia",
+     "Commonwealth of Australia"
+    ],
+    "nl": [
+     "Australië",
+     "Gemenebest van Australië"
+    ]
+   },
+   "capitals": [
+    "Canberra"
+   ]
+  },
+  {
+   "code": "AUT",
+   "iso2": "AT",
+   "region": "Europe",
+   "names": {
+    "en": "Austria",
+    "nl": "Oostenrijk"
+   },
+   "accepted": {
+    "en": [
+     "Austria",
+     "Republic of Austria",
+     "Osterreich",
+     "Oesterreich"
+    ],
+    "nl": [
+     "Oostenrijk",
+     "Republiek Oostenrijk"
+    ]
+   },
+   "capitals": [
+    "Vienna"
+   ]
+  },
+  {
+   "code": "AZE",
+   "iso2": "AZ",
+   "region": "Asia",
+   "names": {
+    "en": "Azerbaijan",
+    "nl": "Azerbeidzjan"
+   },
+   "accepted": {
+    "en": [
+     "Azerbaijan",
+     "Republic of Azerbaijan",
+     "Azərbaycan Respublikası"
+    ],
+    "nl": [
+     "Azerbeidzjan",
+     "Republiek Azerbeidzjan"
+    ]
+   },
+   "capitals": [
+    "Baku"
+   ]
+  },
+  {
+   "code": "BDI",
+   "iso2": "BI",
+   "region": "Africa",
+   "names": {
+    "en": "Burundi",
+    "nl": "Burundi"
+   },
+   "accepted": {
+    "en": [
+     "Burundi",
+     "Republic of Burundi",
+     "Republika y'Uburundi",
+     "République du Burundi"
+    ],
+    "nl": [
+     "Burundi",
+     "Republiek Burundi"
+    ]
+   },
+   "capitals": [
+    "Gitega"
+   ]
+  },
+  {
+   "code": "BEL",
+   "iso2": "BE",
+   "region": "Europe",
+   "names": {
+    "en": "Belgium",
+    "nl": "België"
+   },
+   "accepted": {
+    "en": [
+     "Belgium",
+     "Kingdom of Belgium",
+     "België",
+     "Belgie",
+     "Belgien",
+     "Belgique",
+     "Koninkrijk België",
+     "Royaume de Belgique",
+     "Königreich Belgien"
+    ],
+    "nl": [
+     "België",
+     "Koninkrijk België"
+    ]
+   },
+   "capitals": [
+    "Brussels"
+   ]
+  },
+  {
+   "code": "BEN",
+   "iso2": "BJ",
+   "region": "Africa",
+   "names": {
+    "en": "Benin",
+    "nl": "Benin"
+   },
+   "accepted": {
+    "en": [
+     "Benin",
+     "Republic of Benin",
+     "République du Bénin"
+    ],
+    "nl": [
+     "Benin",
+     "Republiek Benin"
+    ]
+   },
+   "capitals": [
+    "Porto-Novo"
+   ]
+  },
+  {
+   "code": "BFA",
+   "iso2": "BF",
+   "region": "Africa",
+   "names": {
+    "en": "Burkina Faso",
+    "nl": "Burkina Faso"
+   },
+   "accepted": {
+    "en": [
+     "Burkina Faso"
+    ],
+    "nl": [
+     "Burkina Faso"
+    ]
+   },
+   "capitals": [
+    "Ouagadougou"
+   ]
+  },
+  {
+   "code": "BGD",
+   "iso2": "BD",
+   "region": "Asia",
+   "names": {
+    "en": "Bangladesh",
+    "nl": "Bangladesh"
+   },
+   "accepted": {
+    "en": [
+     "Bangladesh",
+     "People's Republic of Bangladesh",
+     "Gônôprôjatôntri Bangladesh"
+    ],
+    "nl": [
+     "Bangladesh",
+     "Volksrepubliek Bangladesh"
+    ]
+   },
+   "capitals": [
+    "Dhaka"
+   ]
+  },
+  {
+   "code": "BGR",
+   "iso2": "BG",
+   "region": "Europe",
+   "names": {
+    "en": "Bulgaria",
+    "nl": "Bulgarije"
+   },
+   "accepted": {
+    "en": [
+     "Bulgaria",
+     "Republic of Bulgaria"
+    ],
+    "nl": [
+     "Bulgarije",
+     "Republiek Bulgarije"
+    ]
+   },
+   "capitals": [
+    "Sofia"
+   ]
+  },
+  {
+   "code": "BHR",
+   "iso2": "BH",
+   "region": "Asia",
+   "names": {
+    "en": "Bahrain",
+    "nl": "Bahrein"
+   },
+   "accepted": {
+    "en": [
+     "Bahrain",
+     "Kingdom of Bahrain",
+     "Mamlakat al-Baḥrayn"
+    ],
+    "nl": [
+     "Bahrein",
+     "Koninkrijk Bahrein"
+    ]
+   },
+   "capitals": [
+    "Manama"
+   ]
+  },
+  {
+   "code": "BHS",
+   "iso2": "BS",
+   "region": "Americas",
+   "names": {
+    "en": "Bahamas",
+    "nl": "Bahama’s"
+   },
+   "accepted": {
+    "en": [
+     "Bahamas",
+     "Commonwealth of the Bahamas"
+    ],
+    "nl": [
+     "Bahama’s",
+     "Gemenebest van de Bahama's"
+    ]
+   },
+   "capitals": [
+    "Nassau"
+   ]
+  },
+  {
+   "code": "BIH",
+   "iso2": "BA",
+   "region": "Europe",
+   "names": {
+    "en": "Bosnia and Herzegovina",
+    "nl": "Bosnië en Herzegovina"
+   },
+   "accepted": {
+    "en": [
+     "Bosnia and Herzegovina",
+     "Bosnia-Herzegovina",
+     "Bosnia"
+    ],
+    "nl": [
+     "Bosnië en Herzegovina",
+     "Bosnië-Herzegovina",
+     "Bosnië"
+    ]
+   },
+   "capitals": [
+    "Sarajevo"
+   ]
+  },
+  {
+   "code": "BLR",
+   "iso2": "BY",
+   "region": "Europe",
+   "names": {
+    "en": "Belarus",
+    "nl": "Wit-Rusland"
+   },
+   "accepted": {
+    "en": [
+     "Belarus",
+     "Republic of Belarus",
+     "Bielaruś"
+    ],
+    "nl": [
+     "Wit-Rusland",
+     "Republiek Belarus",
+     "Belarus"
+    ]
+   },
+   "capitals": [
+    "Minsk"
+   ]
+  },
+  {
+   "code": "BLZ",
+   "iso2": "BZ",
+   "region": "Americas",
+   "names": {
+    "en": "Belize",
+    "nl": "Belize"
+   },
+   "accepted": {
+    "en": [
+     "Belize"
+    ],
+    "nl": [
+     "Belize"
+    ]
+   },
+   "capitals": [
+    "Belmopan"
+   ]
+  },
+  {
+   "code": "BMU",
+   "iso2": "BM",
+   "region": "Americas",
+   "names": {
+    "en": "Bermuda",
+    "nl": "Bermuda"
+   },
+   "accepted": {
+    "en": [
+     "Bermuda",
+     "The Islands of Bermuda",
+     "The Bermudas",
+     "Somers Isles"
+    ],
+    "nl": [
+     "Bermuda"
+    ]
+   },
+   "capitals": [
+    "Hamilton"
+   ]
+  },
+  {
+   "code": "BOL",
+   "iso2": "BO",
+   "region": "Americas",
+   "names": {
+    "en": "Bolivia",
+    "nl": "Bolivia"
+   },
+   "accepted": {
+    "en": [
+     "Bolivia",
+     "Plurinational State of Bolivia",
+     "Buliwya",
+     "Wuliwya",
+     "Bolivia, Plurinational State of",
+     "Estado Plurinacional de Bolivia",
+     "Buliwya Mamallaqta",
+     "Wuliwya Suyu",
+     "Tetã Volívia"
+    ],
+    "nl": [
+     "Bolivia",
+     "Plurinationale Staat van Bolivia"
+    ]
+   },
+   "capitals": [
+    "Sucre"
+   ]
+  },
+  {
+   "code": "BRA",
+   "iso2": "BR",
+   "region": "Americas",
+   "names": {
+    "en": "Brazil",
+    "nl": "Brazilië"
+   },
+   "accepted": {
+    "en": [
+     "Brazil",
+     "Federative Republic of Brazil",
+     "Brasil",
+     "República Federativa do Brasil"
+    ],
+    "nl": [
+     "Brazilië",
+     "Federale Republiek Brazilië"
+    ]
+   },
+   "capitals": [
+    "Brasília"
+   ]
+  },
+  {
+   "code": "BRB",
+   "iso2": "BB",
+   "region": "Americas",
+   "names": {
+    "en": "Barbados",
+    "nl": "Barbados"
+   },
+   "accepted": {
+    "en": [
+     "Barbados"
+    ],
+    "nl": [
+     "Barbados"
+    ]
+   },
+   "capitals": [
+    "Bridgetown"
+   ]
+  },
+  {
+   "code": "BRN",
+   "iso2": "BN",
+   "region": "Asia",
+   "names": {
+    "en": "Brunei",
+    "nl": "Brunei"
+   },
+   "accepted": {
+    "en": [
+     "Brunei",
+     "Nation of Brunei, Abode of Peace",
+     "Brunei Darussalam",
+     "Nation of Brunei",
+     "the Abode of Peace"
+    ],
+    "nl": [
+     "Brunei",
+     "Natie van Brunei, de verblijfplaats van de Vrede"
+    ]
+   },
+   "capitals": [
+    "Bandar Seri Begawan"
+   ]
+  },
+  {
+   "code": "BTN",
+   "iso2": "BT",
+   "region": "Asia",
+   "names": {
+    "en": "Bhutan",
+    "nl": "Bhutan"
+   },
+   "accepted": {
+    "en": [
+     "Bhutan",
+     "Kingdom of Bhutan"
+    ],
+    "nl": [
+     "Bhutan",
+     "Koninkrijk Bhutan"
+    ]
+   },
+   "capitals": [
+    "Thimphu"
+   ]
+  },
+  {
+   "code": "BWA",
+   "iso2": "BW",
+   "region": "Africa",
+   "names": {
+    "en": "Botswana",
+    "nl": "Botswana"
+   },
+   "accepted": {
+    "en": [
+     "Botswana",
+     "Republic of Botswana",
+     "Lefatshe la Botswana"
+    ],
+    "nl": [
+     "Botswana",
+     "Republiek Botswana"
+    ]
+   },
+   "capitals": [
+    "Gaborone"
+   ]
+  },
+  {
+   "code": "CAF",
+   "iso2": "CF",
+   "region": "Africa",
+   "names": {
+    "en": "Central African Republic",
+    "nl": "Centraal-Afrikaanse Republiek"
+   },
+   "accepted": {
+    "en": [
+     "Central African Republic",
+     "République centrafricaine"
+    ],
+    "nl": [
+     "Centraal-Afrikaanse Republiek"
+    ]
+   },
+   "capitals": [
+    "Bangui"
+   ]
+  },
+  {
+   "code": "CAN",
+   "iso2": "CA",
+   "region": "Americas",
+   "names": {
+    "en": "Canada",
+    "nl": "Canada"
+   },
+   "accepted": {
+    "en": [
+     "Canada"
+    ],
+    "nl": [
+     "Canada"
+    ]
+   },
+   "capitals": [
+    "Ottawa"
+   ]
+  },
+  {
+   "code": "CHE",
+   "iso2": "CH",
+   "region": "Europe",
+   "names": {
+    "en": "Switzerland",
+    "nl": "Zwitserland"
+   },
+   "accepted": {
+    "en": [
+     "Switzerland",
+     "Swiss Confederation",
+     "Schweiz",
+     "Suisse",
+     "Svizzera",
+     "Svizra"
+    ],
+    "nl": [
+     "Zwitserland",
+     "Zwitserse Confederatie"
+    ]
+   },
+   "capitals": [
+    "Bern"
+   ]
+  },
+  {
+   "code": "CHI",
+   "iso2": "JG",
+   "region": "Europe",
+   "names": {
+    "en": "Channel Islands",
+    "nl": "Kanaaleilanden"
+   },
+   "accepted": {
+    "en": [
+     "Channel Islands",
+     "Bailiwicks of Jersey and Guernsey",
+     "Jersey and Guernsey",
+     "Guernsey and Jersey",
+     "Jersey",
+     "Guernsey"
+    ],
+    "nl": [
+     "Kanaaleilanden",
+     "Baljuwschappen Jersey en Guernsey",
+     "Jersey en Guernsey",
+     "Guernsey en Jersey",
+     "Jersey",
+     "Guernsey"
+    ]
+   },
+   "capitals": [
+    "Saint Helier",
+    "Saint Peter Port"
+   ]
+  },
+  {
+   "code": "CHL",
+   "iso2": "CL",
+   "region": "Americas",
+   "names": {
+    "en": "Chile",
+    "nl": "Chili"
+   },
+   "accepted": {
+    "en": [
+     "Chile",
+     "Republic of Chile",
+     "República de Chile"
+    ],
+    "nl": [
+     "Chili",
+     "Republiek Chili"
+    ]
+   },
+   "capitals": [
+    "Santiago"
+   ]
+  },
+  {
+   "code": "CHN",
+   "iso2": "CN",
+   "region": "Asia",
+   "names": {
+    "en": "China",
+    "nl": "China"
+   },
+   "accepted": {
+    "en": [
+     "China",
+     "People's Republic of China",
+     "Zhōngguó",
+     "Zhongguo",
+     "Zhonghua",
+     "Zhōnghuá Rénmín Gònghéguó"
+    ],
+    "nl": [
+     "China",
+     "Volksrepubliek China"
+    ]
+   },
+   "capitals": [
+    "Beijing"
+   ]
+  },
+  {
+   "code": "CIV",
+   "iso2": "CI",
+   "region": "Africa",
+   "names": {
+    "en": "Ivory Coast",
+    "nl": "Ivoorkust"
+   },
+   "accepted": {
+    "en": [
+     "Ivory Coast",
+     "Republic of Côte d'Ivoire",
+     "Côte d'Ivoire",
+     "Cote d'Ivoire",
+     "République de Côte d'Ivoire"
+    ],
+    "nl": [
+     "Ivoorkust",
+     "Republiek Ivoorkust",
+     "Côte d'Ivoire"
+    ]
+   },
+   "capitals": [
+    "Yamoussoukro"
+   ]
+  },
+  {
+   "code": "CMR",
+   "iso2": "CM",
+   "region": "Africa",
+   "names": {
+    "en": "Cameroon",
+    "nl": "Kameroen"
+   },
+   "accepted": {
+    "en": [
+     "Cameroon",
+     "Republic of Cameroon",
+     "République du Cameroun"
+    ],
+    "nl": [
+     "Kameroen",
+     "Republiek Kameroen"
+    ]
+   },
+   "capitals": [
+    "Yaoundé"
+   ]
+  },
+  {
+   "code": "COD",
+   "iso2": "CD",
+   "region": "Africa",
+   "names": {
+    "en": "DR Congo",
+    "nl": "DR Congo"
+   },
+   "accepted": {
+    "en": [
+     "DR Congo",
+     "Democratic Republic of the Congo",
+     "Congo-Kinshasa",
+     "Congo, the Democratic Republic of the",
+     "Democratic Republic of Congo",
+     "DRC"
+    ],
+    "nl": [
+     "DR Congo",
+     "Democratische Republiek Congo",
+     "DRC",
+     "Congo-Kinshasa"
+    ]
+   },
+   "capitals": [
+    "Kinshasa"
+   ]
+  },
+  {
+   "code": "COG",
+   "iso2": "CG",
+   "region": "Africa",
+   "names": {
+    "en": "Republic of the Congo",
+    "nl": "Republiek Congo"
+   },
+   "accepted": {
+    "en": [
+     "Republic of the Congo",
+     "Congo",
+     "Congo-Brazzaville"
+    ],
+    "nl": [
+     "Republiek Congo",
+     "Congo",
+     "Congo-Brazzaville"
+    ]
+   },
+   "capitals": [
+    "Brazzaville"
+   ]
+  },
+  {
+   "code": "COL",
+   "iso2": "CO",
+   "region": "Americas",
+   "names": {
+    "en": "Colombia",
+    "nl": "Colombia"
+   },
+   "accepted": {
+    "en": [
+     "Colombia",
+     "Republic of Colombia",
+     "República de Colombia"
+    ],
+    "nl": [
+     "Colombia",
+     "Republiek Colombia"
+    ]
+   },
+   "capitals": [
+    "Bogotá"
+   ]
+  },
+  {
+   "code": "COM",
+   "iso2": "KM",
+   "region": "Africa",
+   "names": {
+    "en": "Comoros",
+    "nl": "Comoren"
+   },
+   "accepted": {
+    "en": [
+     "Comoros",
+     "Union of the Comoros",
+     "Union des Comores",
+     "Udzima wa Komori",
+     "al-Ittiḥād al-Qumurī"
+    ],
+    "nl": [
+     "Comoren",
+     "Unie van de Comoren"
+    ]
+   },
+   "capitals": [
+    "Moroni"
+   ]
+  },
+  {
+   "code": "CPV",
+   "iso2": "CV",
+   "region": "Africa",
+   "names": {
+    "en": "Cape Verde",
+    "nl": "Kaapverdië"
+   },
+   "accepted": {
+    "en": [
+     "Cape Verde",
+     "Republic of Cabo Verde",
+     "República de Cabo Verde",
+     "Cabo Verde"
+    ],
+    "nl": [
+     "Kaapverdië",
+     "Republiek van Cabo Verde",
+     "Kaapverdische Eilanden",
+     "Cabo Verde"
+    ]
+   },
+   "capitals": [
+    "Praia"
+   ]
+  },
+  {
+   "code": "CRI",
+   "iso2": "CR",
+   "region": "Americas",
+   "names": {
+    "en": "Costa Rica",
+    "nl": "Costa Rica"
+   },
+   "accepted": {
+    "en": [
+     "Costa Rica",
+     "Republic of Costa Rica",
+     "República de Costa Rica"
+    ],
+    "nl": [
+     "Costa Rica",
+     "Republiek Costa Rica"
+    ]
+   },
+   "capitals": [
+    "San José"
+   ]
+  },
+  {
+   "code": "CUB",
+   "iso2": "CU",
+   "region": "Americas",
+   "names": {
+    "en": "Cuba",
+    "nl": "Cuba"
+   },
+   "accepted": {
+    "en": [
+     "Cuba",
+     "Republic of Cuba",
+     "República de Cuba"
+    ],
+    "nl": [
+     "Cuba",
+     "Republiek Cuba"
+    ]
+   },
+   "capitals": [
+    "Havana"
+   ]
+  },
+  {
+   "code": "CUW",
+   "iso2": "CW",
+   "region": "Americas",
+   "names": {
+    "en": "Curaçao",
+    "nl": "Curaçao"
+   },
+   "accepted": {
+    "en": [
+     "Curaçao",
+     "Country of Curaçao",
+     "Curacao",
+     "Kòrsou",
+     "Land Curaçao",
+     "Pais Kòrsou"
+    ],
+    "nl": [
+     "Curaçao",
+     "Land Curaçao"
+    ]
+   },
+   "capitals": [
+    "Willemstad"
+   ]
+  },
+  {
+   "code": "CYM",
+   "iso2": "KY",
+   "region": "Americas",
+   "names": {
+    "en": "Cayman Islands",
+    "nl": "Caymaneilanden"
+   },
+   "accepted": {
+    "en": [
+     "Cayman Islands"
+    ],
+    "nl": [
+     "Caymaneilanden"
+    ]
+   },
+   "capitals": [
+    "George Town"
+   ]
+  },
+  {
+   "code": "CYP",
+   "iso2": "CY",
+   "region": "Europe",
+   "names": {
+    "en": "Cyprus",
+    "nl": "Cyprus"
+   },
+   "accepted": {
+    "en": [
+     "Cyprus",
+     "Republic of Cyprus",
+     "Kýpros",
+     "Kıbrıs",
+     "Kıbrıs Cumhuriyeti"
+    ],
+    "nl": [
+     "Cyprus",
+     "Republiek Cyprus"
+    ]
+   },
+   "capitals": [
+    "Nicosia"
+   ]
+  },
+  {
+   "code": "CZE",
+   "iso2": "CZ",
+   "region": "Europe",
+   "names": {
+    "en": "Czechia",
+    "nl": "Tsjechië"
+   },
+   "accepted": {
+    "en": [
+     "Czechia",
+     "Czech Republic",
+     "Česká republika",
+     "Česko"
+    ],
+    "nl": [
+     "Tsjechië",
+     "Tsjechische Republiek"
+    ]
+   },
+   "capitals": [
+    "Prague"
+   ]
+  },
+  {
+   "code": "DEU",
+   "iso2": "DE",
+   "region": "Europe",
+   "names": {
+    "en": "Germany",
+    "nl": "Duitsland"
+   },
+   "accepted": {
+    "en": [
+     "Germany",
+     "Federal Republic of Germany",
+     "Bundesrepublik Deutschland"
+    ],
+    "nl": [
+     "Duitsland",
+     "Bondsrepubliek Duitsland"
+    ]
+   },
+   "capitals": [
+    "Berlin"
+   ]
+  },
+  {
+   "code": "DJI",
+   "iso2": "DJ",
+   "region": "Africa",
+   "names": {
+    "en": "Djibouti",
+    "nl": "Djibouti"
+   },
+   "accepted": {
+    "en": [
+     "Djibouti",
+     "Republic of Djibouti",
+     "Jabuuti",
+     "Gabuuti",
+     "République de Djibouti",
+     "Gabuutih Ummuuno",
+     "Jamhuuriyadda Jabuuti"
+    ],
+    "nl": [
+     "Djibouti",
+     "Republiek Djibouti"
+    ]
+   },
+   "capitals": [
+    "Djibouti"
+   ]
+  },
+  {
+   "code": "DMA",
+   "iso2": "DM",
+   "region": "Americas",
+   "names": {
+    "en": "Dominica",
+    "nl": "Dominica"
+   },
+   "accepted": {
+    "en": [
+     "Dominica",
+     "Commonwealth of Dominica",
+     "Dominique",
+     "Wai‘tu kubuli"
+    ],
+    "nl": [
+     "Dominica",
+     "Gemenebest Dominica"
+    ]
+   },
+   "capitals": [
+    "Roseau"
+   ]
+  },
+  {
+   "code": "DNK",
+   "iso2": "DK",
+   "region": "Europe",
+   "names": {
+    "en": "Denmark",
+    "nl": "Denemarken"
+   },
+   "accepted": {
+    "en": [
+     "Denmark",
+     "Kingdom of Denmark",
+     "Danmark",
+     "Kongeriget Danmark"
+    ],
+    "nl": [
+     "Denemarken",
+     "Koninkrijk Denemarken"
+    ]
+   },
+   "capitals": [
+    "Copenhagen"
+   ]
+  },
+  {
+   "code": "DOM",
+   "iso2": "DO",
+   "region": "Americas",
+   "names": {
+    "en": "Dominican Republic",
+    "nl": "Dominicaanse Republiek"
+   },
+   "accepted": {
+    "en": [
+     "Dominican Republic"
+    ],
+    "nl": [
+     "Dominicaanse Republiek"
+    ]
+   },
+   "capitals": [
+    "Santo Domingo"
+   ]
+  },
+  {
+   "code": "DZA",
+   "iso2": "DZ",
+   "region": "Africa",
+   "names": {
+    "en": "Algeria",
+    "nl": "Algerije"
+   },
+   "accepted": {
+    "en": [
+     "Algeria",
+     "People's Democratic Republic of Algeria",
+     "Dzayer",
+     "Algérie"
+    ],
+    "nl": [
+     "Algerije",
+     "Democratische Volksrepubliek Algerije"
+    ]
+   },
+   "capitals": [
+    "Algiers"
+   ]
+  },
+  {
+   "code": "ECU",
+   "iso2": "EC",
+   "region": "Americas",
+   "names": {
+    "en": "Ecuador",
+    "nl": "Ecuador"
+   },
+   "accepted": {
+    "en": [
+     "Ecuador",
+     "Republic of Ecuador",
+     "República del Ecuador"
+    ],
+    "nl": [
+     "Ecuador",
+     "Republiek Ecuador"
+    ]
+   },
+   "capitals": [
+    "Quito"
+   ]
+  },
+  {
+   "code": "EGY",
+   "iso2": "EG",
+   "region": "Africa",
+   "names": {
+    "en": "Egypt",
+    "nl": "Egypte"
+   },
+   "accepted": {
+    "en": [
+     "Egypt",
+     "Arab Republic of Egypt"
+    ],
+    "nl": [
+     "Egypte",
+     "Arabische Republiek Egypte"
+    ]
+   },
+   "capitals": [
+    "Cairo"
+   ]
+  },
+  {
+   "code": "ERI",
+   "iso2": "ER",
+   "region": "Africa",
+   "names": {
+    "en": "Eritrea",
+    "nl": "Eritrea"
+   },
+   "accepted": {
+    "en": [
+     "Eritrea",
+     "State of Eritrea",
+     "Dawlat Iritriyá",
+     "Iritriyā"
+    ],
+    "nl": [
+     "Eritrea",
+     "Staat Eritrea"
+    ]
+   },
+   "capitals": [
+    "Asmara"
+   ]
+  },
+  {
+   "code": "ESP",
+   "iso2": "ES",
+   "region": "Europe",
+   "names": {
+    "en": "Spain",
+    "nl": "Spanje"
+   },
+   "accepted": {
+    "en": [
+     "Spain",
+     "Kingdom of Spain",
+     "Reino de España"
+    ],
+    "nl": [
+     "Spanje",
+     "Koninkrijk Spanje"
+    ]
+   },
+   "capitals": [
+    "Madrid"
+   ]
+  },
+  {
+   "code": "EST",
+   "iso2": "EE",
+   "region": "Europe",
+   "names": {
+    "en": "Estonia",
+    "nl": "Estland"
+   },
+   "accepted": {
+    "en": [
+     "Estonia",
+     "Republic of Estonia",
+     "Eesti",
+     "Eesti Vabariik"
+    ],
+    "nl": [
+     "Estland",
+     "Republiek Estland"
+    ]
+   },
+   "capitals": [
+    "Tallinn"
+   ]
+  },
+  {
+   "code": "ETH",
+   "iso2": "ET",
+   "region": "Africa",
+   "names": {
+    "en": "Ethiopia",
+    "nl": "Ethiopië"
+   },
+   "accepted": {
+    "en": [
+     "Ethiopia",
+     "Federal Democratic Republic of Ethiopia"
+    ],
+    "nl": [
+     "Ethiopië",
+     "Federale Democratische Republiek Ethiopië"
+    ]
+   },
+   "capitals": [
+    "Addis Ababa"
+   ]
+  },
+  {
+   "code": "FIN",
+   "iso2": "FI",
+   "region": "Europe",
+   "names": {
+    "en": "Finland",
+    "nl": "Finland"
+   },
+   "accepted": {
+    "en": [
+     "Finland",
+     "Republic of Finland",
+     "Suomi",
+     "Suomen tasavalta",
+     "Republiken Finland"
+    ],
+    "nl": [
+     "Finland",
+     "Republiek Finland"
+    ]
+   },
+   "capitals": [
+    "Helsinki"
+   ]
+  },
+  {
+   "code": "FJI",
+   "iso2": "FJ",
+   "region": "Oceania",
+   "names": {
+    "en": "Fiji",
+    "nl": "Fiji"
+   },
+   "accepted": {
+    "en": [
+     "Fiji",
+     "Republic of Fiji",
+     "Viti",
+     "Matanitu ko Viti",
+     "Fijī Gaṇarājya"
+    ],
+    "nl": [
+     "Fiji",
+     "Republiek Fiji"
+    ]
+   },
+   "capitals": [
+    "Suva"
+   ]
+  },
+  {
+   "code": "FRA",
+   "iso2": "FR",
+   "region": "Europe",
+   "names": {
+    "en": "France",
+    "nl": "Frankrijk"
+   },
+   "accepted": {
+    "en": [
+     "France",
+     "French Republic",
+     "République française"
+    ],
+    "nl": [
+     "Frankrijk",
+     "Franse Republiek"
+    ]
+   },
+   "capitals": [
+    "Paris"
+   ]
+  },
+  {
+   "code": "FRO",
+   "iso2": "FO",
+   "region": "Europe",
+   "names": {
+    "en": "Faroe Islands",
+    "nl": "Faeröer"
+   },
+   "accepted": {
+    "en": [
+     "Faroe Islands",
+     "Føroyar",
+     "Færøerne",
+     "Faeroe Islands"
+    ],
+    "nl": [
+     "Faeröer",
+     "Faeröereilanden",
+     "Faerøer"
+    ]
+   },
+   "capitals": [
+    "Tórshavn"
+   ]
+  },
+  {
+   "code": "FSM",
+   "iso2": "FM",
+   "region": "Oceania",
+   "names": {
+    "en": "Micronesia",
+    "nl": "Micronesië"
+   },
+   "accepted": {
+    "en": [
+     "Micronesia",
+     "Federated States of Micronesia",
+     "Micronesia, Federated States of"
+    ],
+    "nl": [
+     "Micronesië",
+     "Federale Staten van Micronesia"
+    ]
+   },
+   "capitals": [
+    "Palikir"
+   ]
+  },
+  {
+   "code": "GAB",
+   "iso2": "GA",
+   "region": "Africa",
+   "names": {
+    "en": "Gabon",
+    "nl": "Gabon"
+   },
+   "accepted": {
+    "en": [
+     "Gabon",
+     "Gabonese Republic",
+     "République Gabonaise"
+    ],
+    "nl": [
+     "Gabon",
+     "Republiek Gabon"
+    ]
+   },
+   "capitals": [
+    "Libreville"
+   ]
+  },
+  {
+   "code": "GBR",
+   "iso2": "GB",
+   "region": "Europe",
+   "names": {
+    "en": "United Kingdom",
+    "nl": "Verenigd Koninkrijk"
+   },
+   "accepted": {
+    "en": [
+     "United Kingdom",
+     "United Kingdom of Great Britain and Northern Ireland",
+     "Great Britain",
+     "Britain",
+     "UK",
+     "U.K."
+    ],
+    "nl": [
+     "Verenigd Koninkrijk",
+     "Verenigd Koninkrijk van Groot-Brittannië en Noord-Ierland",
+     "Groot-Brittannië",
+     "Brittannië",
+     "VK"
+    ]
+   },
+   "capitals": [
+    "London"
+   ]
+  },
+  {
+   "code": "GEO",
+   "iso2": "GE",
+   "region": "Asia",
+   "names": {
+    "en": "Georgia",
+    "nl": "Georgië"
+   },
+   "accepted": {
+    "en": [
+     "Georgia",
+     "Sakartvelo"
+    ],
+    "nl": [
+     "Georgië",
+     "Georgia"
+    ]
+   },
+   "capitals": [
+    "Tbilisi"
+   ]
+  },
+  {
+   "code": "GHA",
+   "iso2": "GH",
+   "region": "Africa",
+   "names": {
+    "en": "Ghana",
+    "nl": "Ghana"
+   },
+   "accepted": {
+    "en": [
+     "Ghana",
+     "Republic of Ghana"
+    ],
+    "nl": [
+     "Ghana",
+     "Republiek Ghana"
+    ]
+   },
+   "capitals": [
+    "Accra"
+   ]
+  },
+  {
+   "code": "GIB",
+   "iso2": "GI",
+   "region": "Europe",
+   "names": {
+    "en": "Gibraltar",
+    "nl": "Gibraltar"
+   },
+   "accepted": {
+    "en": [
+     "Gibraltar"
+    ],
+    "nl": [
+     "Gibraltar"
+    ]
+   },
+   "capitals": [
+    "Gibraltar"
+   ]
+  },
+  {
+   "code": "GIN",
+   "iso2": "GN",
+   "region": "Africa",
+   "names": {
+    "en": "Guinea",
+    "nl": "Guinee"
+   },
+   "accepted": {
+    "en": [
+     "Guinea",
+     "Republic of Guinea",
+     "République de Guinée"
+    ],
+    "nl": [
+     "Guinee",
+     "Republiek Guinee"
+    ]
+   },
+   "capitals": [
+    "Conakry"
+   ]
+  },
+  {
+   "code": "GMB",
+   "iso2": "GM",
+   "region": "Africa",
+   "names": {
+    "en": "Gambia",
+    "nl": "Gambia"
+   },
+   "accepted": {
+    "en": [
+     "Gambia",
+     "Republic of the Gambia"
+    ],
+    "nl": [
+     "Gambia",
+     "Republiek Gambia"
+    ]
+   },
+   "capitals": [
+    "Banjul"
+   ]
+  },
+  {
+   "code": "GNB",
+   "iso2": "GW",
+   "region": "Africa",
+   "names": {
+    "en": "Guinea-Bissau",
+    "nl": "Guinee-Bissau"
+   },
+   "accepted": {
+    "en": [
+     "Guinea-Bissau",
+     "Republic of Guinea-Bissau",
+     "República da Guiné-Bissau"
+    ],
+    "nl": [
+     "Guinee-Bissau",
+     "Republiek Guinee-Bissau"
+    ]
+   },
+   "capitals": [
+    "Bissau"
+   ]
+  },
+  {
+   "code": "GNQ",
+   "iso2": "GQ",
+   "region": "Africa",
+   "names": {
+    "en": "Equatorial Guinea",
+    "nl": "Equatoriaal-Guinea"
+   },
+   "accepted": {
+    "en": [
+     "Equatorial Guinea",
+     "Republic of Equatorial Guinea",
+     "República de Guinea Ecuatorial",
+     "République de Guinée équatoriale",
+     "República da Guiné Equatorial"
+    ],
+    "nl": [
+     "Equatoriaal-Guinea",
+     "Republiek Equatoriaal-Guinea"
+    ]
+   },
+   "capitals": [
+    "Malabo"
+   ]
+  },
+  {
+   "code": "GRC",
+   "iso2": "GR",
+   "region": "Europe",
+   "names": {
+    "en": "Greece",
+    "nl": "Griekenland"
+   },
+   "accepted": {
+    "en": [
+     "Greece",
+     "Hellenic Republic",
+     "Elláda"
+    ],
+    "nl": [
+     "Griekenland",
+     "Helleense Republiek"
+    ]
+   },
+   "capitals": [
+    "Athens"
+   ]
+  },
+  {
+   "code": "GRD",
+   "iso2": "GD",
+   "region": "Americas",
+   "names": {
+    "en": "Grenada",
+    "nl": "Grenada"
+   },
+   "accepted": {
+    "en": [
+     "Grenada"
+    ],
+    "nl": [
+     "Grenada"
+    ]
+   },
+   "capitals": [
+    "St. George's"
+   ]
+  },
+  {
+   "code": "GRL",
+   "iso2": "GL",
+   "region": "Americas",
+   "names": {
+    "en": "Greenland",
+    "nl": "Groenland"
+   },
+   "accepted": {
+    "en": [
+     "Greenland",
+     "Grønland"
+    ],
+    "nl": [
+     "Groenland"
+    ]
+   },
+   "capitals": [
+    "Nuuk"
+   ]
+  },
+  {
+   "code": "GTM",
+   "iso2": "GT",
+   "region": "Americas",
+   "names": {
+    "en": "Guatemala",
+    "nl": "Guatemala"
+   },
+   "accepted": {
+    "en": [
+     "Guatemala",
+     "Republic of Guatemala"
+    ],
+    "nl": [
+     "Guatemala",
+     "Republiek Guatemala"
+    ]
+   },
+   "capitals": [
+    "Guatemala City"
+   ]
+  },
+  {
+   "code": "GUM",
+   "iso2": "GU",
+   "region": "Oceania",
+   "names": {
+    "en": "Guam",
+    "nl": "Guam"
+   },
+   "accepted": {
+    "en": [
+     "Guam",
+     "Guåhån"
+    ],
+    "nl": [
+     "Guam"
+    ]
+   },
+   "capitals": [
+    "Hagåtña"
+   ]
+  },
+  {
+   "code": "GUY",
+   "iso2": "GY",
+   "region": "Americas",
+   "names": {
+    "en": "Guyana",
+    "nl": "Guyana"
+   },
+   "accepted": {
+    "en": [
+     "Guyana",
+     "Co-operative Republic of Guyana"
+    ],
+    "nl": [
+     "Guyana",
+     "Coöperatieve Republiek Guyana"
+    ]
+   },
+   "capitals": [
+    "Georgetown"
+   ]
+  },
+  {
+   "code": "HKG",
+   "iso2": "HK",
+   "region": "Asia",
+   "names": {
+    "en": "Hong Kong",
+    "nl": "Hongkong"
+   },
+   "accepted": {
+    "en": [
+     "Hong Kong",
+     "Hong Kong Special Administrative Region of the People's Republic of China"
+    ],
+    "nl": [
+     "Hongkong",
+     "Hong Kong Speciale Administratieve Regio van de Volksrepubliek China"
+    ]
+   },
+   "capitals": [
+    "City of Victoria"
+   ]
+  },
+  {
+   "code": "HND",
+   "iso2": "HN",
+   "region": "Americas",
+   "names": {
+    "en": "Honduras",
+    "nl": "Honduras"
+   },
+   "accepted": {
+    "en": [
+     "Honduras",
+     "Republic of Honduras",
+     "República de Honduras"
+    ],
+    "nl": [
+     "Honduras",
+     "Republiek Honduras"
+    ]
+   },
+   "capitals": [
+    "Tegucigalpa"
+   ]
+  },
+  {
+   "code": "HRV",
+   "iso2": "HR",
+   "region": "Europe",
+   "names": {
+    "en": "Croatia",
+    "nl": "Kroatië"
+   },
+   "accepted": {
+    "en": [
+     "Croatia",
+     "Republic of Croatia",
+     "Hrvatska",
+     "Republika Hrvatska"
+    ],
+    "nl": [
+     "Kroatië",
+     "Republiek Kroatië"
+    ]
+   },
+   "capitals": [
+    "Zagreb"
+   ]
+  },
+  {
+   "code": "HTI",
+   "iso2": "HT",
+   "region": "Americas",
+   "names": {
+    "en": "Haiti",
+    "nl": "Haïti"
+   },
+   "accepted": {
+    "en": [
+     "Haiti",
+     "Republic of Haiti",
+     "République d'Haïti",
+     "Repiblik Ayiti"
+    ],
+    "nl": [
+     "Haïti",
+     "Republiek Haïti"
+    ]
+   },
+   "capitals": [
+    "Port-au-Prince"
+   ]
+  },
+  {
+   "code": "HUN",
+   "iso2": "HU",
+   "region": "Europe",
+   "names": {
+    "en": "Hungary",
+    "nl": "Hongarije"
+   },
+   "accepted": {
+    "en": [
+     "Hungary"
+    ],
+    "nl": [
+     "Hongarije"
+    ]
+   },
+   "capitals": [
+    "Budapest"
+   ]
+  },
+  {
+   "code": "IDN",
+   "iso2": "ID",
+   "region": "Asia",
+   "names": {
+    "en": "Indonesia",
+    "nl": "Indonesië"
+   },
+   "accepted": {
+    "en": [
+     "Indonesia",
+     "Republic of Indonesia",
+     "Republik Indonesia"
+    ],
+    "nl": [
+     "Indonesië",
+     "Republiek Indonesië"
+    ]
+   },
+   "capitals": [
+    "Jakarta"
+   ]
+  },
+  {
+   "code": "IMN",
+   "iso2": "IM",
+   "region": "Europe",
+   "names": {
+    "en": "Isle of Man",
+    "nl": "Isle of Man"
+   },
+   "accepted": {
+    "en": [
+     "Isle of Man",
+     "Ellan Vannin",
+     "Mann",
+     "Mannin"
+    ],
+    "nl": [
+     "Isle of Man",
+     "Eiland Man",
+     "Man"
+    ]
+   },
+   "capitals": [
+    "Douglas"
+   ]
+  },
+  {
+   "code": "IND",
+   "iso2": "IN",
+   "region": "Asia",
+   "names": {
+    "en": "India",
+    "nl": "India"
+   },
+   "accepted": {
+    "en": [
+     "India",
+     "Republic of India",
+     "Bhārat",
+     "Bharat Ganrajya"
+    ],
+    "nl": [
+     "India",
+     "Republiek India"
+    ]
+   },
+   "capitals": [
+    "New Delhi"
+   ]
+  },
+  {
+   "code": "IRL",
+   "iso2": "IE",
+   "region": "Europe",
+   "names": {
+    "en": "Ireland",
+    "nl": "Ierland"
+   },
+   "accepted": {
+    "en": [
+     "Ireland",
+     "Republic of Ireland",
+     "Éire",
+     "Poblacht na hÉireann"
+    ],
+    "nl": [
+     "Ierland",
+     "Republic of Ireland"
+    ]
+   },
+   "capitals": [
+    "Dublin"
+   ]
+  },
+  {
+   "code": "IRN",
+   "iso2": "IR",
+   "region": "Asia",
+   "names": {
+    "en": "Iran",
+    "nl": "Iran"
+   },
+   "accepted": {
+    "en": [
+     "Iran",
+     "Islamic Republic of Iran",
+     "Iran, Islamic Republic of",
+     "Jomhuri-ye Eslāmi-ye Irān"
+    ],
+    "nl": [
+     "Iran",
+     "Islamitische Republiek Iran"
+    ]
+   },
+   "capitals": [
+    "Tehran"
+   ]
+  },
+  {
+   "code": "IRQ",
+   "iso2": "IQ",
+   "region": "Asia",
+   "names": {
+    "en": "Iraq",
+    "nl": "Irak"
+   },
+   "accepted": {
+    "en": [
+     "Iraq",
+     "Republic of Iraq",
+     "Jumhūriyyat al-‘Irāq"
+    ],
+    "nl": [
+     "Irak",
+     "Republiek Irak"
+    ]
+   },
+   "capitals": [
+    "Baghdad"
+   ]
+  },
+  {
+   "code": "ISL",
+   "iso2": "IS",
+   "region": "Europe",
+   "names": {
+    "en": "Iceland",
+    "nl": "IJsland"
+   },
+   "accepted": {
+    "en": [
+     "Iceland",
+     "Island",
+     "Republic of Iceland",
+     "Lýðveldið Ísland"
+    ],
+    "nl": [
+     "IJsland"
+    ]
+   },
+   "capitals": [
+    "Reykjavik"
+   ]
+  },
+  {
+   "code": "ISR",
+   "iso2": "IL",
+   "region": "Asia",
+   "names": {
+    "en": "Israel",
+    "nl": "Israël"
+   },
+   "accepted": {
+    "en": [
+     "Israel",
+     "State of Israel",
+     "Medīnat Yisrā'el"
+    ],
+    "nl": [
+     "Israël",
+     "Staat Israël"
+    ]
+   },
+   "capitals": [
+    "Jerusalem"
+   ]
+  },
+  {
+   "code": "ITA",
+   "iso2": "IT",
+   "region": "Europe",
+   "names": {
+    "en": "Italy",
+    "nl": "Italië"
+   },
+   "accepted": {
+    "en": [
+     "Italy",
+     "Italian Republic",
+     "Repubblica italiana"
+    ],
+    "nl": [
+     "Italië",
+     "Italiaanse Republiek"
+    ]
+   },
+   "capitals": [
+    "Rome"
+   ]
+  },
+  {
+   "code": "JAM",
+   "iso2": "JM",
+   "region": "Americas",
+   "names": {
+    "en": "Jamaica",
+    "nl": "Jamaica"
+   },
+   "accepted": {
+    "en": [
+     "Jamaica"
+    ],
+    "nl": [
+     "Jamaica"
+    ]
+   },
+   "capitals": [
+    "Kingston"
+   ]
+  },
+  {
+   "code": "JOR",
+   "iso2": "JO",
+   "region": "Asia",
+   "names": {
+    "en": "Jordan",
+    "nl": "Jordanië"
+   },
+   "accepted": {
+    "en": [
+     "Jordan",
+     "Hashemite Kingdom of Jordan",
+     "al-Mamlakah al-Urdunīyah al-Hāshimīyah"
+    ],
+    "nl": [
+     "Jordanië",
+     "Hasjemitisch Koninkrijk Jordanië"
+    ]
+   },
+   "capitals": [
+    "Amman"
+   ]
+  },
+  {
+   "code": "JPN",
+   "iso2": "JP",
+   "region": "Asia",
+   "names": {
+    "en": "Japan",
+    "nl": "Japan"
+   },
+   "accepted": {
+    "en": [
+     "Japan",
+     "Nippon",
+     "Nihon"
+    ],
+    "nl": [
+     "Japan"
+    ]
+   },
+   "capitals": [
+    "Tokyo"
+   ]
+  },
+  {
+   "code": "KAZ",
+   "iso2": "KZ",
+   "region": "Asia",
+   "names": {
+    "en": "Kazakhstan",
+    "nl": "Kazachstan"
+   },
+   "accepted": {
+    "en": [
+     "Kazakhstan",
+     "Republic of Kazakhstan",
+     "Qazaqstan",
+     "Qazaqstan Respublïkası",
+     "Respublika Kazakhstan"
+    ],
+    "nl": [
+     "Kazachstan",
+     "Republiek Kazachstan"
+    ]
+   },
+   "capitals": [
+    "Astana"
+   ]
+  },
+  {
+   "code": "KEN",
+   "iso2": "KE",
+   "region": "Africa",
+   "names": {
+    "en": "Kenya",
+    "nl": "Kenia"
+   },
+   "accepted": {
+    "en": [
+     "Kenya",
+     "Republic of Kenya",
+     "Jamhuri ya Kenya"
+    ],
+    "nl": [
+     "Kenia",
+     "Republiek Kenia"
+    ]
+   },
+   "capitals": [
+    "Nairobi"
+   ]
+  },
+  {
+   "code": "KGZ",
+   "iso2": "KG",
+   "region": "Asia",
+   "names": {
+    "en": "Kyrgyzstan",
+    "nl": "Kirgizië"
+   },
+   "accepted": {
+    "en": [
+     "Kyrgyzstan",
+     "Kyrgyz Republic",
+     "Kyrgyz Respublikasy"
+    ],
+    "nl": [
+     "Kirgizië",
+     "Kirgizische Republiek"
+    ]
+   },
+   "capitals": [
+    "Bishkek"
+   ]
+  },
+  {
+   "code": "KHM",
+   "iso2": "KH",
+   "region": "Asia",
+   "names": {
+    "en": "Cambodia",
+    "nl": "Cambodja"
+   },
+   "accepted": {
+    "en": [
+     "Cambodia",
+     "Kingdom of Cambodia"
+    ],
+    "nl": [
+     "Cambodja",
+     "Koninkrijk Cambodja"
+    ]
+   },
+   "capitals": [
+    "Phnom Penh"
+   ]
+  },
+  {
+   "code": "KIR",
+   "iso2": "KI",
+   "region": "Oceania",
+   "names": {
+    "en": "Kiribati",
+    "nl": "Kiribati"
+   },
+   "accepted": {
+    "en": [
+     "Kiribati",
+     "Independent and Sovereign Republic of Kiribati",
+     "Republic of Kiribati",
+     "Ribaberiki Kiribati"
+    ],
+    "nl": [
+     "Kiribati",
+     "Onafhankelijke en soevereine republiek Kiribati"
+    ]
+   },
+   "capitals": [
+    "South Tarawa"
+   ]
+  },
+  {
+   "code": "KNA",
+   "iso2": "KN",
+   "region": "Americas",
+   "names": {
+    "en": "Saint Kitts and Nevis",
+    "nl": "Saint Kitts en Nevis"
+   },
+   "accepted": {
+    "en": [
+     "Saint Kitts and Nevis",
+     "Federation of Saint Christopher and Nevis",
+     "Saint Kitts"
+    ],
+    "nl": [
+     "Saint Kitts en Nevis",
+     "Federatie van Saint Kitts en Nevis",
+     "Sint Kitts en Nevis",
+     "Saint Kitts",
+     "Sint Kitts"
+    ]
+   },
+   "capitals": [
+    "Basseterre"
+   ]
+  },
+  {
+   "code": "KOR",
+   "iso2": "KR",
+   "region": "Asia",
+   "names": {
+    "en": "South Korea",
+    "nl": "Zuid-Korea"
+   },
+   "accepted": {
+    "en": [
+     "South Korea",
+     "Republic of Korea",
+     "Korea, Republic of"
+    ],
+    "nl": [
+     "Zuid-Korea",
+     "Republiek Korea"
+    ]
+   },
+   "capitals": [
+    "Seoul"
+   ]
+  },
+  {
+   "code": "KWT",
+   "iso2": "KW",
+   "region": "Asia",
+   "names": {
+    "en": "Kuwait",
+    "nl": "Koeweit"
+   },
+   "accepted": {
+    "en": [
+     "Kuwait",
+     "State of Kuwait",
+     "Dawlat al-Kuwait"
+    ],
+    "nl": [
+     "Koeweit",
+     "Staat Koeweit"
+    ]
+   },
+   "capitals": [
+    "Kuwait City"
+   ]
+  },
+  {
+   "code": "LAO",
+   "iso2": "LA",
+   "region": "Asia",
+   "names": {
+    "en": "Laos",
+    "nl": "Laos"
+   },
+   "accepted": {
+    "en": [
+     "Laos",
+     "Lao People's Democratic Republic",
+     "Lao",
+     "Sathalanalat Paxathipatai Paxaxon Lao"
+    ],
+    "nl": [
+     "Laos",
+     "Lao Democratische Volksrepubliek"
+    ]
+   },
+   "capitals": [
+    "Vientiane"
+   ]
+  },
+  {
+   "code": "LBN",
+   "iso2": "LB",
+   "region": "Asia",
+   "names": {
+    "en": "Lebanon",
+    "nl": "Libanon"
+   },
+   "accepted": {
+    "en": [
+     "Lebanon",
+     "Lebanese Republic",
+     "Al-Jumhūrīyah Al-Libnānīyah"
+    ],
+    "nl": [
+     "Libanon",
+     "Libanese Republiek"
+    ]
+   },
+   "capitals": [
+    "Beirut"
+   ]
+  },
+  {
+   "code": "LBR",
+   "iso2": "LR",
+   "region": "Africa",
+   "names": {
+    "en": "Liberia",
+    "nl": "Liberia"
+   },
+   "accepted": {
+    "en": [
+     "Liberia",
+     "Republic of Liberia"
+    ],
+    "nl": [
+     "Liberia",
+     "Republiek Liberia"
+    ]
+   },
+   "capitals": [
+    "Monrovia"
+   ]
+  },
+  {
+   "code": "LBY",
+   "iso2": "LY",
+   "region": "Africa",
+   "names": {
+    "en": "Libya",
+    "nl": "Libië"
+   },
+   "accepted": {
+    "en": [
+     "Libya",
+     "State of Libya",
+     "Dawlat Libya"
+    ],
+    "nl": [
+     "Libië",
+     "Staat van Libië"
+    ]
+   },
+   "capitals": [
+    "Tripoli"
+   ]
+  },
+  {
+   "code": "LCA",
+   "iso2": "LC",
+   "region": "Americas",
+   "names": {
+    "en": "Saint Lucia",
+    "nl": "Saint Lucia"
+   },
+   "accepted": {
+    "en": [
+     "Saint Lucia"
+    ],
+    "nl": [
+     "Saint Lucia"
+    ]
+   },
+   "capitals": [
+    "Castries"
+   ]
+  },
+  {
+   "code": "LIE",
+   "iso2": "LI",
+   "region": "Europe",
+   "names": {
+    "en": "Liechtenstein",
+    "nl": "Liechtenstein"
+   },
+   "accepted": {
+    "en": [
+     "Liechtenstein",
+     "Principality of Liechtenstein",
+     "Fürstentum Liechtenstein"
+    ],
+    "nl": [
+     "Liechtenstein",
+     "Vorstendom Liechtenstein"
+    ]
+   },
+   "capitals": [
+    "Vaduz"
+   ]
+  },
+  {
+   "code": "LKA",
+   "iso2": "LK",
+   "region": "Asia",
+   "names": {
+    "en": "Sri Lanka",
+    "nl": "Sri Lanka"
+   },
+   "accepted": {
+    "en": [
+     "Sri Lanka",
+     "Democratic Socialist Republic of Sri Lanka",
+     "ilaṅkai"
+    ],
+    "nl": [
+     "Sri Lanka",
+     "Democratische Socialistische Republiek Sri Lanka"
+    ]
+   },
+   "capitals": [
+    "Colombo"
+   ]
+  },
+  {
+   "code": "LSO",
+   "iso2": "LS",
+   "region": "Africa",
+   "names": {
+    "en": "Lesotho",
+    "nl": "Lesotho"
+   },
+   "accepted": {
+    "en": [
+     "Lesotho",
+     "Kingdom of Lesotho",
+     "Muso oa Lesotho"
+    ],
+    "nl": [
+     "Lesotho",
+     "Koninkrijk Lesotho"
+    ]
+   },
+   "capitals": [
+    "Maseru"
+   ]
+  },
+  {
+   "code": "LTU",
+   "iso2": "LT",
+   "region": "Europe",
+   "names": {
+    "en": "Lithuania",
+    "nl": "Litouwen"
+   },
+   "accepted": {
+    "en": [
+     "Lithuania",
+     "Republic of Lithuania",
+     "Lietuvos Respublika"
+    ],
+    "nl": [
+     "Litouwen",
+     "Republiek Litouwen"
+    ]
+   },
+   "capitals": [
+    "Vilnius"
+   ]
+  },
+  {
+   "code": "LUX",
+   "iso2": "LU",
+   "region": "Europe",
+   "names": {
+    "en": "Luxembourg",
+    "nl": "Luxemburg"
+   },
+   "accepted": {
+    "en": [
+     "Luxembourg",
+     "Grand Duchy of Luxembourg",
+     "Grand-Duché de Luxembourg",
+     "Großherzogtum Luxemburg",
+     "Groussherzogtum Lëtzebuerg"
+    ],
+    "nl": [
+     "Luxemburg",
+     "Groothertogdom Luxemburg"
+    ]
+   },
+   "capitals": [
+    "Luxembourg"
+   ]
+  },
+  {
+   "code": "LVA",
+   "iso2": "LV",
+   "region": "Europe",
+   "names": {
+    "en": "Latvia",
+    "nl": "Letland"
+   },
+   "accepted": {
+    "en": [
+     "Latvia",
+     "Republic of Latvia",
+     "Latvijas Republika"
+    ],
+    "nl": [
+     "Letland",
+     "Republiek Letland"
+    ]
+   },
+   "capitals": [
+    "Riga"
+   ]
+  },
+  {
+   "code": "MAC",
+   "iso2": "MO",
+   "region": "Asia",
+   "names": {
+    "en": "Macao",
+    "nl": "Macau"
+   },
+   "accepted": {
+    "en": [
+     "Macao",
+     "Macao Special Administrative Region of the People's Republic of China",
+     "Macau",
+     "Região Administrativa Especial de Macau da República Popular da China"
+    ],
+    "nl": [
+     "Macau",
+     "Speciale Administratieve Regio Macau van de Volksrepubliek China"
+    ]
+   },
+   "capitals": []
+  },
+  {
+   "code": "MAF",
+   "iso2": "MF",
+   "region": "Americas",
+   "names": {
+    "en": "Saint Martin",
+    "nl": "Saint-Martin"
+   },
+   "accepted": {
+    "en": [
+     "Saint Martin",
+     "Collectivity of Saint Martin",
+     "Collectivité de Saint-Martin",
+     "Saint Martin (French part)"
+    ],
+    "nl": [
+     "Saint-Martin",
+     "Saint Martin",
+     "Sint-Maarten (Frans deel)",
+     "Frans Sint-Maarten"
+    ]
+   },
+   "capitals": [
+    "Marigot"
+   ]
+  },
+  {
+   "code": "MAR",
+   "iso2": "MA",
+   "region": "Africa",
+   "names": {
+    "en": "Morocco",
+    "nl": "Marokko"
+   },
+   "accepted": {
+    "en": [
+     "Morocco",
+     "Kingdom of Morocco",
+     "Al-Mamlakah al-Maġribiyah"
+    ],
+    "nl": [
+     "Marokko",
+     "Koninkrijk Marokko"
+    ]
+   },
+   "capitals": [
+    "Rabat"
+   ]
+  },
+  {
+   "code": "MCO",
+   "iso2": "MC",
+   "region": "Europe",
+   "names": {
+    "en": "Monaco",
+    "nl": "Monaco"
+   },
+   "accepted": {
+    "en": [
+     "Monaco",
+     "Principality of Monaco",
+     "Principauté de Monaco"
+    ],
+    "nl": [
+     "Monaco",
+     "Vorstendom Monaco"
+    ]
+   },
+   "capitals": [
+    "Monaco"
+   ]
+  },
+  {
+   "code": "MDA",
+   "iso2": "MD",
+   "region": "Europe",
+   "names": {
+    "en": "Moldova",
+    "nl": "Moldavië"
+   },
+   "accepted": {
+    "en": [
+     "Moldova",
+     "Republic of Moldova",
+     "Moldova, Republic of",
+     "Republica Moldova"
+    ],
+    "nl": [
+     "Moldavië",
+     "Republiek Moldavië"
+    ]
+   },
+   "capitals": [
+    "Chișinău"
+   ]
+  },
+  {
+   "code": "MDG",
+   "iso2": "MG",
+   "region": "Africa",
+   "names": {
+    "en": "Madagascar",
+    "nl": "Madagaskar"
+   },
+   "accepted": {
+    "en": [
+     "Madagascar",
+     "Republic of Madagascar",
+     "Repoblikan'i Madagasikara",
+     "République de Madagascar"
+    ],
+    "nl": [
+     "Madagaskar",
+     "Republiek Madagaskar"
+    ]
+   },
+   "capitals": [
+    "Antananarivo"
+   ]
+  },
+  {
+   "code": "MDV",
+   "iso2": "MV",
+   "region": "Asia",
+   "names": {
+    "en": "Maldives",
+    "nl": "Maldiven"
+   },
+   "accepted": {
+    "en": [
+     "Maldives",
+     "Republic of the Maldives",
+     "Maldive Islands",
+     "Dhivehi Raajjeyge Jumhooriyya"
+    ],
+    "nl": [
+     "Maldiven",
+     "Republiek van de Malediven"
+    ]
+   },
+   "capitals": [
+    "Malé"
+   ]
+  },
+  {
+   "code": "MEX",
+   "iso2": "MX",
+   "region": "Americas",
+   "names": {
+    "en": "Mexico",
+    "nl": "Mexico"
+   },
+   "accepted": {
+    "en": [
+     "Mexico",
+     "United Mexican States",
+     "Mexicanos",
+     "Estados Unidos Mexicanos"
+    ],
+    "nl": [
+     "Mexico",
+     "Verenigde Mexicaanse Staten"
+    ]
+   },
+   "capitals": [
+    "Mexico City"
+   ]
+  },
+  {
+   "code": "MHL",
+   "iso2": "MH",
+   "region": "Oceania",
+   "names": {
+    "en": "Marshall Islands",
+    "nl": "Marshalleilanden"
+   },
+   "accepted": {
+    "en": [
+     "Marshall Islands",
+     "Republic of the Marshall Islands"
+    ],
+    "nl": [
+     "Marshalleilanden",
+     "Republiek van de Marshall-eilanden"
+    ]
+   },
+   "capitals": [
+    "Majuro"
+   ]
+  },
+  {
+   "code": "MKD",
+   "iso2": "MK",
+   "region": "Europe",
+   "names": {
+    "en": "North Macedonia",
+    "nl": "Noord-Macedonië"
+   },
+   "accepted": {
+    "en": [
+     "North Macedonia",
+     "Republic of North Macedonia",
+     "The former Yugoslav Republic of Macedonia",
+     "Macedonia, The Former Yugoslav Republic of",
+     "Macedonia"
+    ],
+    "nl": [
+     "Noord-Macedonië",
+     "Republiek Noord-Macedonië",
+     "Macedonië"
+    ]
+   },
+   "capitals": [
+    "Skopje"
+   ]
+  },
+  {
+   "code": "MLI",
+   "iso2": "ML",
+   "region": "Africa",
+   "names": {
+    "en": "Mali",
+    "nl": "Mali"
+   },
+   "accepted": {
+    "en": [
+     "Mali",
+     "Republic of Mali",
+     "République du Mali"
+    ],
+    "nl": [
+     "Mali",
+     "Republiek Mali"
+    ]
+   },
+   "capitals": [
+    "Bamako"
+   ]
+  },
+  {
+   "code": "MLT",
+   "iso2": "MT",
+   "region": "Europe",
+   "names": {
+    "en": "Malta",
+    "nl": "Malta"
+   },
+   "accepted": {
+    "en": [
+     "Malta",
+     "Republic of Malta",
+     "Repubblika ta' Malta"
+    ],
+    "nl": [
+     "Malta",
+     "Republiek Malta"
+    ]
+   },
+   "capitals": [
+    "Valletta"
+   ]
+  },
+  {
+   "code": "MMR",
+   "iso2": "MM",
+   "region": "Asia",
+   "names": {
+    "en": "Myanmar",
+    "nl": "Myanmar"
+   },
+   "accepted": {
+    "en": [
+     "Myanmar",
+     "Republic of the Union of Myanmar",
+     "Burma",
+     "Pyidaunzu Thanmăda Myăma Nainngandaw"
+    ],
+    "nl": [
+     "Myanmar",
+     "Republiek van de Unie van Myanmar",
+     "Birma",
+     "Burma"
+    ]
+   },
+   "capitals": [
+    "Naypyidaw"
+   ]
+  },
+  {
+   "code": "MNE",
+   "iso2": "ME",
+   "region": "Europe",
+   "names": {
+    "en": "Montenegro",
+    "nl": "Montenegro"
+   },
+   "accepted": {
+    "en": [
+     "Montenegro",
+     "Crna Gora"
+    ],
+    "nl": [
+     "Montenegro"
+    ]
+   },
+   "capitals": [
+    "Podgorica"
+   ]
+  },
+  {
+   "code": "MNG",
+   "iso2": "MN",
+   "region": "Asia",
+   "names": {
+    "en": "Mongolia",
+    "nl": "Mongolië"
+   },
+   "accepted": {
+    "en": [
+     "Mongolia"
+    ],
+    "nl": [
+     "Mongolië"
+    ]
+   },
+   "capitals": [
+    "Ulan Bator"
+   ]
+  },
+  {
+   "code": "MNP",
+   "iso2": "MP",
+   "region": "Oceania",
+   "names": {
+    "en": "Northern Mariana Islands",
+    "nl": "Noordelijke Marianeneilanden"
+   },
+   "accepted": {
+    "en": [
+     "Northern Mariana Islands",
+     "Commonwealth of the Northern Mariana Islands",
+     "Sankattan Siha Na Islas Mariånas"
+    ],
+    "nl": [
+     "Noordelijke Marianeneilanden",
+     "Commonwealth van de Noordelijke Marianen"
+    ]
+   },
+   "capitals": [
+    "Saipan"
+   ]
+  },
+  {
+   "code": "MOZ",
+   "iso2": "MZ",
+   "region": "Africa",
+   "names": {
+    "en": "Mozambique",
+    "nl": "Mozambique"
+   },
+   "accepted": {
+    "en": [
+     "Mozambique",
+     "Republic of Mozambique",
+     "República de Moçambique"
+    ],
+    "nl": [
+     "Mozambique",
+     "Republiek Mozambique"
+    ]
+   },
+   "capitals": [
+    "Maputo"
+   ]
+  },
+  {
+   "code": "MRT",
+   "iso2": "MR",
+   "region": "Africa",
+   "names": {
+    "en": "Mauritania",
+    "nl": "Mauritanië"
+   },
+   "accepted": {
+    "en": [
+     "Mauritania",
+     "Islamic Republic of Mauritania"
+    ],
+    "nl": [
+     "Mauritanië",
+     "Islamitische Republiek Mauritanië"
+    ]
+   },
+   "capitals": [
+    "Nouakchott"
+   ]
+  },
+  {
+   "code": "MUS",
+   "iso2": "MU",
+   "region": "Africa",
+   "names": {
+    "en": "Mauritius",
+    "nl": "Mauritius"
+   },
+   "accepted": {
+    "en": [
+     "Mauritius",
+     "Republic of Mauritius",
+     "République de Maurice"
+    ],
+    "nl": [
+     "Mauritius",
+     "Republiek Mauritius"
+    ]
+   },
+   "capitals": [
+    "Port Louis"
+   ]
+  },
+  {
+   "code": "MWI",
+   "iso2": "MW",
+   "region": "Africa",
+   "names": {
+    "en": "Malawi",
+    "nl": "Malawi"
+   },
+   "accepted": {
+    "en": [
+     "Malawi",
+     "Republic of Malawi"
+    ],
+    "nl": [
+     "Malawi",
+     "Republiek Malawi"
+    ]
+   },
+   "capitals": [
+    "Lilongwe"
+   ]
+  },
+  {
+   "code": "MYS",
+   "iso2": "MY",
+   "region": "Asia",
+   "names": {
+    "en": "Malaysia",
+    "nl": "Maleisië"
+   },
+   "accepted": {
+    "en": [
+     "Malaysia"
+    ],
+    "nl": [
+     "Maleisië"
+    ]
+   },
+   "capitals": [
+    "Kuala Lumpur"
+   ]
+  },
+  {
+   "code": "NAM",
+   "iso2": "NA",
+   "region": "Africa",
+   "names": {
+    "en": "Namibia",
+    "nl": "Namibië"
+   },
+   "accepted": {
+    "en": [
+     "Namibia",
+     "Republic of Namibia",
+     "Namibië"
+    ],
+    "nl": [
+     "Namibië",
+     "Republiek Namibië"
+    ]
+   },
+   "capitals": [
+    "Windhoek"
+   ]
+  },
+  {
+   "code": "NCL",
+   "iso2": "NC",
+   "region": "Oceania",
+   "names": {
+    "en": "New Caledonia",
+    "nl": "Nieuw-Caledonië"
+   },
+   "accepted": {
+    "en": [
+     "New Caledonia"
+    ],
+    "nl": [
+     "Nieuw-Caledonië",
+     "nieuw -Caledonië"
+    ]
+   },
+   "capitals": [
+    "Nouméa"
+   ]
+  },
+  {
+   "code": "NER",
+   "iso2": "NE",
+   "region": "Africa",
+   "names": {
+    "en": "Niger",
+    "nl": "Niger"
+   },
+   "accepted": {
+    "en": [
+     "Niger",
+     "Republic of Niger",
+     "Nijar"
+    ],
+    "nl": [
+     "Niger",
+     "Republiek Niger"
+    ]
+   },
+   "capitals": [
+    "Niamey"
+   ]
+  },
+  {
+   "code": "NGA",
+   "iso2": "NG",
+   "region": "Africa",
+   "names": {
+    "en": "Nigeria",
+    "nl": "Nigeria"
+   },
+   "accepted": {
+    "en": [
+     "Nigeria",
+     "Federal Republic of Nigeria",
+     "Nijeriya",
+     "Naíjíríà"
+    ],
+    "nl": [
+     "Nigeria",
+     "Federale Republiek Nigeria"
+    ]
+   },
+   "capitals": [
+    "Abuja"
+   ]
+  },
+  {
+   "code": "NIC",
+   "iso2": "NI",
+   "region": "Americas",
+   "names": {
+    "en": "Nicaragua",
+    "nl": "Nicaragua"
+   },
+   "accepted": {
+    "en": [
+     "Nicaragua",
+     "Republic of Nicaragua",
+     "República de Nicaragua"
+    ],
+    "nl": [
+     "Nicaragua",
+     "Republiek Nicaragua"
+    ]
+   },
+   "capitals": [
+    "Managua"
+   ]
+  },
+  {
+   "code": "NLD",
+   "iso2": "NL",
+   "region": "Europe",
+   "names": {
+    "en": "Netherlands",
+    "nl": "Nederland"
+   },
+   "accepted": {
+    "en": [
+     "Netherlands",
+     "Kingdom of the Netherlands",
+     "Holland",
+     "Nederland",
+     "The Netherlands"
+    ],
+    "nl": [
+     "Nederland",
+     "Holland"
+    ]
+   },
+   "capitals": [
+    "Amsterdam"
+   ]
+  },
+  {
+   "code": "NOR",
+   "iso2": "NO",
+   "region": "Europe",
+   "names": {
+    "en": "Norway",
+    "nl": "Noorwegen"
+   },
+   "accepted": {
+    "en": [
+     "Norway",
+     "Kingdom of Norway",
+     "Norge",
+     "Noreg",
+     "Kongeriket Norge",
+     "Kongeriket Noreg"
+    ],
+    "nl": [
+     "Noorwegen",
+     "Koninkrijk Noorwegen"
+    ]
+   },
+   "capitals": [
+    "Oslo"
+   ]
+  },
+  {
+   "code": "NPL",
+   "iso2": "NP",
+   "region": "Asia",
+   "names": {
+    "en": "Nepal",
+    "nl": "Nepal"
+   },
+   "accepted": {
+    "en": [
+     "Nepal",
+     "Federal Democratic Republic of Nepal",
+     "Loktāntrik Ganatantra Nepāl"
+    ],
+    "nl": [
+     "Nepal",
+     "Federale Democratische Republiek Nepal"
+    ]
+   },
+   "capitals": [
+    "Kathmandu"
+   ]
+  },
+  {
+   "code": "NRU",
+   "iso2": "NR",
+   "region": "Oceania",
+   "names": {
+    "en": "Nauru",
+    "nl": "Nauru"
+   },
+   "accepted": {
+    "en": [
+     "Nauru",
+     "Republic of Nauru",
+     "Naoero",
+     "Pleasant Island",
+     "Ripublik Naoero"
+    ],
+    "nl": [
+     "Nauru",
+     "Republiek Nauru"
+    ]
+   },
+   "capitals": [
+    "Yaren"
+   ]
+  },
+  {
+   "code": "NZL",
+   "iso2": "NZ",
+   "region": "Oceania",
+   "names": {
+    "en": "New Zealand",
+    "nl": "Nieuw-Zeeland"
+   },
+   "accepted": {
+    "en": [
+     "New Zealand",
+     "Aotearoa"
+    ],
+    "nl": [
+     "Nieuw-Zeeland",
+     "Nieuw Zeeland"
+    ]
+   },
+   "capitals": [
+    "Wellington"
+   ]
+  },
+  {
+   "code": "OMN",
+   "iso2": "OM",
+   "region": "Asia",
+   "names": {
+    "en": "Oman",
+    "nl": "Oman"
+   },
+   "accepted": {
+    "en": [
+     "Oman",
+     "Sultanate of Oman"
+    ],
+    "nl": [
+     "Oman",
+     "Sultanaat van Oman"
+    ]
+   },
+   "capitals": [
+    "Muscat"
+   ]
+  },
+  {
+   "code": "PAK",
+   "iso2": "PK",
+   "region": "Asia",
+   "names": {
+    "en": "Pakistan",
+    "nl": "Pakistan"
+   },
+   "accepted": {
+    "en": [
+     "Pakistan",
+     "Islamic Republic of Pakistan",
+     "Pākistān",
+     "Islāmī Jumhūriya'eh Pākistān"
+    ],
+    "nl": [
+     "Pakistan",
+     "Islamitische Republiek Pakistan"
+    ]
+   },
+   "capitals": [
+    "Islamabad"
+   ]
+  },
+  {
+   "code": "PAN",
+   "iso2": "PA",
+   "region": "Americas",
+   "names": {
+    "en": "Panama",
+    "nl": "Panama"
+   },
+   "accepted": {
+    "en": [
+     "Panama",
+     "Republic of Panama",
+     "República de Panamá"
+    ],
+    "nl": [
+     "Panama",
+     "Republiek Panama"
+    ]
+   },
+   "capitals": [
+    "Panama City"
+   ]
+  },
+  {
+   "code": "PER",
+   "iso2": "PE",
+   "region": "Americas",
+   "names": {
+    "en": "Peru",
+    "nl": "Peru"
+   },
+   "accepted": {
+    "en": [
+     "Peru",
+     "Republic of Peru",
+     "República del Perú"
+    ],
+    "nl": [
+     "Peru",
+     "Republiek Peru"
+    ]
+   },
+   "capitals": [
+    "Lima"
+   ]
+  },
+  {
+   "code": "PHL",
+   "iso2": "PH",
+   "region": "Asia",
+   "names": {
+    "en": "Philippines",
+    "nl": "Filipijnen"
+   },
+   "accepted": {
+    "en": [
+     "Philippines",
+     "Republic of the Philippines",
+     "Repúblika ng Pilipinas"
+    ],
+    "nl": [
+     "Filipijnen",
+     "Republiek der Filipijnen"
+    ]
+   },
+   "capitals": [
+    "Manila"
+   ]
+  },
+  {
+   "code": "PLW",
+   "iso2": "PW",
+   "region": "Oceania",
+   "names": {
+    "en": "Palau",
+    "nl": "Palau"
+   },
+   "accepted": {
+    "en": [
+     "Palau",
+     "Republic of Palau",
+     "Beluu er a Belau"
+    ],
+    "nl": [
+     "Palau",
+     "Republiek van Palau"
+    ]
+   },
+   "capitals": [
+    "Ngerulmud"
+   ]
+  },
+  {
+   "code": "PNG",
+   "iso2": "PG",
+   "region": "Oceania",
+   "names": {
+    "en": "Papua New Guinea",
+    "nl": "Papoea-Nieuw-Guinea"
+   },
+   "accepted": {
+    "en": [
+     "Papua New Guinea",
+     "Independent State of Papua New Guinea",
+     "Independen Stet bilong Papua Niugini"
+    ],
+    "nl": [
+     "Papoea-Nieuw-Guinea",
+     "Onafhankelijke Staat Papoea -Nieuw-Guinea"
+    ]
+   },
+   "capitals": [
+    "Port Moresby"
+   ]
+  },
+  {
+   "code": "POL",
+   "iso2": "PL",
+   "region": "Europe",
+   "names": {
+    "en": "Poland",
+    "nl": "Polen"
+   },
+   "accepted": {
+    "en": [
+     "Poland",
+     "Republic of Poland",
+     "Rzeczpospolita Polska"
+    ],
+    "nl": [
+     "Polen",
+     "Republiek Polen"
+    ]
+   },
+   "capitals": [
+    "Warsaw"
+   ]
+  },
+  {
+   "code": "PRI",
+   "iso2": "PR",
+   "region": "Americas",
+   "names": {
+    "en": "Puerto Rico",
+    "nl": "Puerto Rico"
+   },
+   "accepted": {
+    "en": [
+     "Puerto Rico",
+     "Commonwealth of Puerto Rico",
+     "Estado Libre Asociado de Puerto Rico"
+    ],
+    "nl": [
+     "Puerto Rico",
+     "Gemenebest van Puerto Rico"
+    ]
+   },
+   "capitals": [
+    "San Juan"
+   ]
+  },
+  {
+   "code": "PRK",
+   "iso2": "KP",
+   "region": "Asia",
+   "names": {
+    "en": "North Korea",
+    "nl": "Noord-Korea"
+   },
+   "accepted": {
+    "en": [
+     "North Korea",
+     "Democratic People's Republic of Korea",
+     "DPRK",
+     "Chosŏn Minjujuŭi Inmin Konghwaguk",
+     "Korea, Democratic People's Republic of"
+    ],
+    "nl": [
+     "Noord-Korea",
+     "Democratische Volksrepubliek Korea"
+    ]
+   },
+   "capitals": [
+    "Pyongyang"
+   ]
+  },
+  {
+   "code": "PRT",
+   "iso2": "PT",
+   "region": "Europe",
+   "names": {
+    "en": "Portugal",
+    "nl": "Portugal"
+   },
+   "accepted": {
+    "en": [
+     "Portugal",
+     "Portuguese Republic",
+     "Portuguesa",
+     "República Portuguesa"
+    ],
+    "nl": [
+     "Portugal",
+     "Portugese Republiek"
+    ]
+   },
+   "capitals": [
+    "Lisbon"
+   ]
+  },
+  {
+   "code": "PRY",
+   "iso2": "PY",
+   "region": "Americas",
+   "names": {
+    "en": "Paraguay",
+    "nl": "Paraguay"
+   },
+   "accepted": {
+    "en": [
+     "Paraguay",
+     "Republic of Paraguay",
+     "República del Paraguay",
+     "Tetã Paraguái"
+    ],
+    "nl": [
+     "Paraguay",
+     "Republiek Paraguay"
+    ]
+   },
+   "capitals": [
+    "Asunción"
+   ]
+  },
+  {
+   "code": "PSE",
+   "iso2": "PS",
+   "region": "Asia",
+   "names": {
+    "en": "Palestine",
+    "nl": "Palestina"
+   },
+   "accepted": {
+    "en": [
+     "Palestine",
+     "State of Palestine",
+     "Palestine, State of",
+     "Dawlat Filasṭin",
+     "Palestinian Territories",
+     "West Bank and Gaza"
+    ],
+    "nl": [
+     "Palestina",
+     "Staat Palestina",
+     "Palestijnse gebieden",
+     "Westelijke Jordaanoever en Gaza"
+    ]
+   },
+   "capitals": [
+    "Ramallah"
+   ]
+  },
+  {
+   "code": "PYF",
+   "iso2": "PF",
+   "region": "Oceania",
+   "names": {
+    "en": "French Polynesia",
+    "nl": "Frans-Polynesië"
+   },
+   "accepted": {
+    "en": [
+     "French Polynesia",
+     "Polynésie française",
+     "Pōrīnetia Farāni"
+    ],
+    "nl": [
+     "Frans-Polynesië"
+    ]
+   },
+   "capitals": [
+    "Papeetē"
+   ]
+  },
+  {
+   "code": "QAT",
+   "iso2": "QA",
+   "region": "Asia",
+   "names": {
+    "en": "Qatar",
+    "nl": "Qatar"
+   },
+   "accepted": {
+    "en": [
+     "Qatar",
+     "State of Qatar",
+     "Dawlat Qaṭar"
+    ],
+    "nl": [
+     "Qatar",
+     "Staat Qatar"
+    ]
+   },
+   "capitals": [
+    "Doha"
+   ]
+  },
+  {
+   "code": "ROU",
+   "iso2": "RO",
+   "region": "Europe",
+   "names": {
+    "en": "Romania",
+    "nl": "Roemenië"
+   },
+   "accepted": {
+    "en": [
+     "Romania",
+     "Rumania",
+     "Roumania",
+     "România"
+    ],
+    "nl": [
+     "Roemenië"
+    ]
+   },
+   "capitals": [
+    "Bucharest"
+   ]
+  },
+  {
+   "code": "RUS",
+   "iso2": "RU",
+   "region": "Europe",
+   "names": {
+    "en": "Russia",
+    "nl": "Rusland"
+   },
+   "accepted": {
+    "en": [
+     "Russia",
+     "Russian Federation"
+    ],
+    "nl": [
+     "Rusland",
+     "Russische Federatie"
+    ]
+   },
+   "capitals": [
+    "Moscow"
+   ]
+  },
+  {
+   "code": "RWA",
+   "iso2": "RW",
+   "region": "Africa",
+   "names": {
+    "en": "Rwanda",
+    "nl": "Rwanda"
+   },
+   "accepted": {
+    "en": [
+     "Rwanda",
+     "Republic of Rwanda",
+     "Repubulika y'u Rwanda",
+     "République du Rwanda"
+    ],
+    "nl": [
+     "Rwanda",
+     "Republiek Rwanda"
+    ]
+   },
+   "capitals": [
+    "Kigali"
+   ]
+  },
+  {
+   "code": "SAU",
+   "iso2": "SA",
+   "region": "Asia",
+   "names": {
+    "en": "Saudi Arabia",
+    "nl": "Saoedi-Arabië"
+   },
+   "accepted": {
+    "en": [
+     "Saudi Arabia",
+     "Kingdom of Saudi Arabia",
+     "Saudi",
+     "Al-Mamlakah al-‘Arabiyyah as-Su‘ūdiyyah"
+    ],
+    "nl": [
+     "Saoedi-Arabië",
+     "Koninkrijk van Saoedi-Arabië"
+    ]
+   },
+   "capitals": [
+    "Riyadh"
+   ]
+  },
+  {
+   "code": "SDN",
+   "iso2": "SD",
+   "region": "Africa",
+   "names": {
+    "en": "Sudan",
+    "nl": "Soedan"
+   },
+   "accepted": {
+    "en": [
+     "Sudan",
+     "Republic of the Sudan",
+     "Jumhūrīyat as-Sūdān"
+    ],
+    "nl": [
+     "Soedan",
+     "Republiek Soedan"
+    ]
+   },
+   "capitals": [
+    "Khartoum"
+   ]
+  },
+  {
+   "code": "SEN",
+   "iso2": "SN",
+   "region": "Africa",
+   "names": {
+    "en": "Senegal",
+    "nl": "Senegal"
+   },
+   "accepted": {
+    "en": [
+     "Senegal",
+     "Republic of Senegal",
+     "République du Sénégal"
+    ],
+    "nl": [
+     "Senegal",
+     "Republiek Senegal"
+    ]
+   },
+   "capitals": [
+    "Dakar"
+   ]
+  },
+  {
+   "code": "SGP",
+   "iso2": "SG",
+   "region": "Asia",
+   "names": {
+    "en": "Singapore",
+    "nl": "Singapore"
+   },
+   "accepted": {
+    "en": [
+     "Singapore",
+     "Republic of Singapore",
+     "Singapura",
+     "Republik Singapura"
+    ],
+    "nl": [
+     "Singapore",
+     "Republiek Singapore"
+    ]
+   },
+   "capitals": [
+    "Singapore"
+   ]
+  },
+  {
+   "code": "SLB",
+   "iso2": "SB",
+   "region": "Oceania",
+   "names": {
+    "en": "Solomon Islands",
+    "nl": "Salomonseilanden"
+   },
+   "accepted": {
+    "en": [
+     "Solomon Islands"
+    ],
+    "nl": [
+     "Salomonseilanden",
+     "Solomon eilanden"
+    ]
+   },
+   "capitals": [
+    "Honiara"
+   ]
+  },
+  {
+   "code": "SLE",
+   "iso2": "SL",
+   "region": "Africa",
+   "names": {
+    "en": "Sierra Leone",
+    "nl": "Sierra Leone"
+   },
+   "accepted": {
+    "en": [
+     "Sierra Leone",
+     "Republic of Sierra Leone"
+    ],
+    "nl": [
+     "Sierra Leone",
+     "Republiek Sierra Leone"
+    ]
+   },
+   "capitals": [
+    "Freetown"
+   ]
+  },
+  {
+   "code": "SLV",
+   "iso2": "SV",
+   "region": "Americas",
+   "names": {
+    "en": "El Salvador",
+    "nl": "El Salvador"
+   },
+   "accepted": {
+    "en": [
+     "El Salvador",
+     "Republic of El Salvador",
+     "República de El Salvador"
+    ],
+    "nl": [
+     "El Salvador",
+     "Republiek El Salvador"
+    ]
+   },
+   "capitals": [
+    "San Salvador"
+   ]
+  },
+  {
+   "code": "SMR",
+   "iso2": "SM",
+   "region": "Europe",
+   "names": {
+    "en": "San Marino",
+    "nl": "San Marino"
+   },
+   "accepted": {
+    "en": [
+     "San Marino",
+     "Most Serene Republic of San Marino",
+     "Republic of San Marino",
+     "Repubblica di San Marino"
+    ],
+    "nl": [
+     "San Marino",
+     "Meest Serene Republiek San Marino"
+    ]
+   },
+   "capitals": [
+    "City of San Marino"
+   ]
+  },
+  {
+   "code": "SOM",
+   "iso2": "SO",
+   "region": "Africa",
+   "names": {
+    "en": "Somalia",
+    "nl": "Somalië"
+   },
+   "accepted": {
+    "en": [
+     "Somalia",
+     "Federal Republic of Somalia",
+     "aṣ-Ṣūmāl",
+     "Jamhuuriyadda Federaalka Soomaaliya",
+     "Jumhūriyyat aṣ-Ṣūmāl al-Fiderāliyya"
+    ],
+    "nl": [
+     "Somalië",
+     "Federale Republiek Somalië"
+    ]
+   },
+   "capitals": [
+    "Mogadishu"
+   ]
+  },
+  {
+   "code": "SRB",
+   "iso2": "RS",
+   "region": "Europe",
+   "names": {
+    "en": "Serbia",
+    "nl": "Servië"
+   },
+   "accepted": {
+    "en": [
+     "Serbia",
+     "Republic of Serbia",
+     "Srbija",
+     "Republika Srbija"
+    ],
+    "nl": [
+     "Servië",
+     "Republiek Servië"
+    ]
+   },
+   "capitals": [
+    "Belgrade"
+   ]
+  },
+  {
+   "code": "SSD",
+   "iso2": "SS",
+   "region": "Africa",
+   "names": {
+    "en": "South Sudan",
+    "nl": "Zuid-Soedan"
+   },
+   "accepted": {
+    "en": [
+     "South Sudan",
+     "Republic of South Sudan"
+    ],
+    "nl": [
+     "Zuid-Soedan",
+     "Republiek Zuid-Soedan"
+    ]
+   },
+   "capitals": [
+    "Juba"
+   ]
+  },
+  {
+   "code": "STP",
+   "iso2": "ST",
+   "region": "Africa",
+   "names": {
+    "en": "São Tomé and Príncipe",
+    "nl": "Sao Tomé en Principe"
+   },
+   "accepted": {
+    "en": [
+     "São Tomé and Príncipe",
+     "Democratic Republic of São Tomé and Príncipe",
+     "Sao Tome and Principe",
+     "República Democrática de São Tomé e Príncipe",
+     "Sao Tome"
+    ],
+    "nl": [
+     "Sao Tomé en Principe",
+     "Democratische Republiek Sao Tomé en Principe"
+    ]
+   },
+   "capitals": [
+    "São Tomé"
+   ]
+  },
+  {
+   "code": "SUR",
+   "iso2": "SR",
+   "region": "Americas",
+   "names": {
+    "en": "Suriname",
+    "nl": "Suriname"
+   },
+   "accepted": {
+    "en": [
+     "Suriname",
+     "Republic of Suriname",
+     "Sarnam",
+     "Sranangron",
+     "Republiek Suriname"
+    ],
+    "nl": [
+     "Suriname",
+     "Republiek Suriname"
+    ]
+   },
+   "capitals": [
+    "Paramaribo"
+   ]
+  },
+  {
+   "code": "SVK",
+   "iso2": "SK",
+   "region": "Europe",
+   "names": {
+    "en": "Slovakia",
+    "nl": "Slowakije"
+   },
+   "accepted": {
+    "en": [
+     "Slovakia",
+     "Slovak Republic",
+     "Slovenská republika"
+    ],
+    "nl": [
+     "Slowakije",
+     "Slowaakse Republiek"
+    ]
+   },
+   "capitals": [
+    "Bratislava"
+   ]
+  },
+  {
+   "code": "SVN",
+   "iso2": "SI",
+   "region": "Europe",
+   "names": {
+    "en": "Slovenia",
+    "nl": "Slovenië"
+   },
+   "accepted": {
+    "en": [
+     "Slovenia",
+     "Republic of Slovenia",
+     "Republika Slovenija"
+    ],
+    "nl": [
+     "Slovenië",
+     "Republiek Slovenië"
+    ]
+   },
+   "capitals": [
+    "Ljubljana"
+   ]
+  },
+  {
+   "code": "SWE",
+   "iso2": "SE",
+   "region": "Europe",
+   "names": {
+    "en": "Sweden",
+    "nl": "Zweden"
+   },
+   "accepted": {
+    "en": [
+     "Sweden",
+     "Kingdom of Sweden",
+     "Konungariket Sverige"
+    ],
+    "nl": [
+     "Zweden",
+     "Koninkrijk Zweden"
+    ]
+   },
+   "capitals": [
+    "Stockholm"
+   ]
+  },
+  {
+   "code": "SWZ",
+   "iso2": "SZ",
+   "region": "Africa",
+   "names": {
+    "en": "Eswatini",
+    "nl": "Swaziland"
+   },
+   "accepted": {
+    "en": [
+     "Eswatini",
+     "Kingdom of Eswatini",
+     "Swaziland",
+     "weSwatini",
+     "Swatini",
+     "Ngwane",
+     "Umbuso weSwatini"
+    ],
+    "nl": [
+     "Swaziland",
+     "Koninkrijk eSwatini",
+     "Eswatini"
+    ]
+   },
+   "capitals": [
+    "Lobamba"
+   ]
+  },
+  {
+   "code": "SXM",
+   "iso2": "SX",
+   "region": "Americas",
+   "names": {
+    "en": "Sint Maarten",
+    "nl": "Sint Maarten"
+   },
+   "accepted": {
+    "en": [
+     "Sint Maarten",
+     "Sint Maarten (Dutch part)"
+    ],
+    "nl": [
+     "Sint Maarten",
+     "Sint-Maarten (Nederlands deel)",
+     "Nederlands Sint-Maarten"
+    ]
+   },
+   "capitals": [
+    "Philipsburg"
+   ]
+  },
+  {
+   "code": "SYC",
+   "iso2": "SC",
+   "region": "Africa",
+   "names": {
+    "en": "Seychelles",
+    "nl": "Seychellen"
+   },
+   "accepted": {
+    "en": [
+     "Seychelles",
+     "Republic of Seychelles",
+     "Repiblik Sesel",
+     "République des Seychelles"
+    ],
+    "nl": [
+     "Seychellen",
+     "Republiek der Seychellen"
+    ]
+   },
+   "capitals": [
+    "Victoria"
+   ]
+  },
+  {
+   "code": "SYR",
+   "iso2": "SY",
+   "region": "Asia",
+   "names": {
+    "en": "Syria",
+    "nl": "Syrië"
+   },
+   "accepted": {
+    "en": [
+     "Syria",
+     "Syrian Arab Republic"
+    ],
+    "nl": [
+     "Syrië",
+     "Syrische Arabische Republiek"
+    ]
+   },
+   "capitals": [
+    "Damascus"
+   ]
+  },
+  {
+   "code": "TCA",
+   "iso2": "TC",
+   "region": "Americas",
+   "names": {
+    "en": "Turks and Caicos Islands",
+    "nl": "Turks-en Caicoseilanden"
+   },
+   "accepted": {
+    "en": [
+     "Turks and Caicos Islands"
+    ],
+    "nl": [
+     "Turks-en Caicoseilanden"
+    ]
+   },
+   "capitals": [
+    "Cockburn Town"
+   ]
+  },
+  {
+   "code": "TCD",
+   "iso2": "TD",
+   "region": "Africa",
+   "names": {
+    "en": "Chad",
+    "nl": "Tsjaad"
+   },
+   "accepted": {
+    "en": [
+     "Chad",
+     "Republic of Chad",
+     "Tchad",
+     "République du Tchad"
+    ],
+    "nl": [
+     "Tsjaad",
+     "Republiek Tsjaad"
+    ]
+   },
+   "capitals": [
+    "N'Djamena"
+   ]
+  },
+  {
+   "code": "TGO",
+   "iso2": "TG",
+   "region": "Africa",
+   "names": {
+    "en": "Togo",
+    "nl": "Togo"
+   },
+   "accepted": {
+    "en": [
+     "Togo",
+     "Togolese Republic",
+     "Togolese",
+     "République Togolaise"
+    ],
+    "nl": [
+     "Togo",
+     "Republiek Togo"
+    ]
+   },
+   "capitals": [
+    "Lomé"
+   ]
+  },
+  {
+   "code": "THA",
+   "iso2": "TH",
+   "region": "Asia",
+   "names": {
+    "en": "Thailand",
+    "nl": "Thailand"
+   },
+   "accepted": {
+    "en": [
+     "Thailand",
+     "Kingdom of Thailand",
+     "Prathet",
+     "Thai",
+     "Ratcha Anachak Thai"
+    ],
+    "nl": [
+     "Thailand",
+     "Koninkrijk Thailand"
+    ]
+   },
+   "capitals": [
+    "Bangkok"
+   ]
+  },
+  {
+   "code": "TJK",
+   "iso2": "TJ",
+   "region": "Asia",
+   "names": {
+    "en": "Tajikistan",
+    "nl": "Tadzjikistan"
+   },
+   "accepted": {
+    "en": [
+     "Tajikistan",
+     "Republic of Tajikistan",
+     "Toçikiston",
+     "Çumhuriyi Toçikiston"
+    ],
+    "nl": [
+     "Tadzjikistan"
+    ]
+   },
+   "capitals": [
+    "Dushanbe"
+   ]
+  },
+  {
+   "code": "TKM",
+   "iso2": "TM",
+   "region": "Asia",
+   "names": {
+    "en": "Turkmenistan",
+    "nl": "Turkmenistan"
+   },
+   "accepted": {
+    "en": [
+     "Turkmenistan"
+    ],
+    "nl": [
+     "Turkmenistan"
+    ]
+   },
+   "capitals": [
+    "Ashgabat"
+   ]
+  },
+  {
+   "code": "TLS",
+   "iso2": "TL",
+   "region": "Asia",
+   "names": {
+    "en": "Timor-Leste",
+    "nl": "Oost-Timor"
+   },
+   "accepted": {
+    "en": [
+     "Timor-Leste",
+     "Democratic Republic of Timor-Leste",
+     "East Timor",
+     "Timor",
+     "República Democrática de Timor-Leste",
+     "Repúblika Demokrátika Timór-Leste",
+     "Timór Lorosa'e",
+     "Timor Lorosae"
+    ],
+    "nl": [
+     "Oost-Timor",
+     "Democratische Republiek Oost-Timor",
+     "Timor-Leste"
+    ]
+   },
+   "capitals": [
+    "Dili"
+   ]
+  },
+  {
+   "code": "TON",
+   "iso2": "TO",
+   "region": "Oceania",
+   "names": {
+    "en": "Tonga",
+    "nl": "Tonga"
+   },
+   "accepted": {
+    "en": [
+     "Tonga",
+     "Kingdom of Tonga"
+    ],
+    "nl": [
+     "Tonga",
+     "Koninkrijk Tonga"
+    ]
+   },
+   "capitals": [
+    "Nuku'alofa"
+   ]
+  },
+  {
+   "code": "TTO",
+   "iso2": "TT",
+   "region": "Americas",
+   "names": {
+    "en": "Trinidad and Tobago",
+    "nl": "Trinidad en Tobago"
+   },
+   "accepted": {
+    "en": [
+     "Trinidad and Tobago",
+     "Republic of Trinidad and Tobago",
+     "Trinidad"
+    ],
+    "nl": [
+     "Trinidad en Tobago",
+     "Republiek Trinidad en Tobago"
+    ]
+   },
+   "capitals": [
+    "Port of Spain"
+   ]
+  },
+  {
+   "code": "TUN",
+   "iso2": "TN",
+   "region": "Africa",
+   "names": {
+    "en": "Tunisia",
+    "nl": "Tunesië"
+   },
+   "accepted": {
+    "en": [
+     "Tunisia",
+     "Tunisian Republic",
+     "Republic of Tunisia",
+     "al-Jumhūriyyah at-Tūnisiyyah"
+    ],
+    "nl": [
+     "Tunesië",
+     "Republiek Tunesië"
+    ]
+   },
+   "capitals": [
+    "Tunis"
+   ]
+  },
+  {
+   "code": "TUR",
+   "iso2": "TR",
+   "region": "Asia",
+   "names": {
+    "en": "Türkiye",
+    "nl": "Turkije"
+   },
+   "accepted": {
+    "en": [
+     "Türkiye",
+     "Republic of Türkiye",
+     "Turkiye",
+     "Republic of Turkey",
+     "Türkiye Cumhuriyeti",
+     "Turkey"
+    ],
+    "nl": [
+     "Turkije",
+     "Republiek Turkije",
+     "Türkiye"
+    ]
+   },
+   "capitals": [
+    "Ankara"
+   ]
+  },
+  {
+   "code": "TUV",
+   "iso2": "TV",
+   "region": "Oceania",
+   "names": {
+    "en": "Tuvalu",
+    "nl": "Tuvalu"
+   },
+   "accepted": {
+    "en": [
+     "Tuvalu"
+    ],
+    "nl": [
+     "Tuvalu"
+    ]
+   },
+   "capitals": [
+    "Funafuti"
+   ]
+  },
+  {
+   "code": "TWN",
+   "iso2": "TW",
+   "region": "East Asia & Pacific",
+   "names": {
+    "en": "Taiwan",
+    "nl": "Taiwan"
+   },
+   "accepted": {
+    "en": [
+     "Taiwan",
+     "Republic of China (Taiwan)",
+     "Táiwān",
+     "Republic of China",
+     "Zhōnghuá Mínguó",
+     "Chinese Taipei"
+    ],
+    "nl": [
+     "Taiwan",
+     "Republiek China (Taiwan)"
+    ]
+   },
+   "capitals": [
+    "Taipei"
+   ]
+  },
+  {
+   "code": "TZA",
+   "iso2": "TZ",
+   "region": "Africa",
+   "names": {
+    "en": "Tanzania",
+    "nl": "Tanzania"
+   },
+   "accepted": {
+    "en": [
+     "Tanzania",
+     "United Republic of Tanzania",
+     "Tanzania, United Republic of",
+     "Jamhuri ya Muungano wa Tanzania"
+    ],
+    "nl": [
+     "Tanzania",
+     "Verenigde Republiek Tanzania"
+    ]
+   },
+   "capitals": [
+    "Dodoma"
+   ]
+  },
+  {
+   "code": "UGA",
+   "iso2": "UG",
+   "region": "Africa",
+   "names": {
+    "en": "Uganda",
+    "nl": "Oeganda"
+   },
+   "accepted": {
+    "en": [
+     "Uganda",
+     "Republic of Uganda",
+     "Jamhuri ya Uganda"
+    ],
+    "nl": [
+     "Oeganda",
+     "Republiek Uganda"
+    ]
+   },
+   "capitals": [
+    "Kampala"
+   ]
+  },
+  {
+   "code": "UKR",
+   "iso2": "UA",
+   "region": "Europe",
+   "names": {
+    "en": "Ukraine",
+    "nl": "Oekraïne"
+   },
+   "accepted": {
+    "en": [
+     "Ukraine",
+     "Ukrayina"
+    ],
+    "nl": [
+     "Oekraïne"
+    ]
+   },
+   "capitals": [
+    "Kyiv"
+   ]
+  },
+  {
+   "code": "URY",
+   "iso2": "UY",
+   "region": "Americas",
+   "names": {
+    "en": "Uruguay",
+    "nl": "Uruguay"
+   },
+   "accepted": {
+    "en": [
+     "Uruguay",
+     "Oriental Republic of Uruguay",
+     "República Oriental del Uruguay"
+    ],
+    "nl": [
+     "Uruguay",
+     "Oosterse Republiek Uruguay"
+    ]
+   },
+   "capitals": [
+    "Montevideo"
+   ]
+  },
+  {
+   "code": "USA",
+   "iso2": "US",
+   "region": "Americas",
+   "names": {
+    "en": "United States",
+    "nl": "Verenigde Staten"
+   },
+   "accepted": {
+    "en": [
+     "United States",
+     "United States of America",
+     "USA",
+     "America",
+     "US",
+     "U.S."
+    ],
+    "nl": [
+     "Verenigde Staten",
+     "Verenigde Staten van Amerika",
+     "Amerika",
+     "VS"
+    ]
+   },
+   "capitals": [
+    "Washington D.C."
+   ]
+  },
+  {
+   "code": "UZB",
+   "iso2": "UZ",
+   "region": "Asia",
+   "names": {
+    "en": "Uzbekistan",
+    "nl": "Oezbekistan"
+   },
+   "accepted": {
+    "en": [
+     "Uzbekistan",
+     "Republic of Uzbekistan",
+     "O‘zbekiston Respublikasi"
+    ],
+    "nl": [
+     "Oezbekistan",
+     "Republiek Oezbekistan"
+    ]
+   },
+   "capitals": [
+    "Tashkent"
+   ]
+  },
+  {
+   "code": "VCT",
+   "iso2": "VC",
+   "region": "Americas",
+   "names": {
+    "en": "Saint Vincent and the Grenadines",
+    "nl": "Saint Vincent en de Grenadines"
+   },
+   "accepted": {
+    "en": [
+     "Saint Vincent and the Grenadines",
+     "Saint Vincent"
+    ],
+    "nl": [
+     "Saint Vincent en de Grenadines",
+     "Saint Vincent",
+     "Sint Vincent"
+    ]
+   },
+   "capitals": [
+    "Kingstown"
+   ]
+  },
+  {
+   "code": "VEN",
+   "iso2": "VE",
+   "region": "Americas",
+   "names": {
+    "en": "Venezuela",
+    "nl": "Venezuela"
+   },
+   "accepted": {
+    "en": [
+     "Venezuela",
+     "Bolivarian Republic of Venezuela",
+     "Venezuela, Bolivarian Republic of",
+     "República Bolivariana de Venezuela"
+    ],
+    "nl": [
+     "Venezuela",
+     "Bolivariaanse Republiek Venezuela"
+    ]
+   },
+   "capitals": [
+    "Caracas"
+   ]
+  },
+  {
+   "code": "VGB",
+   "iso2": "VG",
+   "region": "Americas",
+   "names": {
+    "en": "British Virgin Islands",
+    "nl": "Britse Maagdeneilanden"
+   },
+   "accepted": {
+    "en": [
+     "British Virgin Islands",
+     "Virgin Islands, British",
+     "BVI"
+    ],
+    "nl": [
+     "Britse Maagdeneilanden"
+    ]
+   },
+   "capitals": [
+    "Road Town"
+   ]
+  },
+  {
+   "code": "VIR",
+   "iso2": "VI",
+   "region": "Americas",
+   "names": {
+    "en": "United States Virgin Islands",
+    "nl": "Amerikaanse Maagdeneilanden"
+   },
+   "accepted": {
+    "en": [
+     "United States Virgin Islands",
+     "Virgin Islands of the United States",
+     "Virgin Islands, U.S.",
+     "US Virgin Islands",
+     "USVI"
+    ],
+    "nl": [
+     "Amerikaanse Maagdeneilanden",
+     "Maagdeneilanden van de Verenigde Staten"
+    ]
+   },
+   "capitals": [
+    "Charlotte Amalie"
+   ]
+  },
+  {
+   "code": "VNM",
+   "iso2": "VN",
+   "region": "Asia",
+   "names": {
+    "en": "Vietnam",
+    "nl": "Vietnam"
+   },
+   "accepted": {
+    "en": [
+     "Vietnam",
+     "Socialist Republic of Vietnam",
+     "Cộng hòa Xã hội chủ nghĩa Việt Nam",
+     "Viet Nam"
+    ],
+    "nl": [
+     "Vietnam",
+     "Socialistische Republiek Vietnam"
+    ]
+   },
+   "capitals": [
+    "Hanoi"
+   ]
+  },
+  {
+   "code": "VUT",
+   "iso2": "VU",
+   "region": "Oceania",
+   "names": {
+    "en": "Vanuatu",
+    "nl": "Vanuatu"
+   },
+   "accepted": {
+    "en": [
+     "Vanuatu",
+     "Republic of Vanuatu",
+     "Ripablik blong Vanuatu",
+     "République de Vanuatu"
+    ],
+    "nl": [
+     "Vanuatu",
+     "Republiek Vanuatu"
+    ]
+   },
+   "capitals": [
+    "Port Vila"
+   ]
+  },
+  {
+   "code": "WSM",
+   "iso2": "WS",
+   "region": "Oceania",
+   "names": {
+    "en": "Samoa",
+    "nl": "Samoa"
+   },
+   "accepted": {
+    "en": [
+     "Samoa",
+     "Independent State of Samoa"
+    ],
+    "nl": [
+     "Samoa",
+     "Onafhankelijke Staat Samoa"
+    ]
+   },
+   "capitals": [
+    "Apia"
+   ]
+  },
+  {
+   "code": "XKX",
+   "iso2": "XK",
+   "region": "Europe",
+   "names": {
+    "en": "Kosovo",
+    "nl": "Kosovo"
+   },
+   "accepted": {
+    "en": [
+     "Kosovo",
+     "Republic of Kosovo"
+    ],
+    "nl": [
+     "Kosovo",
+     "Republiek Kosovo"
+    ]
+   },
+   "capitals": [
+    "Pristina"
+   ]
+  },
+  {
+   "code": "YEM",
+   "iso2": "YE",
+   "region": "Asia",
+   "names": {
+    "en": "Yemen",
+    "nl": "Jemen"
+   },
+   "accepted": {
+    "en": [
+     "Yemen",
+     "Republic of Yemen",
+     "Yemeni Republic",
+     "al-Jumhūriyyah al-Yamaniyyah"
+    ],
+    "nl": [
+     "Jemen",
+     "Republiek Jemen"
+    ]
+   },
+   "capitals": [
+    "Sana'a"
+   ]
+  },
+  {
+   "code": "ZAF",
+   "iso2": "ZA",
+   "region": "Africa",
+   "names": {
+    "en": "South Africa",
+    "nl": "Zuid-Afrika"
+   },
+   "accepted": {
+    "en": [
+     "South Africa",
+     "Republic of South Africa",
+     "RSA",
+     "Suid-Afrika"
+    ],
+    "nl": [
+     "Zuid-Afrika",
+     "Republiek Zuid-Afrika"
+    ]
+   },
+   "capitals": [
+    "Pretoria",
+    "Bloemfontein",
+    "Cape Town"
+   ]
+  },
+  {
+   "code": "ZMB",
+   "iso2": "ZM",
+   "region": "Africa",
+   "names": {
+    "en": "Zambia",
+    "nl": "Zambia"
+   },
+   "accepted": {
+    "en": [
+     "Zambia",
+     "Republic of Zambia"
+    ],
+    "nl": [
+     "Zambia",
+     "Republiek Zambia"
+    ]
+   },
+   "capitals": [
+    "Lusaka"
+   ]
+  },
+  {
+   "code": "ZWE",
+   "iso2": "ZW",
+   "region": "Africa",
+   "names": {
+    "en": "Zimbabwe",
+    "nl": "Zimbabwe"
+   },
+   "accepted": {
+    "en": [
+     "Zimbabwe",
+     "Republic of Zimbabwe"
+    ],
+    "nl": [
+     "Zimbabwe",
+     "Republiek Zimbabwe"
+    ]
+   },
+   "capitals": [
+    "Harare"
+   ]
+  }
+ ]
+}

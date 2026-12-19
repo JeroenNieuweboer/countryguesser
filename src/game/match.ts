@@ -63,11 +63,10 @@ export interface Answerable {
 /** Normalised answer lists, prepared once per language and mode. */
 export class AnswerMatcher {
   private entries: { id: string; names: string[] }[];
+  private lang: Lang;
 
-  constructor(
-    items: Answerable[],
-    private lang: Lang,
-  ) {
+  constructor(items: Answerable[], lang: Lang) {
+    this.lang = lang;
     this.entries = items.map((it) => ({
       id: it.id,
       names: [...new Set(it.accepted.map((n) => normalize(n, lang)).filter(Boolean))],

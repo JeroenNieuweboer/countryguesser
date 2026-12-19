@@ -1,0 +1,47 @@
+import { readFileSync } from 'node:fs';
+import { describe, expect, it } from 'vitest';
+import type { Topology } from 'topojson-specification';
+import { checkMap } from '../src/data/checks';
+import { countries } from '../src/data/countries';
+import { normalize } from '../src/game/match';
+
+const topo = JSON.parse(readFileSync(new URL('../public/world.topo.json', import.meta.url), 'utf8')) as Topology;
+const codes = countries.map((c) => c.code);
+
+describe('country list', () => {
+  it('has the World Bank economies plus Taiwan, each once', () => {
+    expect(countries.length).toBeGreaterThan(200);
+    expect(new Set(codes).size).toBe(codes.length);
+    for (const c of ['TWN', 'XKX', 'CHI', 'PSE', 'HKG', 'GRL', 'PRI', 'NLD']) expect(codes).toContain(c);
+  });
+  it('has names in English and Dutch', () => {
+    for (const c of countries) {
+      expect(c.names.en, c.code).toBeTruthy();
+      expect(c.names.nl, c.code).toBeTruthy();
+      expect(c.accepted.en, c.code).toContain(c.names.en);
+      expect(c.accepted.nl, c.code).toContain(c.names.nl);
+    }
+  });
+  it('never accepts the same name for two countries', () => {
+    for (const lang of ['en', 'nl'] as const) {
+      const owner = new Map<string, string>();
+      for (const c of countries)
+        for (const n of c.accepted[lang]) {
+          const k = normalize(n, lang);
+          const prev = owner.get(k);
+          expect(prev === undefined || prev === c.code, `${lang} "${k}": ${prev} and ${c.code}`).toBe(true);
+          owner.set(k, c.code);
+        }
+    }
+  });
+});
+
+describe('map', () => {
+  it('has exactly one non-empty shape per country and no stray shapes', () => {
+    expect(checkMap(codes, topo)).toEqual([]);
+  });
+  it('reports problems', () => {
+    expect(checkMap([...codes, 'ZZZ'], topo)).toContain('ZZZ: 0 shapes (expected 1)');
+    expect(checkMap(codes.filter((c) => c !== 'FRA'), topo)).toContain('shape FRA belongs to no country');
+  });
+});

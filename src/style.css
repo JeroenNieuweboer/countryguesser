@@ -1,0 +1,76 @@
+:root {
+  --ocean: #cde6f5;
+  --land: #f4f1e8;
+  --neutral: #dedbd2;
+  --border: #a9a292;
+  --hl: #e8552d;
+  --hl-dark: #8c2a10;
+  --ink: #1f2a33;
+  --muted: #5d6b76;
+  --primary: #1d5c84;
+  --good: #1f7a3a;
+  --bad: #b3261e;
+  --radius: 12px;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: var(--ink);
+  background: #fff;
+  -webkit-text-size-adjust: 100%;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; overscroll-behavior: none; }
+#app { position: fixed; top: 0; left: 0; right: 0; height: 100dvh; display: flex; flex-direction: column; }
+main { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+button { font: inherit; cursor: pointer; touch-action: manipulation; }
+h1 { margin: 0 0 0.3em; }
+
+/* Buttons */
+.primary, .secondary, .chip { border: 0; border-radius: var(--radius); padding: 0.7em 1.1em; font-weight: 600; }
+.primary { background: var(--primary); color: #fff; }
+.secondary { background: #e7edf1; color: var(--ink); }
+.big { font-size: 1.3rem; padding: 0.8em 2.4em; }
+.chip { background: #eef2f5; color: var(--ink); padding: 0.45em 0.8em; font-size: 0.95rem; }
+.chip.active { background: var(--primary); color: #fff; }
+.link { background: none; border: 0; color: var(--primary); text-decoration: underline; padding: 0.6em; }
+.muted { color: var(--muted); }
+
+/* Start, end and about screens */
+.start, .end, .about { align-items: center; justify-content: center; gap: 1rem; padding: 1.5rem; text-align: center; overflow-y: auto; }
+.start h1 { font-size: 2.2rem; }
+.tagline { font-size: 1.15rem; max-width: 26em; margin: 0; }
+.lang { display: flex; gap: 0.5rem; }
+.about { justify-content: flex-start; text-align: left; align-items: stretch; max-width: 40rem; margin: 0 auto; width: 100%; }
+.about ul { padding-left: 1.2em; line-height: 1.5; }
+.about .primary { align-self: flex-start; }
+.result { font-size: 1.6rem; font-weight: 700; margin: 0; }
+.review { list-style: none; padding: 0; margin: 0; width: 100%; max-width: 24rem; text-align: left; }
+.review li { display: flex; gap: 0.6em; align-items: baseline; padding: 0.35em 0; border-bottom: 1px solid #eee; }
+.review .mark { font-weight: 700; width: 1.2em; }
+.review .good .mark { color: var(--good); }
+.review .bad .mark { color: var(--bad); }
+.review .given { color: var(--muted); text-decoration: line-through; margin-left: auto; }
+
+/* Game screen */
+.bar { display: flex; align-items: center; gap: 0.6rem; padding: 0.4rem 0.6rem; padding-top: max(0.4rem, env(safe-area-inset-top)); }
+.bar .progress { font-weight: 700; }
+.bar .score { color: var(--muted); margin-right: auto; }
+.map { flex: 1; min-height: 120px; position: relative; overflow: hidden; background: var(--ocean); }
+.world-map { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.world-map .ocean { fill: var(--ocean); }
+.world-map .country { fill: var(--land); stroke: var(--border); stroke-width: 0.6; stroke-linejoin: round; }
+.world-map .neutral { fill: var(--neutral); stroke: var(--border); stroke-width: 0.6; }
+.world-map .highlight { fill: var(--hl); stroke: var(--hl-dark); stroke-width: 1.4; stroke-linejoin: round; }
+.world-map .marker { fill: none; stroke: var(--hl); stroke-width: 3; }
+.error { padding: 1rem; color: var(--bad); }
+.controls { padding: 0.5rem 0.75rem; padding-bottom: max(0.6rem, env(safe-area-inset-bottom)); border-top: 1px solid #e3e7ea; }
+.prompt { margin: 0 0 0.3rem; font-weight: 600; }
+.feedback { min-height: 1.5em; font-weight: 700; font-size: 1.1rem; margin-bottom: 0.3rem; }
+.feedback.good { color: var(--good); }
+.feedback.bad { color: var(--bad); }
+.answer { display: flex; gap: 0.5rem; }
+.answer input {
+  flex: 1; min-width: 0; font-size: 1.25rem; padding: 0.6em 0.7em;
+  border: 2px solid #b9c4cc; border-radius: var(--radius); outline: none;
+}
+.answer input:focus { border-color: var(--primary); }
+.answer input[readonly] { background: #f5f7f8; }
+@media (min-width: 700px) { .controls { max-width: 40rem; width: 100%; margin: 0 auto; border-top: 0; } }

@@ -11,9 +11,11 @@ import {
   saveArea, saveBest, saveLang, saveLearn, saveLength, saveStats,
 } from './storage';
 import { fitToVisualViewport, h, keepFocus } from './ui/dom';
+import { Globe } from './ui/globe';
 
 const app = document.getElementById('app')!;
 fitToVisualViewport(app);
+const globe = new Globe(document.body);
 
 let lang: Lang = loadLang();
 const mode: Mode = modes[0];
@@ -22,6 +24,7 @@ const t = () => strings[lang];
 
 type Area = 'world' | Continent;
 const AREAS: Area[] = ['world', ...CONTINENTS];
+const AREA_ICON: Record<Area, string> = { world: '🌍', europe: '🏰', africa: '🦁', 'asia-oceania': '🐼', americas: '🗽' };
 let area: Area = AREAS.includes(loadArea() as Area) ? (loadArea() as Area) : 'world';
 const inArea = (c: { continent: Continent }) => area === 'world' || c.continent === area;
 let length: RoundLength = ROUND_LENGTHS.find((l) => String(l) === loadLength()) ?? 10;
@@ -53,14 +56,46 @@ function areaSwitch(onChange: () => void): HTMLElement {
           saveArea(a);
           onChange();
         },
-      }, t().areas[a]),
+      }, `${AREA_ICON[a]} ${t().areas[a]}`),
     ),
   );
 }
 
-function screen(...children: HTMLElement[]): void {
+/** Menu screens sit on a glass card over the turning globe; the game screen has the map instead. */
+function screen(kind: 'menu' | 'game', ...children: HTMLElement[]): void {
   document.documentElement.lang = lang;
+  document.body.classList.toggle('menu', kind === 'menu');
+  globe.show(kind === 'menu');
   app.replaceChildren(...children);
+}
+
+const card = (cls: string, ...children: (HTMLElement | null)[]) =>
+  h('main', { class: `menu-screen ${cls}` }, h('div', { class: 'card' }, ...children));
+
+/** Restart a CSS animation on an element. */
+function flash(el: HTMLElement, cls: string): void {
+  el.classList.remove(cls);
+  void el.offsetWidth;
+  el.classList.add(cls);
+}
+
+/** A short burst of confetti (skipped when reduced motion is asked for). */
+function confetti(): void {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const colours = ['#ff7a45', '#ffc53d', '#73d13d', '#40a9ff', '#f759ab', '#9254de'];
+  const box = h('div', { class: 'confetti', 'aria-hidden': 'true' });
+  for (let i = 0; i < 70; i++) {
+    const p = h('i', {});
+    p.style.left = `${Math.random() * 100}%`;
+    p.style.background = colours[i % colours.length];
+    p.style.animationDelay = `${Math.random() * 0.6}s`;
+    p.style.animationDuration = `${2 + Math.random() * 1.5}s`;
+    p.style.setProperty('--drift', `${(Math.random() - 0.5) * 160}px`);
+    p.style.setProperty('--spin', `${Math.random() * 1080 - 540}deg`);
+    box.append(p);
+  }
+  document.body.append(box);
+  setTimeout(() => box.remove(), 4500);
 }
 
 function langSwitch(onChange: () => void): HTMLElement {
@@ -93,9 +128,9 @@ function startScreen(): void {
   const best = loadBest(bestKey());
   const stats = loadStats(mode.id);
   const toLearn = areaCountries().filter((c) => recentMistakes(stats[c.code]) > 0).length;
-  screen(
-    h('main', { class: 'start' },
-      h('h1', {}, '🌍 CountryGuesser'),
+  screen('menu',
+    card('start',
+      h('h1', { class: 'logo' }, h('span', { class: 'spin' }, '🌍'), ' Country', h('span', { class: 'accent' }, 'Guesser')),
       h('p', { class: 'tagline' }, t().tagline),
       langSwitch(startScreen),
       h('p', { class: 'field-label' }, t().practise),
@@ -104,14 +139,14 @@ function startScreen(): void {
       chips(t().questions, ROUND_LENGTHS.map((l) => [l, l === 'all' ? `${t().all} (${areaCountries().length})` : String(l)]), length,
         (l) => { length = l; saveLength(String(l)); startScreen(); }),
       h('p', { class: 'field-label' }, t().game),
-      chips(t().game, [[false, t().normal], [true, t().mistakes]], learn,
+      chips(t().game, [[false, `🎯 ${t().normal}`], [true, `🧠 ${t().mistakes}`]], learn,
         (on) => { learn = on; saveLearn(on); startScreen(); }),
       learn ? h('p', { class: 'muted hint' }, t().mistakesHint(toLearn)) : null,
-      h('button', { class: 'primary big', onclick: () => void gameScreen() }, t().play),
-      !learn && best !== null ? h('p', { class: 'muted' }, t().best(best)) : null,
+      h('button', { class: 'primary big play', onclick: () => void gameScreen() }, `▶ ${t().play}`),
+      !learn && best !== null ? h('p', { class: 'best' }, `🏆 ${t().best(best)}`) : null,
       h('div', { class: 'links' },
-        h('button', { class: 'link', onclick: statsScreen }, t().stats),
-        h('button', { class: 'link', onclick: aboutScreen }, t().about)),
+        h('button', { class: 'link', onclick: statsScreen }, `📊 ${t().stats}`),
+        h('button', { class: 'link', onclick: aboutScreen }, `ℹ️ ${t().about}`)),
     ),
   );
 }
@@ -125,9 +160,11 @@ async function gameScreen(): Promise<void> {
   });
   let answered = false;
   let timer = 0;
+  let streak = 0;
 
   const progress = h('span', { class: 'progress' });
   const score = h('span', { class: 'score' });
+  const streakBadge = h('span', { class: 'streak', hidden: true });
   const mapBox = h('div', { class: 'map' });
   const tool = (label: string, text: string, action: () => void) =>
     keepFocus(h('button', { type: 'button', 'aria-label': label, title: label, onclick: action }, text || crosshair()));
@@ -152,11 +189,11 @@ async function gameScreen(): Promise<void> {
   const skipButton = keepFocus(h('button', { class: 'secondary', type: 'button' }, t().skip));
   const form = h('form', { class: 'answer', autocomplete: 'off' }, input, okButton, skipButton);
 
-  screen(
+  screen('game',
     h('main', { class: 'game' },
       h('header', { class: 'bar' },
         keepFocus(h('button', { class: 'chip', type: 'button', 'aria-label': t().home, onclick: () => { clearTimeout(timer); startScreen(); } }, '✕')),
-        progress, score, h('span', { class: 'area' }, [learn ? t().mistakes : '', area !== 'world' ? t().areas[area] : ''].filter(Boolean).join(' · '))),
+        progress, score, streakBadge, h('span', { class: 'area' }, [learn ? t().mistakes : '', area !== 'world' ? t().areas[area] : ''].filter(Boolean).join(' · '))),
       mapBox,
       h('section', { class: 'controls' }, h('p', { class: 'prompt' }, mode.prompt[lang]), feedback, form),
     ),
@@ -179,6 +216,7 @@ async function gameScreen(): Promise<void> {
     score.textContent = t().score(round.score);
     feedback.textContent = '';
     feedback.className = 'feedback';
+    input.classList.remove('good', 'bad', 'shake');
     input.value = '';
     input.readOnly = false;
     okButton.textContent = t().ok;
@@ -204,14 +242,22 @@ async function gameScreen(): Promise<void> {
     input.readOnly = true;
     skipButton.hidden = true;
     okButton.textContent = t().next;
+    streak = r.correct ? streak + 1 : 0;
+    streakBadge.hidden = streak < 2;
+    streakBadge.textContent = `🔥 ${streak}`;
+    if (streak >= 2) flash(streakBadge, 'pop');
     if (r.correct) {
       feedback.textContent = `✓ ${t().correct} ${r.question.answer}`;
       feedback.className = 'feedback good';
+      input.classList.add('good');
       timer = window.setTimeout(next, 1300);
     } else {
       feedback.textContent = `${t().itWas}: ${r.question.answer}`;
       feedback.className = 'feedback bad';
+      input.classList.add('bad');
+      flash(input, 'shake');
     }
+    flash(feedback, 'pop');
   };
 
   form.addEventListener('submit', (e) => {
@@ -227,8 +273,11 @@ async function gameScreen(): Promise<void> {
 
 function endScreen(round: Round): void {
   const n = round.questions.length;
-  screen(
-    h('main', { class: 'end' },
+  const share = n ? round.score / n : 0;
+  const icon = share === 1 ? '🏆' : share >= 0.7 ? '🎉' : share >= 0.4 ? '👍' : '💪';
+  screen('menu',
+    card('end',
+      h('div', { class: 'big-icon' }, icon),
       h('h1', {}, t().verdict(round.score, n)),
       h('p', { class: 'result' }, t().result(round.score, n)),
       h('ol', { class: 'review' },
@@ -240,10 +289,11 @@ function endScreen(round: Round): void {
           ),
         ),
       ),
-      h('button', { class: 'primary big', onclick: () => void gameScreen() }, t().playAgain),
+      h('button', { class: 'primary big', onclick: () => void gameScreen() }, `↻ ${t().playAgain}`),
       h('button', { class: 'link', onclick: startScreen }, t().home),
     ),
   );
+  if (share >= 0.7) confetti();
 }
 
 let hardestFirst = true;
@@ -258,9 +308,9 @@ function statsScreen(): void {
   const right = rows.reduce((a, r) => a + r.right, 0);
   const answers = rows.reduce((a, r) => a + r.asked, 0);
   const pct = (x: number) => `${Math.round(100 * x)}%`;
-  screen(
-    h('main', { class: 'stats' },
-      h('h1', {}, t().stats),
+  screen('menu',
+    card('stats',
+      h('h1', {}, `📊 ${t().stats}`),
       h('p', { class: 'muted' }, t().statsIntro),
       areaSwitch(statsScreen),
       rows.length
@@ -296,8 +346,8 @@ function statsScreen(): void {
 function aboutScreen(): void {
   const a = (href: string, text: string) => h('a', { href, target: '_blank', rel: 'noopener' }, text);
   const nlText = lang === 'nl';
-  screen(
-    h('main', { class: 'about' },
+  screen('menu',
+    card('about',
       h('h1', {}, t().about),
       h('p', {}, nlText
         ? 'CountryGuesser is een aardrijkskundespel voor familie en vrienden.'

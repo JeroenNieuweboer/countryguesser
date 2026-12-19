@@ -43,6 +43,15 @@ Short record of choices and progress. See CLAUDE.md for the brief.
   first), with "right/asked · %" printed on each row, so it works without hover. A red dot marks a recent
   mistake. Countries never asked are counted below the bars. "Clear statistics" asks first.
 
+## Look
+
+- Menu screens (start, end, statistics, about) are a glass card over a dark sky with a slowly turning
+  globe (`src/ui/globe.ts`, canvas, ~30 fps, 4°/s). It uses `public/globe.topo.json`, a 1.5% simplified
+  copy (100 KiB) made by `build-map.mjs`, because the full map is too heavy to redraw every frame on a
+  phone. It pauses while playing or when the tab is hidden, and stands still with reduced motion.
+- Warm orange gradient buttons, emoji on the choices, a 🔥 streak from 2 right in a row, a shake on a
+  wrong answer, confetti from 70% right. The game screen keeps the light map for readability.
+
 ## Map navigation
 
 - Drag to pan, pinch / scroll wheel to zoom, double-tap to zoom in, buttons for +, −, world and

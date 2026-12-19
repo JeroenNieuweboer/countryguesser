@@ -1,4 +1,4 @@
-// Builds public/world.topo.json from Natural Earth 10m admin-0 countries.
+// Builds public/world.topo.json (and the coarse public/globe.topo.json) from Natural Earth 10m admin-0 countries.
 // Run: npm run data:map   (after npm run data:countries)
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
@@ -49,6 +49,14 @@ execFileSync(`${root}node_modules/.bin/mapshaper`, [
   '-dissolve', 'id',
   '-simplify', 'variable', 'interval=Math.min(5000, Math.max(20, Math.sqrt(this.area) / 100))', 'keep-shapes',
   '-o', out, 'format=topojson', 'id-field=id', 'quantization=1000000',
+], { stdio: 'inherit' });
+
+// A coarse copy for the rotating globe behind the menus: only looks, never used for questions.
+execFileSync(`${root}node_modules/.bin/mapshaper`, [
+  '-i', mapped, 'name=' + MAP_OBJECT,
+  '-dissolve', 'id',
+  '-simplify', '1.5%', 'keep-shapes',
+  '-o', `${root}public/globe.topo.json`, 'format=topojson', 'id-field=id', 'quantization=10000',
 ], { stdio: 'inherit' });
 
 const topo = JSON.parse(readFileSync(out, 'utf8'));

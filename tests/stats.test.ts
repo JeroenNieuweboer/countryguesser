@@ -19,7 +19,8 @@ describe('stats', () => {
     s = record(s, 'NLD', true);
     expect(s.NLD).toEqual({ right: 3, wrong: 1, recent: '111' });
     expect(recentMistakes(s.NLD)).toBe(0);
-    expect(mistakeWeight(s.NLD)).toBe(1);
+    expect(mistakeWeight(s.NLD)).toBe(0.4); // three right in a row: a bit rarer than never asked
+    expect(mistakeWeight({ right: 1, wrong: 0, recent: '1' })).toBeCloseTo(2 / 3);
     expect(mistakeWeight(undefined)).toBe(1);
     expect(mistakeWeight({ right: 0, wrong: 2, recent: '00' })).toBe(21);
   });

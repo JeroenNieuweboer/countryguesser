@@ -36,7 +36,9 @@ Short record of choices and progress. See CLAUDE.md for the brief.
   (`countryguesser.stats.country`): right, wrong and the last 3 results. Not per language.
 - "My mistakes" mode: a normal round, but each country gets pick weight 1 + 10 × (mistakes in its
   last 3 answers), drawn without replacement, so never twice in a round. Getting a country right
-  three times in a row takes it off the list. No best score in this mode, because it's harder on purpose.
+  three times in a row takes it off the list. With no recent mistakes, recent right answers make a
+  country a bit rarer: weight 1 / (1 + 0.5 × right answers), so 0.67, 0.5, 0.4; never asked stays 1.
+- `check.html` shows only the 202 countries that are asked; the territories are grey there too. No best score in this mode, because it's harder on purpose.
 - Statistics screen: one bar per country asked in the area, sorted by share right (hardest or easiest
   first), with "right/asked · %" printed on each row, so it works without hover. A red dot marks a recent
   mistake. Countries never asked are counted below the bars. "Clear statistics" asks first.

@@ -1,11 +1,11 @@
-// Map review page: every country highlighted one by one. Arrow keys or buttons to step; #CODE in the URL jumps.
+// Map review page: every country asked in the game (not the territories), highlighted one by one. Arrow keys or buttons to step; #CODE in the URL jumps.
 import './style.css';
-import { countries } from './data/countries';
+import { countries, playable } from './data/countries';
 import { loadTopology, WorldMap, type Zoom } from './map/worldMap';
 import { h } from './ui/dom';
 
 const app = document.getElementById('app')!;
-const list = [...countries].sort((a, b) => a.names.en.localeCompare(b.names.en));
+const list = [...playable].sort((a, b) => a.names.en.localeCompare(b.names.en));
 let i = Math.max(0, list.findIndex((c) => c.code === location.hash.slice(1)));
 let zoom: Zoom = 'region';
 let playing = 0;
@@ -23,15 +23,16 @@ app.append(h('main', { class: 'game' },
     select, playButton, zoomButton, title),
   mapBox));
 
-const map = new WorldMap(mapBox, await loadTopology());
-const missing = countries.filter((c) => !map.has(c.code)).map((c) => c.code);
+const muted = new Set(countries.filter((c) => c.status !== 'country').map((c) => c.code));
+const map = new WorldMap(mapBox, await loadTopology(), { muted });
+const missing = playable.filter((c) => !map.has(c.code)).map((c) => c.code);
 
 function go(k: number) {
   i = (k + list.length) % list.length;
   const c = list[i];
   select.value = String(i);
   history.replaceState(null, '', `#${c.code}`);
-  title.textContent = `${i + 1}/${list.length} · ${c.names.en} / ${c.names.nl} · ${c.continent}` + (c.status === 'country' ? '' : ` · ${c.status.toUpperCase()} (not asked)`) +
+  title.textContent = `${i + 1}/${list.length} · ${c.names.en} / ${c.names.nl} · ${c.continent}` +
     (missing.length ? ` · MISSING SHAPES: ${missing.join(', ')}` : '');
   map.show(c.code, zoom);
 }
